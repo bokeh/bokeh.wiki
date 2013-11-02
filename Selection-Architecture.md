@@ -87,10 +87,10 @@ selection:
   * update selection overlays with new geometry
   * update selection manager with new geometry
 
-**Selection Manager**: registers selection callbacks on glyph renderers. Responsible for: ask layers to perform    
+**Selection Manager**: registers selection callbacks on glyph renderers. Responsible for: 
   * hittest glyph renderers against selection geometries supplied from tools 
-  * update the glyph renderers' selections
   * handles appending/replacing existing selection as needed
+  * update the glyph renderers' selections
   * execute callbacks when appropriate
 
 Diagram
