@@ -1,7 +1,7 @@
 Requirements
 ============
 
-* handle multiple types of selections: POINT, LINE, CIRCLE, RECT, OVAL, POLY
+* handle multiple types of selections: POINT, LINE, CIRCLE, RECT, OVAL, POLY, LASSO
 * draw overlays for selections
 * hittest against renderers' data
 * render selected/non-selected glyphs differently according to policies
