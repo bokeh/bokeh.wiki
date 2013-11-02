@@ -1,4 +1,3 @@
-
 Requirements
 ============
 
@@ -93,3 +92,7 @@ selection:
   * update the glyph renderers' selections
   * handles appending/replacing existing selection as needed
   * execute callbacks when appropriate
+
+Diagram
+-------
+![](http://i.imgur.com/0T4zgwB.png)
