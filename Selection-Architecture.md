@@ -1,0 +1,95 @@
+
+Requirements
+============
+
+* handle multiple types of selections: POINT, LINE, CIRCLE, RECT, OVAL, POLY
+* draw overlays for selections
+* hittest against renderers' data
+* render selected/non-selected glyphs differently according to policies
+* be able to combine disjoint selections (e.g. ctrl-click in listboxes)
+* execute selection callbacks
+ - that happen continuously (every mouse event)
+ - that only happen when a selection is "final"
+
+Components
+----------
+**Selection**: list of indices into data source
+
+**Selection Geometry**: object that describes a region to hittest. Has a type, and whatever attributes are appropriate for that type. Examples:
+
+<table>
+<tr>
+<td>
+```
+selection:
+  type : "point" 
+  s0x  : 110 
+  s0y  : 512
+```
+</td>
+<td>
+```
+selection:
+  type   : "circle" 
+  s0x    : 110 
+  s0y    : 512
+  radius : 5
+```
+</td>
+<td>
+```
+selection:
+  type : "line" 
+  s0x  : 110 
+  s0y  : 512
+  s1x  : 120
+  s2y  : 480
+```
+</td>
+<td>
+```
+selection:
+  type   : "rect" 
+  s0x    : 110 
+  s0y    : 512
+  width  : 27
+  height : 52
+  angle  : 1.7
+```
+</td>
+<td>
+```
+selection:
+  type : "poly" 
+  xs   : [...] 
+  ys   : [...]
+```
+</td>
+</tr>
+</table>
+
+**Selection Highlight Policy**: functions that accept a glyphspec and return a new glyph spec. For example, a policy to dilate the size of glyphs might be defined:
+
+      dilate = (factor, attr="size") ->
+        return (glyphspec) ->
+            new_spec = _.clone(glyphspec)
+            new_spec[attr] *= factor
+
+  Also can just be new glyphspec to replace default spec with wholesale.
+
+**Glyph Renderer**: holds data for glyphs, as well as current selections. Responsible for:
+  * carrying out hittest, given a selection geometry 
+  * rendering glyphs using selection/non-selection policies as appropriate
+
+**Selection Overlays**: renderers that draw boxes, ploys, etc on top of plot. Used by selection tools.
+
+**Selection Tool**: handles mouse/key/touch events
+  * construct appropriate selection geometry from user interactions
+  * update selection overlays with new geometry
+  * update selection manager with new geometry
+
+**Selection Manager**: registers selection callbacks on glyph renderers. Responsible for: ask layers to perform    
+  * hittest glyph renderers against selection geometries supplied from tools 
+  * update the glyph renderers' selections
+  * handles appending/replacing existing selection as needed
+  * execute callbacks when appropriate
