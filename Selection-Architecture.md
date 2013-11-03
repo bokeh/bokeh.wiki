@@ -99,5 +99,5 @@ Diagram
 
 Additional Notes
 ----------------
-* propose to use [RTree.js](https://github.com/imbcmdth/RTree) as a spatial index for bounding boxes of data items
+* propose to use [RTree.js](https://github.com/imbcmdth/RTree) as an efficient spatial index for bounding boxes of data items
  - question: data-space or screen-space? Probably either, depending on the situation...
