@@ -14,7 +14,7 @@ Components
 ----------
 **Selection**: list of indices into data source
 
-**Selection Geometry**: object that describes a region to hittest. Has a type, and whatever attributes are appropriate for that type. Examples:
+**Selection Geometry**: object that describes a region to hittest. Has a type, and whatever attributes are appropriate for that type.  All coordinate and measures are in screen space/units.  Examples:
 
 <table>
 <tr>
@@ -22,16 +22,16 @@ Components
 ```
 selection:
   type : "point" 
-  s0x  : 110 
-  s0y  : 512
+  x  : 110 
+  y  : 512
 ```
 </td>
 <td>
 ```
 selection:
   type   : "circle" 
-  s0x    : 110 
-  s0y    : 512
+  x    : 110 
+  y    : 512
   radius : 5
 ```
 </td>
@@ -39,21 +39,20 @@ selection:
 ```
 selection:
   type : "line" 
-  s0x  : 110 
-  s0y  : 512
-  s1x  : 120
-  s2y  : 480
+  x1  : 110 
+  y1  : 512
+  x2  : 120
+  y2  : 480
 ```
 </td>
 <td>
 ```
 selection:
   type   : "rect" 
-  s0x    : 110 
-  s0y    : 512
-  width  : 27
-  height : 52
-  angle  : 1.7
+  x1    : 110 
+  y1    : 512
+  x2  : 137
+  y2  : 564
 ```
 </td>
 <td>
