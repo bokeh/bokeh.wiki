@@ -97,7 +97,8 @@ Diagram
 -------
 ![](http://i.imgur.com/0T4zgwB.png)
 
-Additional Notes
-----------------
+Additional Notes and Questions
+------------------------------
 * propose to use [RTree.js](https://github.com/imbcmdth/RTree) as an efficient spatial index for bounding boxes of data items
  - question: data-space or screen-space? Probably either, depending on the situation...
+* Should tools/overlays be made plot-independent? i.e. should one pan tool be able to service multiple plots?
