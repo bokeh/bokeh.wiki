@@ -96,3 +96,8 @@ selection:
 Diagram
 -------
 ![](http://i.imgur.com/0T4zgwB.png)
+
+Additional Notes
+----------------
+* propose to use [RTree.js](https://github.com/imbcmdth/RTree) as a spatial index for bounding boxes of data items
+ - question: data-space or screen-space? Probably either, depending on the situation...
