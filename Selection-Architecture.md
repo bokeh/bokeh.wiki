@@ -101,3 +101,7 @@ Additional Notes and Questions
 * propose to use [RTree.js](https://github.com/imbcmdth/RTree) as an efficient spatial index for bounding boxes of data items
  - question: data-space or screen-space? Probably either, depending on the situation...
 * Should tools/overlays be made plot-independent? i.e. should one pan tool be able to service multiple plots? (Question motivated by grid plot case.)
+  * _Yes. --peter_
+* Should selections themselves be more than just lists of indices?  Oftentimes an index range, or a list of index ranges, can be the most compact, and the client side can do in-out testing against those just as easily, especially if there was a way to communicate when index ranges are non-overlapping and monotonically increasing.  (Actually, overlapping isn't even a problem, from an implementation standpoint.)
+
+
