@@ -22,16 +22,16 @@ Components
 ```
 selection:
   type : "point" 
-  x  : 110 
-  y  : 512
+  x    : 110 
+  y    : 512
 ```
 </td>
 <td>
 ```
 selection:
   type   : "circle" 
-  x    : 110 
-  y    : 512
+  x      : 110 
+  y      : 512
   radius : 5
 ```
 </td>
@@ -39,20 +39,20 @@ selection:
 ```
 selection:
   type : "line" 
-  x1  : 110 
-  y1  : 512
-  x2  : 120
-  y2  : 480
+  x1   : 110 
+  y1   : 512
+  x2   : 120
+  y2   : 480
 ```
 </td>
 <td>
 ```
 selection:
-  type   : "rect" 
-  x1    : 110 
-  y1    : 512
-  x2  : 137
-  y2  : 564
+  type : "rect" 
+  x1   : 110 
+  y1   : 512
+  x2   : 137
+  y2   : 564
 ```
 </td>
 <td>
