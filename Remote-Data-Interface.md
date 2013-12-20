@@ -13,5 +13,5 @@ RemoteColumnDataSource
 
 To think about
 --------------
-how to specify data we already have to not repeat sending it
-how to or whether to have columns of different size
+* how to specify data we already have to not repeat sending it
+* how to or whether to have columns of different size
