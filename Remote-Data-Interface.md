@@ -1,17 +1,21 @@
-Selections are really geometric filters on data sources. Filters are stored on the server and any renderer can use the selection geometry to query its own local spatial index for highlighting, etc. If something (a tool on the python side, probably) needs the underlying raw data (to compute a distribution or regression, etc) it can explicitly ask for it from the server, based on the selection. 
+RemoteDataSource
+----------------
+On JS side, have new data source, RemoteDataSource. It is responsible for providing local  ColumnDataSource instances to all the renderers that it is shared with, and also for updating those local sources based on bounds requested by the renderers or tools.
 
-On JS side, have new data source, RemoteColumnDataSource. It is respondsible for providing local ColumnDataSources to all the renderers that it is shared with, and also for updating those local sources based on bounds requested by the renderers or tools. 
-
-RemoteColumnDataSource
-----------------------
 * ColumnDataSource (per renderer)
 * local bounds
 * full bounds
 * LOD flag
-* update( colA: {start?, end?, resolution?}, colB: {start?, end?, resolution?}, aspect?, onload= }
+* update( colA: {start?, end?, resolution?}, colB: {start?, end?, resolution?}, aspect?, onload=<callback function> )
 
 
 To think about
 --------------
 * how to specify data we already have to not repeat sending it
 * how to or whether to have columns of different size
+
+Selections
+----------
+
+Selections can be thought of as geometric filters on data sources. Filters are stored on the server and any renderer can use the selection geometry to query its own local spatial index for highlighting, etc. If something (a tool on the python side, probably) needs the underlying raw data (to compute a distribution or regression, etc) it can explicitly ask for it from the server, based on the selection.
+
