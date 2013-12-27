@@ -1,1 +1,5 @@
 Welcome to the Bokeh wiki!
+
+* Remote Data Interface: https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface
+* Selection Architecture: https://github.com/ContinuumIO/bokeh/wiki/Selection-Architecture
+* Server 0.4: https://github.com/ContinuumIO/bokeh/wiki/Server-0.4
