@@ -117,3 +117,14 @@ The server has three persistence backends:
 
 Note that anyone should be able to fire up the Azure-backed server with their
 own credentials, and create a clone of the bokehplots.com service.
+
+
+Implementation Plan
+-------------------
+
+ 1. Build local python (non-redis) plot server
+ 2. Implement user-less Azure plot storage server, ignore API keys
+ 3. Add API keys & permissions model
+ 4. Add user accounts & basic pages for creating them
+ 5. Gloss & theming of public service; real certs, use real SMTP service for verification emails, etc.
+
