@@ -1,4 +1,4 @@
-Bokeh Server 2.0
+Bokeh Server 0.4
 ================
 
 Connect & Register
