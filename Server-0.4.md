@@ -60,24 +60,24 @@ Web API endpoints
 
 All API methods require an API key:
 
-  * `/plots` -> lists plot IDs
-  * `/plots/[plotid]` -> returns objects of scene graph
-  * `/plots/[plotid]/data` -> returns datasource object IDs (but not data)
-  * `/objects/[objid]` -> returns JSON of particular object, including data
-  * `/objects/[oid1],[oid2],...,[oid_N]`
-  * `/data/[objid]` -> returns summary of datasource: column names & hashes
-  * `/data/[objid]?[QUERYSTRING]`
-  * `/data/[objid]?full`
-  * `/store`
-  * `/delete` -> optional delete full graph, optional force delete of data or 
+  * `/[user_id]/plots` -> lists plot IDs
+  * `/[user_id]/plots/[plotid]` -> returns objects of scene graph
+  * `/[user_id]/plots/[plotid]/data` -> returns datasource object IDs (but not data)
+  * `/[user_id]/objects/[objid]` -> returns JSON of particular object, including data
+  * `/[user_id]/objects/[oid1],[oid2],...,[oid_N]`
+  * `/[user_id]/data/[objid]` -> returns summary of datasource: column names & hashes
+  * `/[user_id]/data/[objid]?[QUERYSTRING]`
+  * `/[user_id]/data/[objid]?full`
+  * `/[user_id]/store`
+  * `/[user_id]/delete` -> optional delete full graph, optional force delete of data or 
     delete data if no other refs
 
 Object management:
 
-  * `/gc/orphans` -> returns IDs of orphaned objects
-  * `/gc/run` -> runs the GC on this account
+  * `/[user_id]/gc/orphans` -> returns IDs of orphaned objects
+  * `/[user_id]/gc/run` -> runs the GC on this account
   * (Eventually have a separate data upload API?)
-  * `/clone`?
+  * `/[user_id]/clone`?
 
 Account Management:
 
