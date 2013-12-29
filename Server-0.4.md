@@ -60,11 +60,14 @@ Web API endpoints
 
 All API methods require an API key:
 
-  * `/[user_id]/plots` -> lists plot IDs
+  * `/[user_id]/plots` -> lists plot ID
+      * `/bokeh/userinfo` sort of serves this function
   * `/[user_id]/plots/[plotid]` -> returns objects of scene graph
   * `/[user_id]/plots/[plotid]/data` -> returns datasource object IDs (but not data)
   * `/[user_id]/objects/[objid]` -> returns JSON of particular object, including data
+      * `/bokeh/bb/[docid]/[typename]/[objid]` is equivalent
   * `/[user_id]/objects/[oid1],[oid2],...,[oid_N]`
+      *  we only currently have the ability to manage objects by one id, or all of the same type, or all from one document.  we don't have bulk id capabilities in urls
   * `/[user_id]/data/[objid]` -> returns summary of datasource: column names & hashes
   * `/[user_id]/data/[objid]?[QUERYSTRING]`
   * `/[user_id]/data/[objid]?full`
@@ -76,6 +79,7 @@ Object management:
 
   * `/[user_id]/gc/orphans` -> returns IDs of orphaned objects
   * `/[user_id]/gc/run` -> runs the GC on this account
+     * `/bokeh/bb/[docid]/rungc` is equivalent
   * (Eventually have a separate data upload API?)
   * `/[user_id]/clone`?
 
