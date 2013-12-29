@@ -61,8 +61,9 @@ Web API endpoints
 All API methods require an API key:
 
   * `/[user_id]/plots` -> lists plot ID
-      * `/bokeh/userinfo` sort of serves this function
+      * `/bokeh/userinfo` sort of serves this function/
   * `/[user_id]/plots/[plotid]` -> returns objects of scene graph
+      * `/bokeh/bb/[docid]` is equivalent
   * `/[user_id]/plots/[plotid]/data` -> returns datasource object IDs (but not data)
   * `/[user_id]/objects/[objid]` -> returns JSON of particular object, including data
       * `/bokeh/bb/[docid]/[typename]/[objid]` is equivalent
