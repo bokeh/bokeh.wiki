@@ -8,6 +8,12 @@ On JS side, have new data source, RemoteDataSource. It is responsible for provid
 * LOD flag
 * update( colA: {start?, end?, resolution?}, colB: {start?, end?, resolution?}, aspect?, onload=<callback function> )
 
+Resolution can be specified as:
+
+ * N points
+ * data units / pixel
+
+If two columns are specified, then aspect ration representing B/A can be considered for joint dimension downsampling
 
 To think about
 --------------
