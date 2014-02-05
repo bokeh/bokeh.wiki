@@ -8,6 +8,8 @@
   - `git commit -m"updating BokehJS release to <version>"`
   - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
+* Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links
+
 * Tagging: `git tag -a <version>`
 
 * Deploy documentation in `sphinx` directory:
