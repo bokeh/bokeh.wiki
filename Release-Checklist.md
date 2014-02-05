@@ -4,8 +4,9 @@
 
 * Update BokehJS release in `bokehjs` directory: 
   - `grunt release`
-  - commit and push
-  - upload to CDN
+  - `git add release`
+  - `git commit -m"updating BokehJS release to <version>"`
+  - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
 * Tagging: `git tag -a <version>`
 
@@ -15,4 +16,4 @@
 
 * Build tarball: `python setup.py sdist`
 
-* Conda packges
+* Conda packges (Ilan)
