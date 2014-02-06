@@ -21,6 +21,6 @@
 * Conda packges (Ilan)
 
 * Announcement
-  - Message mailing lists: bokeh, python-announce,  numpy, scipy
+  - Message mailing lists: _bokeh_, _python-announce_,  _numpy_, _scipy_
   - Update blog 
   - Tweet, HN, etc. 
