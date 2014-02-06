@@ -19,3 +19,8 @@
 * Build tarball: `python setup.py sdist`
 
 * Conda packges (Ilan)
+
+* Announcement
+  - Message mailing lists: bokeh, python-announce,  numpy, scipy
+  - Update blog 
+  - Tweet, HN, etc. 
