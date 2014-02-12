@@ -4,3 +4,4 @@ Welcome to the Bokeh wiki!
 * Selection Architecture: https://github.com/ContinuumIO/bokeh/wiki/Selection-Architecture
 * Server 0.4: https://github.com/ContinuumIO/bokeh/wiki/Server-0.4
 * Release Checklist: https://github.com/ContinuumIO/bokeh/wiki/Release-Checklist
+* Notes ggplot: https://github.com/ContinuumIO/bokeh/wiki/Notes-ggplot
