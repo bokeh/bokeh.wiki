@@ -10,7 +10,7 @@
 
 * Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links
 
-* Tagging: `git tag -a <version>`
+* Tagging: `git tag -a <version>`  (remember to push with `git push --tags`)
 
 * Deploy documentation in `sphinx` directory:
   - `build_all.sh`
