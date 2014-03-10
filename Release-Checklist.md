@@ -19,6 +19,7 @@
 * Build tarball: `python setup.py sdist`
 
 * Conda packges (Ilan)
+  - deploy release candidates to binstar
 
 * Announcement
   - Message mailing lists: _bokeh_, _python-announce_,  _numpy_, _scipy_
