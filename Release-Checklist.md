@@ -1,6 +1,6 @@
 * Version number updates
   - `bokehjs/src/coffee/main.coffee`
-  - `sphinx/conf.py`
+  - `sphinx/source/conf.py`
 
 * Update BokehJS release in `bokehjs` directory: 
   - `grunt release`
