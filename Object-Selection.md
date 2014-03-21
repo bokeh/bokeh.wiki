@@ -73,3 +73,10 @@ Otherwise a name is generated based off the type:
 ```
 line(x, y) # name -> "line_2", e.g.
 ```
+
+Updating
+--------
+To update all the objects found by a selector, propose:
+```
+Bokeh.update( <some selector>, {"foo": 10, "bar": 20} )
+```
