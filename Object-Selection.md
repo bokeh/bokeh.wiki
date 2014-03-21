@@ -51,6 +51,18 @@ A very useful selector might look for all the subplots on a grid plot in a certa
 ```
 Bokeh.select().children(my_grid_plot).column(-1)
 ```
+
+Disjunction
+-----------
+All the examples above are implicitly "AND" clauses: i.e, "find the object with this category, AND this dimension". We'd like to be able to handle "OR" clauses as well. Propose:
+```
+Bokeh.select().category("axis").or().category("grid")
+```
+Alternative proposal:
+```
+(Bokeh.select().category("axis")).or(Bokeh.select().category("grid"))
+```
+
 Naming
 ------
 Propose to add a `name` field to all objects. This can be specified by the user:
