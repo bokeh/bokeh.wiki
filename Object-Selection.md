@@ -51,3 +51,13 @@ A very useful selector might look for all the subplots on a grid plot in a certa
 ```
 Bokeh.select().children(my_grid_plot).column(-1)
 ```
+Naming
+------
+Propose to add a `name` field to all objects. This can be specified by the user:
+```
+line(x, y, name="my data")
+``` 
+Otherwise a name is generated based off the type:
+```
+line(x, y) # name -> "line_2", e.g.
+```
