@@ -103,5 +103,5 @@ Additional Notes and Questions
 * Should tools/overlays be made plot-independent? i.e. should one pan tool be able to service multiple plots? (Question motivated by grid plot case.)
   * _Yes. --peter_
 * Should selections themselves be more than just lists of indices?  Oftentimes an index range, or a list of index ranges, can be the most compact, and the client side can do in-out testing against those just as easily, especially if there was a way to communicate when index ranges are non-overlapping and monotonically increasing.  (Actually, overlapping isn't even a problem, from an implementation standpoint.)
-
+* Need to think about the (common) situation when selections are made over renderers that are backed by a subset of columns in a data table.  Let's say we box-select two scatter plots, of Index vs. columns A and B.  This will may hit different indices in each column.  Should we union the indices?  For range select, yes; for box select; no.  More significantly, should we select the *entire row*, i.e. for columns C, D, and E which are not present in this plot, but might be rendered in related plots, do we link the selection?  To handle this question we need the renderers to optionally provide selection masks *back* to the selection tool (as a memento).
 
