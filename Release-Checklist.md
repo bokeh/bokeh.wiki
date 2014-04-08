@@ -8,7 +8,7 @@
   - `git commit -m"updating BokehJS release to <version>"`
   - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
-* Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links
+* Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links (OPTIONAL)
 
 * Tagging: `git tag -a <version>`  (remember to push with `git push --tags`)
 
