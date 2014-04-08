@@ -13,7 +13,7 @@
 * Tagging: `git tag -a <version>`  (remember to push with `git push --tags`)
 
 * Deploy documentation in `sphinx` directory:
-  - `build_all.sh`
+  - `make clean all`
   - `fab deploy:<user>`
 
 * Build tarball: `python setup.py sdist`
