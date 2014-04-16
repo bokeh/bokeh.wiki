@@ -21,15 +21,18 @@
 5. Conda packges (Ilan)
   - deploy release candidates to binstar
 
-6. Deploy documentation in `sphinx` directory:
+6. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
+  - `python changes.py -t <previous release tag` (located in scripts directory)
+
+7. Deploy documentation in `sphinx` directory:
   - ***Note:*** requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
   - `fab deploy:<user>`
 
-7. Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links (OPTIONAL)
+8. Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links (OPTIONAL)
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
-8. Announcement
+9. Announcement
   - Message mailing lists: _bokeh_, _python-announce_,  _numpy_, _scipy_
   - Update blog 
   - Tweet, HN, etc. 
