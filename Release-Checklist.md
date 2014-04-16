@@ -1,4 +1,4 @@
-1. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 6 as necessary for each release candidate. 
+1. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 6 as necessary on the branch for each release candidate. Merge branch into master after final release.
 
 2. Version number updates
   - `bokehjs/src/coffee/main.coffee`
