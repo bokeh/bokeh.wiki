@@ -8,7 +8,6 @@
   - `grunt release`
   - `git add release`
   - `git commit -m"updating BokehJS release to <version>"`
-  - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
 4. Tagging: 
   - `git tag -a <version>`  
@@ -29,10 +28,13 @@
   - `make clean all`
   - `fab deploy:<user>`
 
-9. Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links (OPTIONAL)
+9. Upload BokehJS release:
+  - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
+
+10. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
-10. Announcement
+11. Announcement
   - Message mailing lists: _bokeh_, _python-announce_,  _numpy_, _scipy_
   - Update blog 
   - Tweet, HN, etc. 
