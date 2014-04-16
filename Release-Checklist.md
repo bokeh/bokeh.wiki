@@ -14,8 +14,9 @@
   - `git tag -a <version>`  
   - `git push --tags`
 
-4. Build tarball: `python setup.py register sdist --formats=gztar,zip upload`
+4. Build tarball: 
   - ***Note***: requires credentials for PyPI "bokeh" account
+  - `python setup.py register sdist --formats=gztar,zip upload`
 
 5. Conda packges (Ilan)
   - deploy release candidates to binstar
