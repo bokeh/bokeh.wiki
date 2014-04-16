@@ -15,18 +15,19 @@
   - `git push --tags`
 
 4. Build tarball: 
-  - ***Note***: requires credentials for PyPI "bokeh" account
+  - ***Note:*** requires credentials for PyPI "bokeh" account
   - `python setup.py register sdist --formats=gztar,zip upload`
 
 5. Conda packges (Ilan)
   - deploy release candidates to binstar
 
 6. Deploy documentation in `sphinx` directory:
-  - ***Note***: requires SSH key for "bokeh" account on pydata.org
+  - ***Note:*** requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
   - `fab deploy:<user>`
 
 7. Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links (OPTIONAL)
+  - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
 8. Announcement
   - Message mailing lists: _bokeh_, _python-announce_,  _numpy_, _scipy_
