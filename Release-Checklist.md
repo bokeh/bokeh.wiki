@@ -13,10 +13,12 @@
 * Tagging: `git tag -a <version>`  (remember to push with `git push --tags`)
 
 * Deploy documentation in `sphinx` directory:
+  - ***Note***: requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
   - `fab deploy:<user>`
 
-* Build tarball: `python setup.py sdist`
+* Build tarball: `python setup.py register sdist --formats=gztar,zip upload`
+  - ***Note***: requires credentials for PyPI "bokeh" account
 
 * Conda packges (Ilan)
   - deploy release candidates to binstar
