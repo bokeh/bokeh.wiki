@@ -6,3 +6,4 @@ Welcome to the Bokeh wiki!
 * Release Checklist: https://github.com/ContinuumIO/bokeh/wiki/Release-Checklist
 * Notes ggplot: https://github.com/ContinuumIO/bokeh/wiki/Notes-ggplot
 * Template: https://gist.github.com/damianavila/9632346
+* Command line tool: https://github.com/ContinuumIO/bokeh/wiki/Command-Line-Tool
