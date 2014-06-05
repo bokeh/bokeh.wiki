@@ -26,7 +26,7 @@
 8. Deploy documentation in `sphinx` directory:
   - ***Note:*** requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
-  - `fab deploy:<user>`
+  - `fab deploy:bokeh`
 
 9. Upload BokehJS release:
   - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
