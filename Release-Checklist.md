@@ -31,10 +31,13 @@
 9. Upload BokehJS release:
   - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
-10. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
+10. Publish BokehJS to npmjs.org:
+  - npm publish --tag <version>
+
+11. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
-11. Announcement
+12. Announcement
   - Message mailing lists: _bokeh_, _python-announce_,  _numpy_, _scipy_
   - Update blog 
   - Tweet, HN, etc. 
