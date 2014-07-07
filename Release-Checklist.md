@@ -2,6 +2,7 @@
 
 2. Version number updates
   - `bokehjs/src/coffee/main.coffee`
+  - `bokehjs/package.json`
   - `sphinx/source/conf.py`
 
 3. Update BokehJS release in `bokehjs` directory: 
