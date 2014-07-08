@@ -10,12 +10,12 @@
   - `git add release`
   - `git commit -m"updating BokehJS release to <version>"`
 
-4. Tagging: 
+4. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
+  - `python changes.py -t <previous release tag>` (located in scripts directory)
+
+5. Tagging: 
   - `git tag -a <version>`  
   - `git push --tags`
-
-5. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
-  - `python changes.py -t <previous release tag>` (located in scripts directory)
 
 6. Build tarball: 
   - ***Note:*** requires credentials for PyPI "bokeh" account
