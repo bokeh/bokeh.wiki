@@ -7,3 +7,4 @@ Welcome to the Bokeh wiki!
 * Notes ggplot: https://github.com/ContinuumIO/bokeh/wiki/Notes-ggplot
 * Template: https://gist.github.com/damianavila/9632346
 * Command line tool: https://github.com/ContinuumIO/bokeh/wiki/Command-Line-Tool
+* GIS integration: https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools
