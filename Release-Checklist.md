@@ -39,7 +39,12 @@
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
 12. Announcement
-  - Message mailing lists: _bokeh_, _python-announce_,  _numpy_, _scipy_
+  - Message mailing lists:
+        * anaconda@continuum.io
+        * numpy-discussion@scipy.org
+        * python-announce-list@python.org
+        * pydata@googlegroups.com
+        * bokeh@continuum.io
   - Update blog 
   - Tweet, HN, etc. 
 
