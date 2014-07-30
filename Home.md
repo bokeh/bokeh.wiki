@@ -8,3 +8,4 @@ Welcome to the Bokeh wiki!
 * Template: https://gist.github.com/damianavila/9632346
 * Command line tool: https://github.com/ContinuumIO/bokeh/wiki/Command-Line-Tool
 * GIS integration: https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools
+* Object selection: https://github.com/ContinuumIO/bokeh/wiki/Object-Selection
