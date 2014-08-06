@@ -69,6 +69,10 @@ The **PRs** are classified by **mutually exclusive** labels, such as:
 * `status: rejected`, the **PR** was reviewed and rejected to be merge in the main repo.
 * `status: superseded`, the **PR** was reviewed and contains useful ideas, so it is closed in favour of a new one.
 
+**Because of their *mutually exclusive* nature, you can label an issue with only one `status`.**
+
+Labels are notified by the Github notification engine, so it is useful to keep the status of each **PR** as close as possible with the *reality*, ie. if you realize that your **PR** needs more work after a first pass review, then change the label to `status: WIP`, so when you are ready again, you will change the label to `status: ready` and we will be notified to begin with a new round of reviews.
+
 # Assignments
 
 TODO
