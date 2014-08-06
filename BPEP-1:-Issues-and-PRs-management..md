@@ -62,7 +62,13 @@ We use Github labels with the prefix `status:` to represent/classify the **PR** 
  
 The **PRs** are classified by **mutually exclusive** labels, such as:
 
-* `status: WIP`
-* `status: WIP`
-* `status: WIP`
-  
+* `status: WIP`, a.k.a as work in progress PRs, things we want to expose to get some early feedback.
+* `status: ready`, the **PR** is ready for review.
+* `status: accepted`, the **PR** was reviewed and accepted to be merged in the main repo.
+* `status: paused`, the **PR** got paused after two weeks without any activity.
+* `status: rejected`, the **PR** was reviewed and rejected to be merge in the main repo.
+* `status: superceded`, the **PR** was reviewed and contains useful ideas, so it is closed in favour of a new one.
+
+# Assignments
+
+TODO
