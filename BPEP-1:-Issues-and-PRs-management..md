@@ -3,9 +3,9 @@
 |Author| Damián Avila|
 |Status| WIP|
 
-# Intro
-
 These are some guidelines to deal with our **Issues** and **PRs**.
+
+# Issues
 
 **Issues** are classified by `type/class` and `time`.
 
@@ -45,9 +45,24 @@ Finally, **Issues** forcedly needs to have a `type`, but they can live without a
 
 We use Github milestones to represent a relative time-indexing classification.
 
-We have four major milestone with different features:
+We have four major **mutually exclusive** milestones with different features:
 
 * `current: v.x.x.x`, representing the things we need get done for the immediate next release. This milestone is created any time a new version is released, incorporating all the desired issues from the `short-term` milestone (see below) and it is closed immediately after the current release.
 * `short-term`, representing the things we need to get done soon, but not before the next immediate release. This milestone is always open and it gets fed from the `long-term` milestone.
 * `long-term`, representing the things we need to get done in a medium/large time frame (and, probably, needs bigger changes as a pre-requisite). This milestone is always open and it gets fed directly from the new (unmilestoned) group.
 * `(unmilestoned)`, this is the default time-related classification for all the new **Issues** and we try to keep this set as low as possible. The **Issues** in this group can feed any milestone classification depending of the result of the contributors evaluation.
+
+**Because of their *mutually exclusive* nature, you can add an issue to only one milestone (you don't have to worried about this because this is already enforced by Github).**
+
+# PRs
+
+**PRs** are always associated/linked with **Issues**. The *natural* path is from **Issues** to **PRs**. But if you generated a new **PR** without an associated *Issue**, you have to create a new **Issue** for that PR to engage people in a general discussion, not the technical/review one which is performed in the PR itself.
+
+We use Github labels with the prefix `status:` to represent/classify the **PR** status.
+ 
+The **PRs** are classified by **mutually exclusive** labels, such as:
+
+* `status: WIP`
+* `status: WIP`
+
+  
