@@ -35,7 +35,7 @@ Then, we have a second layer of classification using **NON-mutually exclusive** 
 * `class: wontfix`
 * `class: invalid`
 
-We are open to add new `class` to this set of classifiers as soon as it represent a clear new group of issues. 
+We are open to add new `class` to this set of classifiers as soon as it represent a clear new group of **Issues**. 
 
 **Because of their *NON-mutually exclusive* nature, you can label an issue with multiple `class`.**
 
@@ -47,7 +47,7 @@ We use Github milestones to represent a relative time-indexing classification.
 
 We have four major **mutually exclusive** milestones with different features:
 
-* `current: v.x.x.x`, representing the things we need get done for the immediate next release. This milestone is created any time a new version is released, incorporating all the desired issues from the `short-term` milestone (see below) and it is closed immediately after the current release.
+* `current: v.x.x.x`, representing the things we need get done for the immediate next release. This milestone is created any time a new version is released, incorporating all the desired **Issues** from the `short-term` milestone (see below) and it is closed immediately after the current release.
 * `short-term`, representing the things we need to get done soon, but not before the next immediate release. This milestone is always open and it gets fed from the `long-term` milestone.
 * `long-term`, representing the things we need to get done in a medium/large time frame (and, probably, needs bigger changes as a pre-requisite). This milestone is always open and it gets fed directly from the new (unmilestoned) group.
 * `(unmilestoned)`, this is the default time-related classification for all the new **Issues** and we try to keep this set as low as possible. The **Issues** in this group can feed any milestone classification depending of the result of the contributors evaluation.
@@ -62,7 +62,7 @@ We use Github labels with the prefix `status:` to represent/classify the **PR** 
  
 The **PRs** are classified by **mutually exclusive** labels, such as:
 
-* `status: WIP`, a.k.a as work in progress PRs, things we want to expose to get some early feedback.
+* `status: WIP`, a.k.a as work in progress **PRs**, things we want to expose to get some early feedback.
 * `status: ready`, the **PR** is ready for review.
 * `status: accepted`, the **PR** was reviewed and accepted to be merged in the main repo.
 * `status: paused`, the **PR** got paused after two weeks without any activity.
