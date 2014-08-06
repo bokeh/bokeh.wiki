@@ -67,7 +67,7 @@ The **PRs** are classified by **mutually exclusive** labels, such as:
 * `status: accepted`, the **PR** was reviewed and accepted to be merged in the main repo.
 * `status: paused`, the **PR** got paused after two weeks without any activity.
 * `status: rejected`, the **PR** was reviewed and rejected to be merge in the main repo.
-* `status: superceded`, the **PR** was reviewed and contains useful ideas, so it is closed in favour of a new one.
+* `status: superseded`, the **PR** was reviewed and contains useful ideas, so it is closed in favour of a new one.
 
 # Assignments
 
