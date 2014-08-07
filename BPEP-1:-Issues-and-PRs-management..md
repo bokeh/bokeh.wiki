@@ -2,6 +2,7 @@
 |------|---------------------------|
 |Author| Damián Avila|
 |Status| WIP|
+|Discussion| |
 
 These are some guidelines to deal with our **Issues** and **PRs**.
 
