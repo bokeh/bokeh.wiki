@@ -1,4 +1,4 @@
-|BPEP 1| Issues and PRs management.|
+|BEP 1| Issues and PRs management.|
 |------|---------------------------|
 |Author| Damián Avila|
 |Status| WIP|
