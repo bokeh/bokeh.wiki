@@ -2,7 +2,7 @@
 |------|---------------------------|
 |Author| Damián Avila|
 |Status| WIP|
-|Discussion| |
+|Discussion| https://github.com/ContinuumIO/bokeh/issues/973 |
 
 These are some guidelines to deal with our **Issues** and **PRs**.
 
