@@ -9,3 +9,4 @@ Welcome to the Bokeh wiki!
 * Command line tool: https://github.com/ContinuumIO/bokeh/wiki/Command-Line-Tool
 * GIS integration: https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools
 * Object selection: https://github.com/ContinuumIO/bokeh/wiki/Object-Selection
+* BPEP 1: https://github.com/ContinuumIO/bokeh/wiki/BPEP-1:-Issues-and-PRs-management.
