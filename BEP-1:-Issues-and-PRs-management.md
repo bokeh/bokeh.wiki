@@ -8,13 +8,13 @@ These are some guidelines to deal with our **Issues** and **PRs**.
 
 # Issues
 
-**Issues** are classified by `type/class` and `time`.
+**Issues** are classified by `type`/`resol`/`class` and `time`.
 
-## `type/class`
+## `type/resol/class`
 
-We use Github labels with the prefix `type:` and `class:` to represent two different layers of classification.
+We use Github labels with the prefix `type:`, `resol:` and `class:` to represent three different layers of classification.
 
-We have a first layer of classification using four **mutually exclusive** major `types`:
+We have a first layer of classification using four **mutually exclusive** major `type`s (a sort of big "genre"):
 
 * `type: bug`, to label an issue as a bug, you need to be able to reproduce it.
 * `type: feature`, self-contained enhancements you want to work (or are working on).
@@ -25,22 +25,31 @@ We try to keep these types set as restricted as possible, so we are very conserv
 
 **Because of their *mutually exclusive* nature, you can label an issue with only one `type`.**
 
-Then, we have a second layer of classification using **NON-mutually exclusive** `class` (classifiers), such as:
+Then, we have a second layer of classification using five **mutually exclusive** major `resol`s (referencing a sort of resolution status):
+
+* `resol: invalid`, to label an issue we could not reproduce it.
+* `resol: wontfix`, we accept it as an true issue but for strong causes we decided not to fix it.
+* `resol: upstream`, those issues depending on actions of other 3rd projects.
+* `resol: duplicate`, when you have an already opened issue pointing to the same bug/problem.
+* `resol: completed`, when the bug issue is solved by agreement on discussion or bugfixes.
+
+We try to keep these resol set as restricted as possible, so we are very conservative at the time to add a new one. 
+
+**Because of their *mutually exclusive* nature, you can label an issue with only one `resol`.**
+
+Then, we have a third layer of classification using **NON-mutually exclusive** `class` (classifiers to get more resolution and cross-type grouping):
 
 * `class: docs`
 * `class: tests`
 * `class: question`
-* `class: upstream`
 * `class: python3`
-* `class: duplicate`
-* `class: wontfix`
-* `class: invalid`
+* `class: pypy`
 
 We are open to add new `class` to this set of classifiers as soon as it represent a clear new group of **Issues**. 
 
 **Because of their *NON-mutually exclusive* nature, you can label an issue with multiple `class`.**
 
-Finally, **Issues** forcedly needs to have a `type`, but they can live without a `class` as long as a new group including them arises.
+Finally, **Issues** forcedly needs to have *ONE* `type`, but they can live without a `class` as long as a new group including them arises. Also, **Issues needs to be *resolved* (finish their lives) and tagged properly using one of the `resol` labels. 
 
 ## `time`
 
@@ -64,9 +73,10 @@ We use Github labels with the prefix `status:` to represent/classify the **PR** 
 The **PRs** are classified by **mutually exclusive** labels, such as:
 
 * `status: WIP`, a.k.a as work in progress **PRs**, things we want to expose to get some early feedback.
+WIP PR can not be paused, because it is an "externalized" internal work, so it has to be the timing proposed by the developer submitting it. However, after 30 days of inactivity and for *cleaning* purpose, the WIP PR will be closed.
 * `status: ready`, the **PR** is ready for review.
 * `status: accepted`, the **PR** was reviewed and accepted to be merged in the main repo.
-* `status: paused`, the **PR** got paused after two weeks without any activity.
+* `status: paused`, the **PR** got paused after two weeks (14 days) without any activity.
 * `status: rejected`, the **PR** was reviewed and rejected to be merge in the main repo.
 * `status: superseded`, the **PR** was reviewed and contains useful ideas, so it is closed in favour of a new one.
 
