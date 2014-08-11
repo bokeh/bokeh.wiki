@@ -66,14 +66,14 @@ We have four major **mutually exclusive** milestones with different features:
 
 # PRs
 
-**PRs** are always associated/linked with **Issues**. The *natural* path is from **Issues** to **PRs**. But if you generated a new **PR** without an associated *Issue**, you have to create a new **Issue** for that PR to engage people in a general discussion, not the technical/review one which is performed in the PR itself.
+**PRs** are always associated/linked with **Issues**. The *natural* path is from **Issues** to **PRs**. But if you generated a new **PR** without an associated **Issue**, you have to create a new **Issue** for that PR to engage people in a general discussion, not the technical/review one which is performed in the PR itself.
 
 We use Github labels with the prefix `status:` to represent/classify the **PR** status.
  
 The **PRs** are classified by **mutually exclusive** labels, such as:
 
 * `status: WIP`, a.k.a as work in progress **PRs**, things we want to expose to get some early feedback.
-WIP PR can not be paused, because it is an "externalized" internal work, so it has to be the timing proposed by the developer submitting it. However, after 30 days of inactivity and for *cleaning* purpose, the WIP PR will be closed.
+WIP PR can not be paused, because it is an "externalized" internal work, so it has to be the timing proposed by the developer submitting it. However, after 1 month (30 days) of inactivity and for *cleaning* purpose, the WIP PR will be closed.
 * `status: ready`, the **PR** is ready for review.
 * `status: accepted`, the **PR** was reviewed and accepted to be merged in the main repo.
 * `status: paused`, the **PR** got paused after two weeks (14 days) without any activity.
@@ -86,4 +86,9 @@ Labels are notified by the Github notification engine, so it is useful to keep t
 
 # Assignments
 
-TODO
+Assignments are tightly synchronized with the milestone timing/organization:
+
+* Our *form* of assignment is *soft* in terms that we work collaboratively in the problems/bugs resolution, and it can be change it several times taking into account the developer available time, technical skills, and other personal preferences. But it is *hard* commitment to keep on eye and look for the the resolution. **Issues** needs a resolution and the assigned developers needs to be sure to solve the issue by him/herself or with the help of others.
+* All the **Issues** in the `current: v.x.x.x` milestone have to be assign them to somebody. When the issues are migrated from the `short-term` to the `current: v.x.x.x` one, the **need** to be assigned.
+* **Issues** in the `short-term` milestone can (or not) be assigned. But it is good practice to look into them regularly an assign some of them to yourself if you believe or want to fix those selected **Issues**.
+* **Issues** in the `long-term` milestone can not be assigned. It is a too long commitment with a low probability of occurrence, so it makes no sense to assign those issues until they began to migrate to the `short-term` milestone.
