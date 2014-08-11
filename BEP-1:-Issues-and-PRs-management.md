@@ -86,9 +86,25 @@ Labels are notified by the Github notification engine, so it is useful to keep t
 
 # Assignments
 
+## **Issues**
+
 Assignments are tightly synchronized with the milestone timing/organization:
 
 * Our *form* of assignment is *soft* in terms that we work collaboratively in the problems/bugs resolution, and it can be change it several times taking into account the developer available time, technical skills, and other personal preferences. But it is *hard* commitment to keep on eye and look for the the resolution. **Issues** needs a resolution and the assigned developers needs to be sure to solve the issue by him/herself or with the help of others.
 * All the **Issues** in the `current: v.x.x.x` milestone have to be assign them to somebody. When the issues are migrated from the `short-term` to the `current: v.x.x.x` one, the **need** to be assigned.
 * **Issues** in the `short-term` milestone can (or not) be assigned. But it is good practice to look into them regularly an assign some of them to yourself if you believe or want to fix those selected **Issues**.
 * **Issues** in the `long-term` milestone can not be assigned. It is a too long commitment with a low probability of occurrence, so it makes no sense to assign those issues until they began to migrate to the `short-term` milestone.
+
+## **PRs**
+
+We generally do not assign **PRs** for review because all we collaboratively participate in the review of all the **PRs** available at any time. Also, it does not make any sense to assign a **PR** to the developer who submitted that **PR**.
+
+# Management
+
+## self
+
+You can label or assign issues, or change milestones at any time. We believe in your well-thought analysis of the situation and your choices. But we can also disagree... there is no problem, we can discuss about that and change things easily if we achieve the consensus. We encourage labelling as a self task and let the assignments and milestones for meeting time (see below).
+
+## grouped
+
+We have weekly meetings, and we need to keep some minutes of meeting to discuss about assignments and milestones because they are things that need a community consensus and it is more easily achieved in real time interaction/discussion. We can also discuss some labels, but we encourage labelling as a self task (see above).
