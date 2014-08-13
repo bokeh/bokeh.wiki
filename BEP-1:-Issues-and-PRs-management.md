@@ -14,10 +14,10 @@ These are some guidelines to deal with our **Issues** and **Pull Requests**.
 
 The first classification is `type`, which is one of four **mutually exclusive** type values:
 
-* `type: bug`: to label an issue as a bug, you need to be able to reproduce it.
-* `type: feature`: self-contained enhancements you want to work (or are working on).
-* `type: discussion`: conversations about general problems, ideas, questions, design, etc.
-* `type: task`: things we need to be done.
+* `type: bug`: a fix for a bug or unintended behavior 
+* `type: feature`: a self-contained enhancement
+* `type: discussion`: discussion of general questions, ideas, design, etc.
+* `type: task`: something that needs to be done
 
 New `type` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
