@@ -27,11 +27,11 @@ New `type` values will only be considered after discussion in a new BEP, and mus
 
 The next classification is `reso`, which is one of five *mutually exclusive* resolution status values:
 
-* `reso: invalid`: to label an issue we could not reproduce it.
-* `reso: wontfix`: we accept it as an true issue but for strong causes we decided not to fix it.
-* `reso: upstream`: those issues depending on actions of other 3rd projects.
-* `reso: duplicate`: when you have an already opened issue pointing to the same bug/problem.
-* `reso: completed`: when the bug issue is solved by agreement on discussion or bugfixes.
+* `reso: invalid`: the reported problem cannot be reproduced, or the requested feature or task is not appropriate 
+* `reso: wontfix`: determined to be a real issue, but for strong reasons the behavior will not be changed
+* `reso: upstream`: resolution depends on actions of other 3rd projects
+* `reso: duplicate`: the issue has already been reported. (Link to original issue should be included)
+* `reso: completed`: successful and complete resolution
 
 New `reso` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
@@ -93,7 +93,7 @@ Github notifies team member when labels are changed, so it is useful to keep the
 
 ## **Issues**
 
-Our form of assignment is *soft* in that we work collaboratively on the resolution of tasks, bugs, and features. Assignments can change over time, taking into account developer availability, technical skills, and other consideratons. But an assignment is a *hard* commitment to keep an eye on an **Issue** and help guide it towards a resolution (which may include re-assigning it to others). **Issues** need a resolution and the assigned developers should be sure to solve the issue themselves or see that is is directed to another team member.
+Our form of assignment is *soft* in that we work collaboratively on the resolution of tasks, bugs, and features. Assignments can change over time, taking into account developer availability, technical skills, and other considerations. But an assignment is a *hard* commitment to keep an eye on an **Issue** and help guide it towards a resolution (which may include re-assigning it to others). **Issues** need a resolution and the assigned developers should be sure to solve the issue themselves or see that is is directed to another team member.
 
 There are some guidelines for assigning **Issues** with respect to milestones:
 
