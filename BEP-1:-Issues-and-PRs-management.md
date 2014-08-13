@@ -10,6 +10,8 @@ These are some guidelines to deal with our **Issues** and **Pull Requests** (**P
 
 **Issues** are classified by a `type` label, a `reso` (resolution) label, zero or more `tag` labels, and a `time` which is reflected in an associated milestone.
 
+**All issues must be tagged with a type as soon as possible, and before they are closed** 
+
 ### Issue types
 
 The first classification is `type`, which is one of four *mutually exclusive* type values:
