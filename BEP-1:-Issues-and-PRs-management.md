@@ -10,7 +10,7 @@ These are some guidelines to deal with our **Issues** and **Pull Requests** (**P
 
 **Issues** are classified by a `type` label, a `reso` (resolution) label, zero or more `tag` labels, and a `time` which is reflected in an associated milestone.
 
-## Issue types
+### Issue types
 
 The first classification is `type`, which is one of four *mutually exclusive* type values:
 
@@ -21,7 +21,7 @@ The first classification is `type`, which is one of four *mutually exclusive* ty
 
 New `type` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
-## Issue resolutions
+### Issue resolutions
 
 The next classification is `reso`, which is one of five *mutually exclusive* resolution status values:
 
@@ -35,7 +35,7 @@ New `reso` values will only be considered after discussion in a new BEP, and mus
 
 **All issues must be tagged with a resolution when they are closed** 
 
-## Issue tags
+### Issue tags
 
 The last classification is `tag`. These are *NON-mutually exclusive* classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. These are the current `tag` values:
 
@@ -48,7 +48,7 @@ The last classification is `tag`. These are *NON-mutually exclusive* classifiers
 
 New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: discussion`, `tag: labels`) to document the change. 
 
-## Issue times
+### Issue times
 
 We use Github milestones to represent a relative time-scale classification for **Issues**.
 
@@ -94,10 +94,15 @@ Github notifies team member when labels are changed, so it is useful to keep the
 
 Assignments are tightly synchronized with the milestone timing/organization:
 
-* Our *form* of assignment is *soft* in terms that we work collaboratively in the problems/bugs resolution, and it can be change it several times taking into account the developer available time, technical skills, and other personal preferences. But it is *hard* commitment to keep on eye and look for the the resolution. **Issues** needs a resolution and the assigned developers needs to be sure to solve the issue by him/herself or with the help of others.
-* All the **Issues** in the `current: v.x.x.x` milestone have to be assign them to somebody. When the issues are migrated from the `short-term` to the `current: v.x.x.x` one, the **need** to be assigned.
-* **Issues** in the `short-term` milestone can (or not) be assigned. But it is good practice to look into them regularly an assign some of them to yourself if you believe or want to fix those selected **Issues**.
-* **Issues** in the `long-term` milestone can not be assigned. It is a too long commitment with a low probability of occurrence, so it makes no sense to assign those issues until they began to migrate to the `short-term` milestone.
+Our *form* of assignment is *soft* in that we work collaboratively on the resolution of tasks, bugs, and features. Assignments can change over time, taking into account developer availability, technical skills, and other consideratons. But an assignment is *hard* commitment to keep an eye on an **Issue** and help guide it towards resolution (which may include re-assigning it). **Issues** need a resolution and the assigned developers should be sure to solve the issue themself or see that is is directed to another team member.
+
+There are some guidelines for assigning **Issues** with respect to milestones:
+
+* **Issues** in the `x.y.z` milestone must be assigned. 
+
+* **Issues** in the `short-term` milestone are not required to be assigned. However, it is good practice to look into this milestone regularly and assign to yourself any **Issue** that you intend to work on. 
+
+* **Issues** in the `long-term` milestone can not be assigned. 
 
 ## **Pull Requests**
 
