@@ -48,18 +48,16 @@ The last classification is `tag`. These are **NON-mutually exclusive** classifie
 
 New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: task`, `tag: labels`) to document the change. 
 
-## Issue timeline
+## Issue timelines
 
-We use Github milestones to represent a relative time-indexing classification.
+We use Github milestones to represent a relative time-scale classification for **Issues**.
 
-We have four major **mutually exclusive** milestones with different features:
+These are the current **mutually exclusive** milestones:
 
-* `current: v.x.x.x`, representing the things we need get done for the immediate next release. This milestone is created any time a new version is released, incorporating all the desired **Issues** from the `short-term` milestone (see below) and it is closed immediately after the current release.
-* `short-term`, representing the things we need to get done soon, but not before the next immediate release. This milestone is always open and it gets fed from the `long-term` milestone.
-* `long-term`, representing the things we need to get done in a medium/large time frame (and, probably, needs bigger changes as a pre-requisite). This milestone is always open and it gets fed directly from the new (unmilestoned) group.
-* `(unmilestoned)`, this is the default time-related classification for all the new **Issues** and we try to keep this set as low as possible. The **Issues** in this group can feed any milestone classification depending of the result of the contributors evaluation.
-
-**Because of their *mutually exclusive* nature, you can add an issue to only one milestone (you don't have to worried about this because this is already enforced by Github).**
+* `x.y.z`: collects issues to resolve for the next release. This milestone is created any time a new version release is planned, and incorporates all the desired **Issues** from the `short-term` milestone (see below). It is closed immediately after the release is made.
+* `short-term`: collects issues that need to be resolved soon, but not before the next release. This milestone is always open and it gets populated from the either the `long-term` milestone or from new `(unmilestoned)` issues.
+* `long-term`: collects issues that need to be resolved on a medium-to-long time frame. Such issues may require extensive work, or possibly archictecutual changes. This milestone is always open and is populated from new `(unmilestoned)` issues.
+* `(unmilestoned)`: this is the default time-related classification for all the new **Issues** and we try to keep this set as low as possible. The **Issues** in this group can feed any milestone classification depending of the result of the contributors evaluation.
 
 # Pull Requests
 
