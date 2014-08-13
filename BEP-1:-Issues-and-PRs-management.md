@@ -16,7 +16,7 @@ The first classification is `type`, which is one of four **mutually exclusive** 
 
 * `type: bug`: to label an issue as a bug, you need to be able to reproduce it.
 * `type: feature`: self-contained enhancements you want to work (or are working on).
-* `type: discussion`: conversations about general problems, ideas, design, etc.
+* `type: discussion`: conversations about general problems, ideas, questions, design, etc.
 * `type: task`: things we need to be done.
 
 New `type` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
@@ -29,7 +29,7 @@ The next classification is `reso`, which is one of five **mutually exclusive** r
 * `reso: wontfix`: we accept it as an true issue but for strong causes we decided not to fix it.
 * `reso: upstream`: those issues depending on actions of other 3rd projects.
 * `reso: duplicate`: when you have an already opened issue pointing to the same bug/problem.
-* `reso: completed`, when the bug issue is solved by agreement on discussion or bugfixes.
+* `reso: completed`: when the bug issue is solved by agreement on discussion or bugfixes.
 
 New `reso` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
