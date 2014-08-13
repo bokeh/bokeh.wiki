@@ -10,9 +10,9 @@ These are some guidelines to deal with our **Issues** and **PRs**.
 
 **Issues** are classified by `type`/`resol`/`class` and `time`.
 
-## `type/resol/class`
+## `type/reso/tag`
 
-We use Github labels with the prefix `type:`, `resol:` and `class:` to represent three different layers of classification.
+We use Github labels with the prefix `type:`, `reso:` and `tag:` to represent three different layers of classification.
 
 We have a first layer of classification using four **mutually exclusive** major `type`s (a sort of big "genre"):
 
@@ -25,31 +25,31 @@ We try to keep these types set as restricted as possible, so we are very conserv
 
 **Because of their *mutually exclusive* nature, you can label an issue with only one `type`.**
 
-Then, we have a second layer of classification using five **mutually exclusive** major `resol`s (referencing a sort of resolution status):
+Then, we have a second layer of classification using five **mutually exclusive** major `reso`s (referencing a sort of resolution status):
 
-* `resol: invalid`, to label an issue we could not reproduce it.
-* `resol: wontfix`, we accept it as an true issue but for strong causes we decided not to fix it.
-* `resol: upstream`, those issues depending on actions of other 3rd projects.
-* `resol: duplicate`, when you have an already opened issue pointing to the same bug/problem.
-* `resol: completed`, when the bug issue is solved by agreement on discussion or bugfixes.
+* `reso: invalid`, to label an issue we could not reproduce it.
+* `reso: wontfix`, we accept it as an true issue but for strong causes we decided not to fix it.
+* `reso: upstream`, those issues depending on actions of other 3rd projects.
+* `reso: duplicate`, when you have an already opened issue pointing to the same bug/problem.
+* `reso: completed`, when the bug issue is solved by agreement on discussion or bugfixes.
 
-We try to keep these resol set as restricted as possible, so we are very conservative at the time to add a new one. 
+We try to keep these reso set as restricted as possible, so we are very conservative at the time to add a new one. 
 
-**Because of their *mutually exclusive* nature, you can label an issue with only one `resol`.**
+**Because of their *mutually exclusive* nature, you can label an issue with only one `reso`.**
 
-Then, we have a third layer of classification using **NON-mutually exclusive** `class` (classifiers to get more resolution and cross-type grouping):
+Then, we have a third layer of classification using **NON-mutually exclusive** `tag` (classifiers to get more resolution and cross-type grouping):
 
-* `class: docs`
-* `class: tests`
-* `class: question`
-* `class: python3`
-* `class: pypy`
+* `tag: docs`
+* `tag: tests`
+* `tag: question`
+* `tag: py3`
+* `tag: pypy`
 
-We are open to add new `class` to this set of classifiers as soon as it represent a clear new group of **Issues**. 
+We are open to add new `tag` to this set of classifiers as soon as it represent a clear new group of **Issues**. 
 
-**Because of their *NON-mutually exclusive* nature, you can label an issue with multiple `class`.**
+**Because of their *NON-mutually exclusive* nature, you can label an issue with multiple `tag`.**
 
-Finally, **Issues** forcedly needs to have *ONE* `type`, but they can live without a `class` as long as a new group including them arises. Also, **Issues needs to be *resolved* (finish their lives) and tagged properly using one of the `resol` labels. 
+Finally, **Issues** musto have *ONE* `type`, but they can live without a `tag` as long as a new group including them arises. Also, **Issues needs to be *resolved* (finish their lives) and be tagged properly using one of the `reso` labels. 
 
 ## `time`
 
