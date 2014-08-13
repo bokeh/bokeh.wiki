@@ -46,18 +46,29 @@ The last classification is `tag`. These are **NON-mutually exclusive** classifie
 * `tag: BEP`
 * `tag: labels`
 
-New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: task`, `tag: labels`) to document the change. 
+New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: discussion`, `tag: labels`) to document the change. 
 
-## Issue timelines
+## Issue times
 
 We use Github milestones to represent a relative time-scale classification for **Issues**.
 
 These are the current **mutually exclusive** milestones:
 
-* `x.y.z`: collects issues to resolve for the next release. This milestone is created any time a new version release is planned, and incorporates all the desired **Issues** from the `short-term` milestone (see below). It is closed immediately after the release is made.
-* `short-term`: collects issues that need to be resolved soon, but not before the next release. This milestone is always open and it gets populated from the either the `long-term` milestone or from new `(unmilestoned)` issues.
-* `long-term`: collects issues that need to be resolved on a medium-to-long time frame. Such issues may require extensive work, or possibly archictecutual changes. This milestone is always open and is populated from new `(unmilestoned)` issues.
-* `(unmilestoned)`: this is the default time-related classification for all the new **Issues** and we try to keep this set as low as possible. The **Issues** in this group can feed any milestone classification depending of the result of the contributors evaluation.
+* `x.y.z`: collects issues to resolve for the next release. 
+
+This milestone is created any time a new version release is planned, and incorporates all the desired **Issues** from the `short-term` milestone (see below). It is closed immediately after the release is made.
+
+* `short-term`: collects issues that need to be resolved soon, but not before the next release. 
+
+This milestone is always open and it gets populated from the either the `long-term` milestone or from new `(unmilestoned)` issues.
+
+* `long-term`: collects issues that need to be resolved on a medium-to-long time frame. 
+
+Such issues may require extensive work, or possibly archictecutual changes. This milestone is always open and is populated from new `(unmilestoned)` issues.
+
+* `(unmilestoned)`: Newly created **Issues** that do not yet have an associated milestone. 
+
+All new issues except `type: discussion` should be assigned to a milestone as soon as possible. The **Issues** in this group can feed any milestone classification depending according to team members' evaluation.
 
 # Pull Requests
 
