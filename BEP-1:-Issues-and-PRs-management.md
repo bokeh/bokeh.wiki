@@ -103,13 +103,13 @@ Assignments are tightly synchronized with the milestone timing/organization:
 
 ## **Pull Requests**
 
-We generally do not assign **PRs** for review because everyone collaboratively participates in the review of all **PRs** available at any given time. If a **PR** submitter would like to have input from particular team members, they should "ping" those individuals by referencing their GitHub username in the discussion, e.g `@janedoe`.
+We generally do not assign **PR**'s for review because everyone collaboratively participates in the review of all **PR**'s available at any given time. If a **PR** submitter would like to have input from particular team members, they should "ping" those individuals by referencing their GitHub username in the discussion, e.g `@janedoe`.
 
 # Management
 
 ## Individual
 
-Team members can label, assign, or change issue milestones at any time. We believe in your well-thought analysis of the situation and your choices. In cases of disagreement, this is simply an opportunity to achieve consensus (see below). Everyone is especially encouraged to regard issue labeling as an individual task. 
+Team members can label, assign, or change **Issue** milestones at any time. We believe in your well-thought analysis of the situation and your choices. In cases of disagreement, this is simply an opportunity to achieve consensus (see below). Everyone is especially encouraged to regard issue labeling as an individual task. 
 
 ## Group
 
