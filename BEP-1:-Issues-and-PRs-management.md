@@ -16,8 +16,8 @@ The first classification is `type`, which is one of four **mutually exclusive** 
 
 * `type: bug`: a fix for a bug or unintended behavior 
 * `type: feature`: a self-contained enhancement
-* `type: discussion`: discussion of general questions, ideas, design, etc.
 * `type: task`: something that needs to be done
+* `type: discussion`: discussion of general questions, ideas, design, etc.
 
 New `type` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
