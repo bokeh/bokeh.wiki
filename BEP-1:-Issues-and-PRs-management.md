@@ -91,9 +91,7 @@ Github notifies team member when labels are changed, so it is useful to keep the
 
 ## **Issues**
 
-Assignments are tightly synchronized with the milestone timing/organization:
-
-Our *form* of assignment is *soft* in that we work collaboratively on the resolution of tasks, bugs, and features. Assignments can change over time, taking into account developer availability, technical skills, and other consideratons. But an assignment is *hard* commitment to keep an eye on an **Issue** and help guide it towards resolution (which may include re-assigning it). **Issues** need a resolution and the assigned developers should be sure to solve the issue themself or see that is is directed to another team member.
+Our form of assignment is *soft* in that we work collaboratively on the resolution of tasks, bugs, and features. Assignments can change over time, taking into account developer availability, technical skills, and other consideratons. But an assignment is a *hard* commitment to keep an eye on an **Issue** and help guide it towards a resolution (which may include re-assigning it to others). **Issues** need a resolution and the assigned developers should be sure to solve the issue themselves or see that is is directed to another team member.
 
 There are some guidelines for assigning **Issues** with respect to milestones:
 
