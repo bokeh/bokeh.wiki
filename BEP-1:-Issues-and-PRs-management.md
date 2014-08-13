@@ -4,7 +4,7 @@
 |Status| WIP|
 |Discussion| https://github.com/ContinuumIO/bokeh/issues/973 |
 
-These are some guidelines to deal with our **Issues** and **Pull Requests**.
+These are some guidelines to deal with our **Issues** and **Pull Requests** (**PR**'s).
 
 # Issues
 
@@ -84,7 +84,9 @@ WIP PR can not be paused, because it is an "externalized" internal work, so it h
 * `status: rejected`: reviewed and rejected for merging
 * `status: superseded`: reviewed and rejected in favour of a different **PR** for the same **Issue**
 
-Labels are notified by the Github notification engine, so it is useful to keep the status of each **PR** as close as possible with the *reality*, ie. if you realize that your **PR** needs more work after a first pass review, then change the label to `status: WIP`, so when you are ready again, you will change the label to `status: ready` and we will be notified to begin with a new round of reviews.
+**All PR's must be tagged with a status at all times** 
+
+Github notifies team member when labels are changed, so it is useful to keep the status of each **PR** as close as possible with the *reality*, e.g., if you realize that your **PR** needs more work after a first pass review, then change the label to `status: WIP`. When the **PR** is ready for review again, change the label to `status: ready` and the team will be notified to begin a new round of reviews.
 
 # Assignments
 
