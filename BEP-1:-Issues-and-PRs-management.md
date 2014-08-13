@@ -103,7 +103,7 @@ Assignments are tightly synchronized with the milestone timing/organization:
 
 ## **Pull Requests**
 
-We generally do not assign **PRs** for review because everyone collaboratively participates in the review of all **PRs** available at any given time. 
+We generally do not assign **PRs** for review because everyone collaboratively participates in the review of all **PRs** available at any given time. If a **PR** submitter would like to have input from particular team members, they should "ping" those individuals by referencing their GitHub username in the discussion, e.g `@janedoe`.
 
 # Management
 
