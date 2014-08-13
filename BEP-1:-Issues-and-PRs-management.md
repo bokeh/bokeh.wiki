@@ -8,7 +8,7 @@ These are some guidelines to deal with our **Issues** and **PRs**.
 
 # Issues
 
-**Issues** are classified by `type`/`resol`/`class` and `time`.
+**Issues** are classified by `type`/`reso`/`tag` and `time`.
 
 ## `type/reso/tag`
 
