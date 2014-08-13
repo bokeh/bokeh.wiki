@@ -12,7 +12,7 @@ These are some guidelines to deal with our **Issues** and **Pull Requests**.
 
 ## Issue types
 
-The first classification is `type`, which is one of four **mutually exclusive** type values:
+The first classification is `type`, which is one of four *mutually exclusive* type values:
 
 * `type: bug`: a fix for a bug or unintended behavior 
 * `type: feature`: a self-contained enhancement
@@ -23,7 +23,7 @@ New `type` values will only be considered after discussion in a new BEP, and mus
 
 ## Issue resolutions
 
-The next classification is `reso`, which is one of five **mutually exclusive** resolution status values:
+The next classification is `reso`, which is one of five *mutually exclusive* resolution status values:
 
 * `reso: invalid`: to label an issue we could not reproduce it.
 * `reso: wontfix`: we accept it as an true issue but for strong causes we decided not to fix it.
@@ -37,7 +37,7 @@ New `reso` values will only be considered after discussion in a new BEP, and mus
 
 ## Issue tags
 
-The last classification is `tag`. These are **NON-mutually exclusive** classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. These are the current `tag` values:
+The last classification is `tag`. These are *NON-mutually exclusive* classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. These are the current `tag` values:
 
 * `tag: docs`
 * `tag: tests`
@@ -72,21 +72,17 @@ All new issues except `type: discussion` should be assigned to a milestone as so
 
 # Pull Requests
 
-**PRs** are always associated/linked with **Issues**. The *natural* path is from **Issues** to **PRs**. But if you generated a new **PR** without an associated **Issue**, you have to create a new **Issue** for that PR to engage people in a general discussion, not the technical/review one which is performed in the PR itself.
+**PR**'s are always associated/linked with **Issues**. The *natural* path is from **Issue** to **PR**. But sometimes a new **PR** is created without an associated **Issue**. In such cases a new **Issue** should be created for that **PR** to engage people in a general discussion, not the technical review which is performed in the **PR** itself.
 
-We use Github labels with the prefix `status:` to represent/classify the **PR** status.
+We use *mutually exclusive* Github labels with the prefix `status:` to classify **PR**'s.
  
-The **PRs** are classified by **mutually exclusive** labels, such as:
-
-* `status: WIP`, a.k.a as work in progress **PRs**, things we want to expose to get some early feedback.
-WIP PR can not be paused, because it is an "externalized" internal work, so it has to be the timing proposed by the developer submitting it. However, after 1 month (30 days) of inactivity and for *cleaning* purpose, the WIP PR will be closed.
-* `status: ready`, the **PR** is ready for review.
-* `status: accepted`, the **PR** was reviewed and accepted to be merged in the main repo.
-* `status: paused`, the **PR** got paused after two weeks (14 days) without any activity.
-* `status: rejected`, the **PR** was reviewed and rejected to be merge in the main repo.
-* `status: superseded`, the **PR** was reviewed and contains useful ideas, so it is closed in favour of a new one.
-
-**Because of their *mutually exclusive* nature, you can label an issue with only one `status`.**
+* `status: WIP`: work in progress **PR**'s, things we want to expose to get some early feedback.
+WIP PR can not be paused, because it is an "externalized" internal work, so it has to be the timing proposed by the developer submitting it. However, after 1 month (30 days) of inactivity and for *cleaning* purpose, a WIP PR will be closed.
+* `status: ready`: ready for review
+* `status: accepted`: reviewed and accepted for merging
+* `status: paused`: two weeks (14 days) without any activity
+* `status: rejected`: reviewed and rejected for merging
+* `status: superseded`: reviewed and rejected in favour of a different **PR** for the same **Issue**
 
 Labels are notified by the Github notification engine, so it is useful to keep the status of each **PR** as close as possible with the *reality*, ie. if you realize that your **PR** needs more work after a first pass review, then change the label to `status: WIP`, so when you are ready again, you will change the label to `status: ready` and we will be notified to begin with a new round of reviews.
 
