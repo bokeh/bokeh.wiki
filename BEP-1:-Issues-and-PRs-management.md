@@ -76,8 +76,7 @@ All new issues except `type: discussion` should be assigned to a milestone as so
 
 We use *mutually exclusive* Github labels with the prefix `status:` to classify **PR**'s.
  
-* `status: WIP`: work in progress **PR**'s, things we want to expose to get some early feedback.
-WIP PR can not be paused, because it is an "externalized" internal work, so it has to be the timing proposed by the developer submitting it. However, after 1 month (30 days) of inactivity and for *cleaning* purpose, a WIP PR will be closed.
+* `status: WIP`: work in progress, exposed for early feedback or discussion. WIP **PR**'s cannot be paused, however, after 1 month (30 days) of inactivity, a WIP **PR** may be closed for housekeeping.
 * `status: ready`: ready for review
 * `status: accepted`: reviewed and accepted for merging
 * `status: paused`: two weeks (14 days) without any activity
