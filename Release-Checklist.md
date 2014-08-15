@@ -24,7 +24,6 @@
 6. Build tarball: 
   - ***Note:*** requires credentials for PyPI "bokeh" account
   - `python setup.py register sdist --formats=gztar,zip upload`
-  - Hided by default, log-in into PyPI and unhide it
 
 7. Conda packges (Ilan)
   - deploy release candidates to binstar
