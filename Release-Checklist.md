@@ -72,7 +72,7 @@ This release includes many bug fixes and improvements over our last recent 0.5.1
 
 See the CHANGELOG for full details.
 
-In upcoming releases, you should expect to see new layout capabilities (mulitple axes, colorbar axes, better grid plots and improved annotations), new tools, more widgets and more charts, as well as an Object Query API, R language bindings, Blaze integration and cloud hosting for Bokeh apps.
+In upcoming releases, you should expect to see new layout capabilities (multiple axes, colorbar axes, better grid plots and improved annotations), new tools, more widgets and more charts, as well as an Object Query API, R language bindings, Blaze integration and cloud hosting for Bokeh apps.
 
 Don't forget to check out the full documentation, interactive gallery, and tutorial at
 
