@@ -41,6 +41,7 @@
   - npm publish --tag <version>
 
 11. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
+  - To be done mainly on major releases.
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
 12. Announcement
