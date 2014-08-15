@@ -39,7 +39,8 @@
   - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
 10. Publish BokehJS to npmjs.org:
-  - npm publish --tag <version>
+  - ***Note:*** requires credentials for npm account. You will need to run `npm adduser` and fill with the requested data the first time.
+  - `npm publish --tag <version>`
 
 11. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
   - To be done mainly on major releases.
