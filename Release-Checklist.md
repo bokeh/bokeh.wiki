@@ -58,52 +58,51 @@
 
 Here is a previous announcement email that can be used as a template if desired:
 
-> I am happy to announce the release of Bokeh version 0.4.2!
-> 
-> Bokeh is a Python library for visualizing large and realtime datasets on the web.  Its goal is to provide elegant, concise construction of novel graphics in the style of Protovis/D3, while delivering high-performance interactivity to thin clients.  Bokeh includes its own Javascript library (BokehJS) that implements a reactive scenegraph representation of the plot, and renders efficiently to HTML5 Canvas. Bokeh works well with IPython Notebook, but can generate standalone graphics that embed into regular HTML.
-> 
-> Check out the full documentation, interactive gallery, and tutorial at
-> 
->    http://bokeh.pydata.org
-> 
-> If you are using Anaconda, you can install with conda:
-> 
->     conda install bokeh
-> 
-> Alternatively, you can install with pip:
-> 
->     pip install bokeh
-> 
-> Some of the new features in this release include:
-> 
-> * Additional Matplotlib and Seaborn compatibility (PolyCollection)
-> * Extensive tutorial with exercises and solutions added to docs
-> * new %bokeh magic for improved IPython notebook integration
-> * Windows support for bokeh-server with two new storage backends (in-memory and shelve)
-> 
-> Also, we've fixed lots of little bugs - see the CHANGELOG for full details.
-> 
-> BokehJS is also available by CDN for use in standalone javascript applications:
-> 
->     http://cdn.pydata.org/bokeh-0.4.2.js
->     http://cdn.pydata.org/bokeh-0.4.2.css
->     http://cdn.pydata.org/bokeh-0.4.2.min.js
->     http://cdn.pydata.org/bokeh-0.4.2.min.css
-> 
-> Some examples of BokehJS use can be found on the Bokeh JSFiddle page:
-> 
->     http://jsfiddle.net/user/bokeh/fiddles/
-> 
-> The release of Bokeh 0.5 is planned for late March. Some notable features we plan to include are:
-> 
-> * Abstract Rendering for semantically meaningful downsampling of large datasets
-> * Better grid-based layout system, using Cassowary.js
-> * More MPL/Seaborn/ggplot.py compatibility and examples
-> * Additional tools, improved interactions, and better plot frame
-> * Touch support
-> 
-> Issues, enhancement requests, and pull requests can be made on the Bokeh Github page: https://github.com/continuumio/bokeh
-> 
-> Questions can be directed to the Bokeh mailing list: bokeh@continuum.io
-> 
-> Special thanks to recent contributors: 
+```
+On behalf of the Bokeh team, I am very happy to announce the release of Bokeh version 0.5.2!
+
+Bokeh is a Python library for visualizing large and realtime datasets on the web.
+Its goal is to provide to developers (and domain experts) with capabilities to easily create novel and powerful visualizations that extract insight from local or remote (possibly large) data sets, and to easily publish those visualization to the web for others to explore and interact with.
+
+This release includes many bug fixes and improvements over our last recent 0.5.1 release:
+
+  * New Layout system using kiwi.js constraint solver
+  * Improved automated testing infrastructure
+  * Abstract Rendering testing, server-side downsample fixes and ISO Contours
+  * New “dashboard-like” example: https://github.com/ContinuumIO/bokeh/blob/master/examples/app/applet/stock_example.py
+
+See the CHANGELOG for full details.
+
+In upcoming releases, you should expect to see new layout capabilities (mulitple axes, colorbar axes, better grid plots and improved annotations), new tools, more widgets and more charts, as well as an Object Query API, R language bindings, Blaze integration and cloud hosting for Bokeh apps.
+
+Don't forget to check out the full documentation, interactive gallery, and tutorial at
+
+    http://bokeh.pydata.org
+
+as well as the new Bokeh IPython notebook nbviewer index (including all the tutorials) at:
+
+    http://nbviewer.ipython.org/github/ContinuumIO/bokeh-notebooks/blob/master/index.ipynb
+
+If you are using Anaconda, you can install with conda:
+
+    conda install bokeh
+
+Alternatively, you can install with pip:
+
+    pip install bokeh
+
+BokehJS is also available by CDN for use in standalone javascript applications:
+
+    http://cdn.pydata.org/bokeh-0.5.2.min.js
+    http://cdn.pydata.org/bokeh-0.5.2.min.css
+
+Issues, enhancement requests, and pull requests can be made on the Bokeh Github page: https://github.com/continuumio/bokeh
+
+Questions can be directed to the Bokeh mailing list: bokeh@continuum.io
+
+If you have interest in helping to develop Bokeh, please get involved!
+
+Cheers.
+
+Damián.
+```
