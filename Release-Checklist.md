@@ -4,14 +4,18 @@
   - `bokehjs/src/coffee/main.coffee`
   - `bokehjs/package.json`
   - `sphinx/source/conf.py`
+  - `git add .`
+  - `git commit -m"Updating Bokeh to <version>"
 
 3. Update BokehJS release in `bokehjs` directory: 
   - `grunt release`
   - `git add release`
-  - `git commit -m"updating BokehJS release to <version>"`
+  - `git commit -m"Updating BokehJS release to <version>"`
 
 4. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
   - `python changes.py -t <previous release tag>` (located in scripts directory)
+  - `git add .`
+  - `git commit -m"Updating CHANGELOG and release notes to <version>."
 
 5. Tagging: 
   - `git tag -a <version>`  
