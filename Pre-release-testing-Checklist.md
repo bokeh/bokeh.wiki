@@ -13,9 +13,11 @@
     Check if documentation is up-to-date with new features, whether enough examples are provided and whether       old ones can be erased or simplified.
    This includes:
    - Docstrings
-   - Tutorials http://bokeh.pydata.org/tutorial
-   - Written information on the site http://bokeh.pydata.org/ 
+   - Site docs: http://bokeh.pydata.org/
+   - Tutorials: http://bokeh.pydata.org/tutorial/index.html
+   - Gallery: http://bokeh.pydata.org/docs/gallery.html
 
+You can easily build the site with `make clean all` and see it with `make serve` 
 
 5. Test examples on **Chromium**, **Firefox** and **Safari**:
 
@@ -46,8 +48,3 @@
 
     **Notebooks publishing**:
     * nbconversion/nbviewer
-
-    **Site**:
-    * http://bokeh.pydata.org/
-    * http://bokeh.pydata.org/docs/gallery.html
-    * http://bokeh.pydata.org/tutorial/index.html
