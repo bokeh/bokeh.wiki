@@ -17,7 +17,7 @@
    - Tutorials: http://bokeh.pydata.org/tutorial/index.html
    - Gallery: http://bokeh.pydata.org/docs/gallery.html
 
-You can easily build the site with `make clean all` and see it with `make serve` 
+   You can easily build the site with `make clean all` and see it with `make serve` 
 
 5. Test examples on **Chromium**, **Firefox** and **Safari**:
 
