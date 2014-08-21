@@ -9,7 +9,15 @@
     * **conda**: `conda install bokeh` and then `conda update -c bokeh/channel/dev bokeh` 
     * **pip**: `pip install bokeh` and then `pip install --upgrade --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
 
-4. Test examples on **Chromium**, **Firefox** and **Safari**:
+4. Documentation: 
+    Check if documentation is up-to-date with new features, whether enough examples are provided and whether       old ones can be erased or simplified.
+   This includes:
+   - Docstrings
+   - Tutorials http://bokeh.pydata.org/tutorial
+   - Written information on the site http://bokeh.pydata.org/ 
+
+
+5. Test examples on **Chromium**, **Firefox** and **Safari**:
 
 **Note**: test not only plot/chart/app/site generation but also interactivity.
 
