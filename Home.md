@@ -13,4 +13,4 @@ Procedures and methods:
 * [Code template](https://gist.github.com/damianavila/9632346)
 * [Pre-release testing Checklist](https://github.com/ContinuumIO/bokeh/wiki/Pre-release-testing-Checklist)
 * [Release Checklist](https://github.com/ContinuumIO/bokeh/wiki/Release-Checklist)
-* [BEP 1](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
+* [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
