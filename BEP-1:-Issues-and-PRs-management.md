@@ -18,6 +18,7 @@ The first classification is `type`, which is one of four *mutually exclusive* ty
 * `type: feature`: a self-contained enhancement
 * `type: task`: something that needs to be done
 * `type: discussion`: discussion of general questions, ideas, design, etc.
+* `type: tracker` used to track external Bokeh questions or comments from StackOverflow, Twitter, etc.
 
 New `type` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
