@@ -14,7 +14,7 @@ These are some guidelines to deal with our **Issues** and **Pull Requests** (**P
 
 The first classification is `type`, which is one of four *mutually exclusive* type values:
 
-* `type: bug`: a fix for a bug or unintended behavior 
+* `type: bug`: a fix for a bug or unintended behaviour 
 * `type: feature`: a self-contained enhancement
 * `type: task`: something that needs to be done
 * `type: discussion`: discussion of general questions, ideas, design, etc.
@@ -28,7 +28,7 @@ New `type` values will only be considered after discussion in a new BEP, and mus
 The next classification is `reso`, which is one of five *mutually exclusive* resolution status values:
 
 * `reso: invalid`: the reported problem cannot be reproduced, or the requested feature or task is not appropriate 
-* `reso: wontfix`: determined to be a real issue, but for strong reasons the behavior will not be changed
+* `reso: wontfix`: determined to be a real issue, but for strong reasons the behaviour will not be changed
 * `reso: upstream`: resolution depends on actions of other 3rd projects
 * `reso: duplicate`: the issue has already been reported. (Link to original issue should be included)
 * `reso: completed`: successful and complete resolution
@@ -43,6 +43,7 @@ The last classification is `tag`. These are *NON-mutually exclusive* classifiers
 
 * `tag: docs`
 * `tag: tests`
+* `tag: regression`
 * `tag: py3`
 * `tag: pypy`
 * `tag: BEP`
