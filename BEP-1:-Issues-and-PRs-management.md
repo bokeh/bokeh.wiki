@@ -50,6 +50,16 @@ The last classification is `tag`. These are *NON-mutually exclusive* classifiers
 * `tag: BEP`
 * `tag: labels`
 
+Additionally, there are several tags to note a platform or browser specific issue:
+
+* `tag: windows`
+* `tag: osx`
+* `tag: linux`
+* `tag: firefox`
+* `tag: chrome`
+* `tag: ie`
+* `tag: safari`
+
 New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: discussion`, `tag: labels`) to document the change. 
 
 ### Issue times
