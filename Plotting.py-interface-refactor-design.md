@@ -20,8 +20,24 @@ One set of ideas we've discussed is using context managers and the `with` statem
     #  * open("demo.html", "w").write(p.html(resources="cdn"))
     #  * str = p.html_fragment(resource="inline")
 
-
 Misc
 ----
 
 Additionally, we should think about coming up with a better name for this, than just "plotting.py".  That was a goofy name I picked because I really couldn't think of anything else.
+
+Edit
+----
+A few thoughts. Although not well advertised, this will currently work (no `hold()` needed):
+
+    p = line(...)
+    p.rect(...)
+    p.circle(...)
+
+Talked wit Karan and Christine today about making `figure` actually return a blank plot so that this would work:
+
+    p = figure(...)
+    p.line(...)
+    p.rect(...)
+    p.circle(...)
+
+I have no thoughts on a better name.
