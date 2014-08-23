@@ -40,4 +40,8 @@ Talked wit Karan and Christine today about making `figure` actually return a bla
     p.rect(...)
     p.circle(...)
 
+I guess the upshot is that this this should make enabling the Context Managers fairly trivial at this point. 
+
+I think the embed api is fairly good at this point, and works across interface levels. I'm not so sure `p.html(...)` is better than just having one way, `file_html(p)` in all cases. 
+
 I have no thoughts on a better name.
