@@ -20,3 +20,8 @@ One set of ideas we've discussed is using context managers and the `with` statem
     #  * open("demo.html", "w").write(p.html(resources="cdn"))
     #  * str = p.html_fragment(resource="inline")
 
+
+Misc
+----
+
+Additionally, we should think about coming up with a better name for this, than just "plotting.py".  That was a goofy name I picked because I really couldn't think of anything else.
