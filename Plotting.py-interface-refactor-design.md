@@ -25,8 +25,8 @@ Misc
 
 Additionally, we should think about coming up with a better name for this, than just "plotting.py".  That was a goofy name I picked because I really couldn't think of anything else.
 
-Edit
-----
+Comments (Bryan)
+----------------
 A few thoughts. Although not well advertised, this will currently work (no `hold()` needed):
 
     p = line(...)
@@ -40,8 +40,8 @@ Talked wit Karan and Christine today about making `figure` actually return a bla
     p.rect(...)
     p.circle(...)
 
-I guess the upshot is that this this should make enabling the Context Managers fairly trivial at this point. 
+I guess the upshot is that this this should make enabling the Context Managers fairly trivial at this point. I'm definitely OK with getting rid of the statefulness, but we should try to do so sooner, rather than later. 
 
-I think the embed api is fairly good at this point, and works across interface levels. I'm not so sure `p.html(...)` is better than just having one way, `file_html(p)` in all cases&mdash;object, plotting, or charts api.  
+I think the `embed` api is fairly good at this point, and works across interface levels. I'm not so sure `p.html(...)` is better than just having one way, `file_html(p)` in all cases&mdash;object, plotting, or charts api.  
 
 I have no thoughts on a better name.
