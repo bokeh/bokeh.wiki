@@ -24,7 +24,6 @@
 **Note**: test not only plot/chart/app/site generation but also interactivity.
 
     **Apps**:
-    * examples/app/downloads
     * examples/app/slider_applet
     * examples/app/stocks_applet
 
