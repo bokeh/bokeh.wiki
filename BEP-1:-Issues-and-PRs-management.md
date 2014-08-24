@@ -1,7 +1,7 @@
 |BEP 1| Issues and PRs management.|
 |------|---------------------------|
 |Authors| Damián Avila, Bryan Van de Ven |
-|Status| Accepted |
+|Status| WIP |
 |Discussion| https://github.com/ContinuumIO/bokeh/issues/973 |
 
 These are some guidelines to deal with our **Issues** and **Pull Requests** (**PR**'s).
