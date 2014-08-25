@@ -45,3 +45,39 @@ I guess the upshot is that this this should make enabling the Context Managers f
 I think the `embed` api is fairly good at this point, and works across interface levels. I'm not so sure `p.html(...)` is better than just having one way, `file_html(p)` in all cases&mdash;object, plotting, or charts api.  
 
 I have no thoughts on a better name.
+
+
+Comments (Joseph)
+----------------
+
+I am surprised by the scoping rules for the with statement.  It makes sense after reading about the use cases and such, but I did not expect `p` to still be in scope after the with block.  After getting past that, the with syntax looks nice.  
+
+Fluent-style:
+
+    p = plot()
+         .size(width=500, height=500)
+         .datasource(mydataframe)
+         .rect(x,y, 0.05, 0.1)
+         .circle(a,b, 0.05)
+         .x_axis(axis(text_height=.5))
+         .show()
+
+Of course, you could just drop the `p=` at that point.  All methods on a Plot object return a plot object.  The question is what would need to be parameters and what would be a method.  Should width/height be methods?  Should size just be set in plot to begin with?  You have the same question in the `with` interface.  
+
+As I write this, I see that with and fluent are very similar.  The difference is the fluent-style provides a chaining mechanism without needing to use `with` (or its longer method names).
+
+What about multi-part plots (both layered ala `hold` and side-by side, like the layout interface)?  Nested `withs`?  Serial `withs` where the last  one puts together all of the parts?
+
+As for multi-layer plots, I just had `rect` and `circle` as methods on the plot.  What about `layer` that takes an instance instead:
+
+    p.layer(rect(....))
+     .layer(circle(....))
+
+Then plot-types are not actually bound up the interface, but could be externally imported.  (Somebody who really likes their FunkyPlotA can import and use it.)  In fluent style you could further format those plot-types.
+
+How does `with` jive with side-by-side plots?  In fluent you could do something like:
+
+    p.sub(plot().rect(...), layout(...))
+     .sub(plot().circle(...), layout(...))
+
+**Alternate names** (in no particular order): builder/build, compose/composer, director
