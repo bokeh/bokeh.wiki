@@ -16,17 +16,13 @@ Components
 
 **Selection Geometry**: object that describes a region to hittest. Has a type, and whatever attributes are appropriate for that type.  All coordinate and measures are in screen space/units.  Examples:
 
-<table>
-<tr>
-<td>
 ```
 selection:
   type : "point" 
   x    : 110 
   y    : 512
 ```
-</td>
-<td>
+
 ```
 selection:
   type   : "circle" 
@@ -34,8 +30,7 @@ selection:
   y      : 512
   radius : 5
 ```
-</td>
-<td>
+
 ```
 selection:
   type : "line" 
@@ -44,8 +39,7 @@ selection:
   x2   : 120
   y2   : 480
 ```
-</td>
-<td>
+
 ```
 selection:
   type : "rect" 
@@ -54,17 +48,13 @@ selection:
   x2   : 137
   y2   : 564
 ```
-</td>
-<td>
+
 ```
 selection:
   type : "poly" 
   xs   : [...] 
   ys   : [...]
 ```
-</td>
-</tr>
-</table>
 
 **Selection Highlight Policy**: functions that accept a glyphspec and return a new glyph spec. For example, a policy to dilate the size of glyphs might be defined:
 
