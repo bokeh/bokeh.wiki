@@ -7,12 +7,12 @@
 The aim of this BEP is to make our release process better not only specifying all the steps included but also, and more importantly, discussing about all of them to minimize the *bugs surface* after each release point. 
 
 We have a two-step release process:
-* [Pre-release Testing Check-list](https://github.com/ContinuumIO/bokeh/wiki/Pre-release-testing-check-list).
+* [Pre-release testing check list](https://github.com/ContinuumIO/bokeh/wiki/Pre-release-testing-check-list).
 
 This is mainly a testing check-list where we test the generation, upload, download, installation and function of a devel build which would be essentially our base to generated the tagged release point. 
 
 We can not add new enhancement after this devel build is uploaded but we can add documentation and tests, and obviously, we also have to fix the bugs raised in this testing period of time. 
 
-* [Release Check-list](https://github.com/ContinuumIO/bokeh/wiki/Release-Checklist).
+* [Release check list](https://github.com/ContinuumIO/bokeh/wiki/Release-check-list).
 
 This is the release process itself. You need to follow all the step described in the check-list to make a successful release.
