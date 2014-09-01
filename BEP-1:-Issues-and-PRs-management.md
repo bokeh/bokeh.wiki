@@ -88,9 +88,9 @@ All new issues except `type: discussion` should be assigned to a milestone as so
 
 **PR**'s are usually associated/linked with **Issues**. The *natural* path is from **Issue** to **PR**. But sometimes a new **PR** is created without an associated **Issue**. In such cases a new **Issue** should be created for that **PR** to engage people in a general discussion, not the technical review which is performed in the **PR** itself. 
 
-If the **PR** does not need a discussion (trivial fixes, tasks, etc), you can **avoid** the opening of an associated **Issue**, but you **have to** add a `type`, a `reso` and optionally a `tag` label as with any other common issue.
-
 When you open a **PR** and it has an associated **Issue**, you can easily link to it at the beginning of the **PR** discussion with a reference like the following: `This PR addressed #xxx`, where `xxx` is the number of the associated **Issue**. 
+
+If the **PR** does not need a discussion (trivial fixes, tasks, etc), you can **avoid** the opening of an associated **Issue**, but you **have to** add a `type`, a `reso` and, optionally, a `tag` label as with any other common **Issue**.
 
 We use *mutually exclusive* Github labels with the prefix `status:` to classify **PR**'s.
  
