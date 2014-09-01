@@ -30,12 +30,14 @@
     **Embed**:
     * examples/embed
 
-    **High level API and MPL-based compatibility**:
+    **High level API**:
     * examples/charts
-    * examples/ggplot
-    * examples/mpl	
-    * examples/pandas
-    * examples/seaborn
+
+    **MPL-based compatibility**:
+    * examples/compat/ggplot
+    * examples/compat/mpl	
+    * examples/compat/pandas
+    * examples/compat/seaborn
 
     **Medium level API**:
     * examples/plotting/file
