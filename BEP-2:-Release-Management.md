@@ -4,7 +4,7 @@
 |Status| WIP |
 |Discussion| https://github.com/ContinuumIO/bokeh/issues/1107 |
 
-Then main aim of this BEP is to make our release process better.
+The aim of this BEP is to make our release process better not only specifying all the steps included but also, and more importantly, discussing about all of them to minimize the *bugs surface* after each release point. 
 
 We have a two-step release process:
 * [Pre-release testing Checklist](https://github.com/ContinuumIO/bokeh/wiki/Pre-release-testing-Checklist).
