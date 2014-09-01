@@ -15,3 +15,4 @@ Procedures and methods:
 * [Pre-release testing Checklist](https://github.com/ContinuumIO/bokeh/wiki/Pre-release-testing-Checklist)
 * [Release Checklist](https://github.com/ContinuumIO/bokeh/wiki/Release-Checklist)
 * [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
+* [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
