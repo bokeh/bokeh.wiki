@@ -1,4 +1,4 @@
-0. [Pre-release testing Checklist](https://github.com/ContinuumIO/bokeh/wiki/Pre-release-testing-Checklist)
+0. [Pre-release testing Checklist](https://github.com/ContinuumIO/bokeh/wiki/Pre-release-testing-Checklist). You have to perform a pre-release testing over a devel build at least 3-7 days before the release date.
 
 1. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
 
