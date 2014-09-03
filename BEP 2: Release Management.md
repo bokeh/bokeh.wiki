@@ -6,7 +6,7 @@
 
 The aim of this BEP is to make our release process better not only specifying all the steps included but also, and more importantly, discussing about all of them to minimize the *bugs surface* after each release point. 
 
-We have a two-stage release process:
+We have a two-stage release process, the first one is a full-testing check-list:
 
 ## Pre-release testing check list
 
@@ -68,11 +68,11 @@ Steps:
     **Notebooks publishing**:
     * nbconversion/nbviewer
 
-After the successful achievement of all these steps, you can follow with the second stage in the Release process:
+After the successful achievement of all these steps, you can follow with the second stage in this process, the Release itself:
 
 ## Release check list
 
-This is the release process itself. You need to follow all the step described in the check-list to make a successful release.
+You need to follow all the step described in the check-list to make a successful release.
 
 Steps:
 
