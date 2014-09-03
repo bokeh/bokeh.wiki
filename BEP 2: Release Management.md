@@ -76,8 +76,6 @@ You need to follow all the step described in the check-list to make a successful
 
 Steps:
 
-0. **Pre-release testing Checklist** You have to perform a pre-release testing over a devel build at least 3-7 days before the release date.
-
 1. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
 
 2. Version number updates
