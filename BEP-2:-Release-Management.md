@@ -91,7 +91,7 @@ Steps:
   - `git commit -m"Updating BokehJS release to <version>"`
 
 4. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
-  - `python changes.py -t <previous release tag>` (located in scripts directory)
+  - `python issues.py -t <previous release tag>` (located in scripts directory)
   - `git add .`
   - `git commit -m"Updating CHANGELOG and release notes to <version>."`
 
