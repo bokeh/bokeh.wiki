@@ -85,8 +85,15 @@ Steps:
   - `git add .`
   - `git commit -m"Updating Bokeh to <version>"`
 
-3. (NOT in RC) Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
-  - `python issues.py -t <previous release tag>` (located in scripts directory)
+3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`. 
+
+   First check BEP 1 compliance with:
+  - `python issues.py -t <previous release tag>` -c (located in scripts directory)
+
+   Then you can get the formatted changelog:
+  - `python issues.py -t <previous release tag>` 
+
+   Finally add and commit the changes:
   - `git add .`
   - `git commit -m"Updating CHANGELOG and release notes to <version>."`
 
