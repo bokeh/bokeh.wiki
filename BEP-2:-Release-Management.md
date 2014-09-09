@@ -76,54 +76,49 @@ You need to follow all the step described in the check-list to make a successful
 
 Steps:
 
-1. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
+#. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
 
-2. Version number updates
+#. Version number updates
   - `bokehjs/src/coffee/main.coffee`
   - `bokehjs/package.json`
   - `sphinx/source/conf.py`
   - `git add .`
   - `git commit -m"Updating Bokeh to <version>"`
 
-3. Update BokehJS release in `bokehjs` directory: 
-  - `grunt release`
-  - `git add release`
-  - `git commit -m"Updating BokehJS release to <version>"`
-
-4. (NOT in RC) Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
+#. (NOT in RC) Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
   - `python issues.py -t <previous release tag>` (located in scripts directory)
   - `git add .`
   - `git commit -m"Updating CHANGELOG and release notes to <version>."`
 
-5. Tagging: 
+#. Tagging: 
   - `git tag -a <version>`  
   - `git push --tags`
 
-6. Build tarball: 
+#. Build tarball: 
   - ***Note:*** requires credentials for PyPI "bokeh" account
   - `python setup.py register sdist --formats=gztar,zip upload`
 
-7. Conda packges (Ilan)
+#. Conda packges (Ilan)
   - deploy release candidates to binstar
 
-8. Deploy documentation in `sphinx` directory:
+#. Deploy documentation in `sphinx` directory:
   - ***Note:*** requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
   - `fab deploy:bokeh`
 
-9. Upload BokehJS release:
+#. Upload BokehJS release:
   - Rename the css and js files including version, ie. `bokeh-[version].js`
   - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
-10. Publish BokehJS to npmjs.org:
+#. Publish BokehJS to npmjs.org:
   - ***Note:*** requires credentials for npm account. You will need to run `npm adduser` and fill with the requested data the first time.
   - `npm publish --tag <version>`
 
-11. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
+#. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
   - To be done mainly on major releases.
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
-12. Announcement
+#. Announcement
   - Message mailing lists:
         * anaconda@continuum.io
         * numpy-discussion@scipy.org
@@ -179,9 +174,6 @@ Questions can be directed to the Bokeh mailing list: bokeh@continuum.io
 
 If you have interest in helping to develop Bokeh, please get involved!
 
-Cheers.
-
-Damián.
 ```
 
 And you are done! The Release process is complete!
