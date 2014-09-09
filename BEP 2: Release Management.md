@@ -114,7 +114,7 @@ Steps:
   - `fab deploy:bokeh`
 
 8. Upload BokehJS release:
-  - Rename the css and js files including version, ie. `bokeh-[version].js`
+  - Rename the css and js files including version, ie. `bokeh-[version][.min].js`
   - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
 
 9. Publish BokehJS to npmjs.org:
