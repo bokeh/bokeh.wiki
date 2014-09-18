@@ -79,13 +79,11 @@ Steps:
 1. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
 
 2. Version number updates
-  - `bokehjs/src/coffee/main.coffee`
-  - `bokehjs/package.json`
-  - `sphinx/source/conf.py`
+  - `python version_update.py <version>` (located in scripts directory)
   - `git add .`
   - `git commit -m"Updating Bokeh to <version>"`
 
-3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`. 
+3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
 
    First check BEP 1 compliance with:
   - `python issues.py -t <previous release tag>` -c (located in scripts directory)
@@ -98,7 +96,7 @@ Steps:
   - `git commit -m"Updating CHANGELOG and release notes to <version>."`
 
 4. Tagging: 
-  - `git tag -a <version>`  
+  - `git tag -a <version>` Note: For rc candidates use the form `number-rc`, ie, `0.6.1-rc`. 
   - `git push --tags`
 
 5. Build tarball: 
