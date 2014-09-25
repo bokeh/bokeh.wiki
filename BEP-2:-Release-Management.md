@@ -120,6 +120,7 @@ Steps:
 
   In the bokehjs directory run (in some cases, you will need to run this with root provileges):
   - `npm publish --tag <version>`
+  - `npm tag bokehjs@<version> latest`
 
 10. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
   - To be done mainly on major releases.
