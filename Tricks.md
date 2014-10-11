@@ -1,3 +1,3 @@
 A place to collect some useful snippets. You can add it here if it is short or link a gist if it is a little bit longer...
 
-`BOKEH_SIMPLE_IDS=yes BOKEH_MINIFIED=no BOKEH_LOG_LEVEL=debug python color_scatter.py`
+* `BOKEH_SIMPLE_IDS=yes BOKEH_MINIFIED=no BOKEH_LOG_LEVEL=debug python color_scatter.py`
