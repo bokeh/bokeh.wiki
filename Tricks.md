@@ -1,0 +1,1 @@
+* `BOKEH_SIMPLE_IDS=yes BOKEH_MINIFIED=no BOKEH_LOG_LEVEL=debug python color_scatter.py`
