@@ -1,3 +1,9 @@
+|BEP 3| Issues and PRs management.|
+|------|---------------------------|
+|Authors| Bryan Van de Ven, Fabio Pliger and Damián Avila|
+|Status| WIP |
+|Discussion| https://github.com/bokeh/bokeh/issues/1373 |
+
 * [[Data Interface|Charts-interface#data-interface]]
 * [[Parameters|Charts-interface#parameters]]
 * [[Embedding|Charts-interface#embedding]]
