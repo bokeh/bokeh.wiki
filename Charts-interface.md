@@ -229,7 +229,7 @@ I believe this is largely similar to `Bar`, but with some fewer options for grou
 
 The basic and always available interface is the "pile of kwargs" interface:
 ```
-Histogram(df, width=400, height=400, facet="wrap", server="localhost", name="mychart", notebook=True)
+Histogram(df, width=400, height=400, facet="wrap", server="localhost", name="mychart", notebook=True, file="mychart.html")
 ```
 
 However!
@@ -241,4 +241,5 @@ with Histogram(df) as chart:
     chart.facet("wrap")
     chart.server("localhost").name("mychart")
     chart.notebook()
+    chart.file("mychart.html")
 ``` 
