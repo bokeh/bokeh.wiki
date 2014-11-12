@@ -1,5 +1,7 @@
 # Data Interface
 
+[[Histogram|Charts-interface#Histogram]]
+
 Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" (and "group" and "stack") options to show what should be possible at some point (but not necessarily immediately) because they can relate to the structure of the data. 
 
 ## Histogram
