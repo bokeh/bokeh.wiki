@@ -128,6 +128,10 @@ BoxPlot(data)
 
 **NOTE**: might also accept an `order` parameter to order the categorical axis
 
+# Violin Plot
+
+Identical to `BoxPlot`
+
 # Line
 
 Acceptable inputs basically identical to `Scatter` except also has a version that auto-generates a `range(N)` x-values. 
@@ -152,8 +156,6 @@ Line(y0, (x1, y1), y2, (x3, y3)
 **NOTE**: important generalization: each positional argument is for a single line in all of these cases
 
 **NOTE**: also accepts `facet=True`
-
-
 
 # Bar
 
