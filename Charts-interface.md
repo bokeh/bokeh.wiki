@@ -157,6 +157,23 @@ Line(y0, (x1, y1), y2, (x3, y3)
 
 **NOTE**: also accepts `facet=True`
 
+# HeatMap
+
+**NOTE**: we should deprecate the `CategoricalHeatmap` option. There should just be one `HeatMap` and it should "do the right thing" with either categorial or scalar ranges. 
+
+This one is a little different: the main input conceptually needs to be a dense 2D array of data,but there's a couple of more generalized cases we should accept. 
+
+For the dense 2d array of data case: `x` and `y` ranges can either be lists of categories, *OR* scalar (numerical) bounds. 
+
+```
+data = # dense 2D array of data 
+x = # sequence of categories OR (start, end) range
+y = # sequence of categories OR (start, end) range
+Heatmap(data, x, y)
+```
+
+**NOTE**: data can either be scalar (numerical) data, or can be categorical data, e.g. `(country * year * primary export [category])`
+
 # Bar
 
 Because of all the stacking/grouping/faceting possibilities, and how these actually directly relate to the structure of the input data, `Bar` is actually one of the most complicated cases. 
