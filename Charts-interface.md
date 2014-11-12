@@ -149,6 +149,6 @@ combination possible too:
 Line(y0, (x1, y1), y2, (x3, y3)
 ```
 
-**NOTE**: important generalization: each positional argument is for a single line
+**NOTE**: important generalization: each positional argument is for a single line in all of these cases
 
 **NOTE**: also accepts `facet=True`
