@@ -1,3 +1,6 @@
+* [[Data Interface|Charts-interface#data-interface]]
+* [[Parameters|Charts-interface#parameters]]
+
 # Data Interface
 
 * [[Histogram|Charts-interface#histogram]]
@@ -221,3 +224,16 @@ One important distinction to maintain is that the x-axis is categorical by natur
 **NOTE**: includes "pie" chart as a special case
 
 I believe this is largely similar to `Bar`, but with some fewer options for grouping.
+
+# Parameters
+
+The basic and always available interface is the "pile of kwargs" interface. However:
+
+**Epiphany**: The current "method chaining" can be used in service of context managers:
+```
+with Histogram(df) as chart:
+    chart.width(400).height(400)
+    chart.facet("wrap")
+    chart.server("localhost")
+    chart.notebook()
+``` 
