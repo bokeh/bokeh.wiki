@@ -186,4 +186,4 @@ Because of all the stacking/grouping/faceting possibilities, and how these actua
 
 # Donut/Pie 
 
-I believe this is largely identical to `Bar`
+I believe this is largely similar to `Bar`, but with some fewer options for grouping.
