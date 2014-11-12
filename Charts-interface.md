@@ -253,7 +253,12 @@ with Histogram(df) as chart:
 
 # Embedding
 
-For static embedding cases, all charts will expose `chart.plot` which is `bokeh.objects.Plot` that can be passed to any of the static embedding functions.
+For static embedding cases, all charts will expose `chart.plot` which is `bokeh.objects.Plot` that can be passed to any of the static embedding functions:
+```
+components(chart.plot, INLINE)
+file_html(chart.plot, CDN, "my plot")
+autoload_static(chart.plot, CDN, "static/plots")
+```
 
 For server embedding, all charts will expose `chart.script` which has an implementation along the lines of:
 ```
