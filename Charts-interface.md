@@ -91,7 +91,7 @@ data = # 1d iterable of dataframes
 TimeSeries(data, facet=True)
 ```
 
-In the last case it's possible 
+In the last case it's possible that there are fewer indices than series, because each data frame may have more than one non-index column. But conceptually this is no different that the general case. 
 
 Scatter
 =======
