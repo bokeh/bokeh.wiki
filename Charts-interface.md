@@ -134,7 +134,7 @@ Identical to `BoxPlot`
 
 # Line
 
-Acceptable inputs basically identical to `Scatter` except also has a version that auto-generates a `range(N)` x-values. 
+Acceptable inputs basically identical to `Scatter` except also has an additional version that auto-generates a `range(N)` x-values:
 
 generate a single line plot but implicitly use `x=range(len(y)`
 ```
@@ -147,15 +147,13 @@ generate a multiple line plots but implicitly use `x=range(len(y)` for each `y` 
 yn = # 1d iterable of any sort 
 Line(y0, y1, y2)
 ```
-
-combination possible too:
-```
-Line(y0, (x1, y1), y2, (x3, y3)
-```
-
 **NOTE**: important generalization: each positional argument is for a single line in all of these cases
 
 **NOTE**: also accepts `facet=True`
+
+# Step
+
+With regards to data inputs I believe this is largely identical to `Line`
 
 # HeatMap
 
@@ -183,6 +181,8 @@ This really will only affect the auto-choice of color mapper, from a data perspe
 [To be completed]
 
 Because of all the stacking/grouping/faceting possibilities, and how these actually directly relate to the structure of the input data, `Bar` is actually one of the most complicated cases. 
+
+One important distinction to maintain is that the x-axis is categorical by nature. 
 
 # Donut/Pie 
 
