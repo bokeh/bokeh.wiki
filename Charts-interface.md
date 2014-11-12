@@ -106,7 +106,7 @@ Scatter(x, y)
 generate possibly multiple time series overlaid on one plot (a new color for each series):
 ```
 # all vars = 1d iterable of any sort
-TimeSeries(x0, y0, x1, y1, x2, y2)
+TimeSeries((x0, y0), (x1, y1), (x2, y2))
 
 # OR 
 
@@ -127,3 +127,27 @@ BoxPlot(data)
 ```
 
 **NOTE**: might also accept an `order` parameter to order the categorical axis
+
+# Line
+
+Acceptable inputs basically identical to `Scatter` except also has a version that auto-generates a `range(N)` x-values. 
+
+generate a single line plot but implicitly use `x=range(len(y)`
+```
+y = # 1d iterable of any sort 
+Scatter(y)
+```
+
+generate a multiple line plots but implicitly use `x=range(len(y)` for each `y` series
+```
+yn = # 1d iterable of any sort 
+Scatter(y0, y1, y2)
+```
+
+combination possible too:
+```
+Scatter(y0, (x1, y1), y2, (x3, y3)
+```
+
+
+**NOTE**: also accepts `facet=True`
