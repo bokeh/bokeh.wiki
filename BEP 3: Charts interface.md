@@ -7,23 +7,23 @@
 This is a discussion BEP to discuss and design the next iteration in the charts interface.
 
 * [[Data Interface|BEP-3:-Charts-interface#data-interface]]
-* [[Parameters|Charts-interface#parameters]]
-* [[Embedding|Charts-interface#embedding]]
+* [[Parameters|BEP-3:-Charts-interface#parameters]]
+* [[Embedding|BEP-3:-Charts-interface#embedding]]
 
 # Data Interface
 
-* [[Histogram|Charts-interface#histogram]]
-* [[TimeSeries|Charts-interface#timeseries]]
-* [[Scatter|Charts-interface#scatter]]
-* [[BoxPlot|Charts-interface#boxplot]]
-* [[Violin|Charts-interface#violin]]
-* [[Dot|Charts-interface#dot]]
-* [[Line|Charts-interface#line]]
-* [[Step|Charts-interface#step]]
-* [[Area|Charts-interface#area]]
-* [[Heatmap|Charts-interface#heatmap]]
-* [[Bar|Charts-interface#bar]]
-* [[Donut|Charts-interface#donut]]
+* [[Histogram|BEP-3:-Charts-interface#histogram]]
+* [[TimeSeries|BEP-3:-Charts-interface#timeseries]]
+* [[Scatter|BEP-3:-Charts-interface#scatter]]
+* [[BoxPlot|BEP-3:-Charts-interface#boxplot]]
+* [[Violin|BEP-3:-Charts-interface#violin]]
+* [[Dot|BEP-3:-Charts-interface#dot]]
+* [[Line|BEP-3:-Charts-interface#line]]
+* [[Step|BEP-3:-Charts-interface#step]]
+* [[Area|BEP-3:-Charts-interface#area]]
+* [[Heatmap|BEP-3:-Charts-interface#heatmap]]
+* [[Bar|BEP-3:-Charts-interface#bar]]
+* [[Donut|BEP-3:-Charts-interface#donut]]
 
 
 Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" (and "group" and "stack") options to show what should be possible at some point (but not necessarily immediately) because they can relate to the structure of the data. 
