@@ -1,5 +1,7 @@
 * [[Data Interface|Charts-interface#data-interface]]
 * [[Parameters|Charts-interface#parameters]]
+* [[Embedding|Charts-interface#embedding]]
+
 
 # Data Interface
 
@@ -248,3 +250,16 @@ with Histogram(df) as chart:
     chart.notebook()
     chart.file("mychart.html")
 ``` 
+
+# Embedding
+
+For static embedding cases, all charts will expose `chart.plot` which is `bokeh.objects.Plot` that can be passed to any of the static embedding functions.
+
+For server embedding, all charts will expose `chart.script` which has an implementation along the lines of:
+```
+    @property
+    def script(self):
+        if self.session is None: 
+            return None
+        return autoload_server(self.plot, self.session)
+```
