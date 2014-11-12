@@ -180,6 +180,8 @@ This really will only affect the auto-choice of color mapper, from a data perspe
 
 # Bar
 
+[To be completed]
+
 Because of all the stacking/grouping/faceting possibilities, and how these actually directly relate to the structure of the input data, `Bar` is actually one of the most complicated cases. 
 
 # Donut/Pie 
