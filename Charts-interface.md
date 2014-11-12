@@ -1,7 +1,6 @@
 Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" options to show what should be possible at some point (but not necessarily immediately).
 
-Histogram
-=========
+# Histogram
 
 generate a single histogram of a single series on one plot plot
 ```
@@ -24,14 +23,14 @@ Histogram(data, facet=True)
 **NOTE**: the "single series" is the special case. It should promote itself to the "multiple series" case automatically and transparently. 
 
 
-TimeSeries
-==========
+# TimeSeries
+
 For time series it is important to distinguish the index. The "column names" of the "data frame" are the names of the series, and all the points from each series are plotted. 
 
 There are two possibilities: one common index shared by all the series, or each series with a distinct index of its own. 
 
-common index
-------------
+### common index
+
 If all the series have the exact same "x" coordinates, here are some ideas:
 
 generate a single time series of on one plot plot
@@ -65,8 +64,8 @@ data = # dataframe
 TimeSeries(data, facet=True)
 ```
 
-distinct indices
-----------------
+### distinct indices
+
 By definition this only has the "multiple series case"
 
 generate multiple time series overlaid on one plot (a new color for each series):
@@ -93,8 +92,7 @@ TimeSeries(data, facet=True)
 
 In the last case it's possible that there are fewer indices than series, because each data frame may have more than one non-index column. But conceptually this is no different that the general case. 
 
-Scatter
-=======
+# Scatter
 
 Here there is no need to distinguish the index, what is always needed is pairs of x/y sequences that have the same length. 
 
@@ -118,8 +116,8 @@ TimeSeries(data, x="x_column_name", y="y_column_name")
 
 **NOTE**: also accepts `facet=True` to facet multiple scatters on different plots.
 
-BoxPlot
-=======
+# BoxPlot
+
 Box plots have a categorical X-axis with a box summary for the series associated with each category. In this case, the "column names" of the "data frame" are the categories, and the data in each column is reduced to a few statistical measures that define the summary box dimensions. 
 
 generate a box plot with summary boxes for each category:
