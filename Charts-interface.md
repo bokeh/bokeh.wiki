@@ -1,11 +1,11 @@
 # Data Interface
 
-[[Histogram|Charts-interface#histogram]]
-[[TimeSeries|Charts-interface#timeseries]]
-[[Scatter|Charts-interface#scatter]]
-[[BoxPlot|Charts-interface#boxplot]]
-[[Violin|Charts-interface#violin]]
-[[Dot|Charts-interface#dot]]
+* [Histogram|Charts-interface#histogram]]
+* [[TimeSeries|Charts-interface#timeseries]]
+* [[Scatter|Charts-interface#scatter]]
+* [[BoxPlot|Charts-interface#boxplot]]
+* [[Violin|Charts-interface#violin]]
+* [[Dot|Charts-interface#dot]]
 
 
 Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" (and "group" and "stack") options to show what should be possible at some point (but not necessarily immediately) because they can relate to the structure of the data. 
