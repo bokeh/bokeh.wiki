@@ -1,3 +1,5 @@
+Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" options to show what should be possible at some point (but not necessarily immediately).
+
 Histogram
 =========
 
@@ -63,7 +65,7 @@ data = # dataframe
 TimeSeries(data, facet=True)
 ```
 
-Distinct Indices
+distinct indices
 ----------------
 By definition this only has the "multiple series case"
 
@@ -80,7 +82,7 @@ TimeSeries(data)
 
 generate multiple time series on multiple separate plots:
 ```
-data = # 1d iterable of (index, data) pairs
+data = # 1d iterable of (index, series) pairs
 TimeSeries(data, facet=True)
 
 # OR 
@@ -88,6 +90,8 @@ TimeSeries(data, facet=True)
 data = # 1d iterable of dataframes
 TimeSeries(data, facet=True)
 ```
+
+In the last case it's possible 
 
 Scatter
 =======
@@ -111,6 +115,8 @@ TimeSeries(x0, y0, x1, y1, x2, y2)
 data = # groupby of a data frame (a new color for each group)
 TimeSeries(data, x="x_column_name", y="y_column_name")
 ```
+
+**NOTE**: also accepts `facet=True` to facet multiple scatters on different plots.
 
 BoxPlot
 =======
