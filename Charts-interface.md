@@ -155,6 +155,12 @@ Line(y0, y1, y2)
 
 With regards to data inputs I believe this is largely identical to `Line`
 
+# Area
+
+With regards to data inputs I believe this is largely similar to `TimeSeries` + `Line`
+
+**NOTE** offers the option to `stack`. The hassle here will be computing the intermediate coordinates in the general case where there is more than one set of `x` coordinates (i.e. where is is more like `Line` with multiple lines, instead of like `TimeSeries` with a common index)
+
 # HeatMap
 
 **NOTE**: we should deprecate the `CategoricalHeatmap` option. There should just be one `HeatMap` and it should "do the right thing" with either categorial or scalar ranges. 
