@@ -1,6 +1,6 @@
 # Data Interface
 
-* [Histogram|Charts-interface#histogram]]
+* [[Histogram|Charts-interface#histogram]]
 * [[TimeSeries|Charts-interface#timeseries]]
 * [[Scatter|Charts-interface#scatter]]
 * [[BoxPlot|Charts-interface#boxplot]]
