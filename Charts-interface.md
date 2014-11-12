@@ -152,5 +152,3 @@ Line(y0, (x1, y1), y2, (x3, y3)
 **NOTE**: important generalization: each positional argument is for a single line
 
 **NOTE**: also accepts `facet=True`
-
-**NOTE**: probably not so useful, but could make `Scatter` auto generate x ranges too, so that they accept identical inputs (easier for implementors)
