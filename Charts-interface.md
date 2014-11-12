@@ -92,7 +92,7 @@ TimeSeries(data, facet=True)
 Scatter
 =======
 
-Here there is no need to distinguish the index
+Here there is no need to distinguish the index, what is always needed is pairs of x/y sequences that have the same length. 
 
 generate a single time series of on one plot plot
 ```
@@ -103,7 +103,7 @@ Scatter(x, y)
 
 generate possibly multiple time series overlaid on one plot (a new color for each series):
 ```
-# all vars = 1d iterable of any sort, each xn/yn pair must have the same length
+# all vars = 1d iterable of any sort
 TimeSeries(x0, y0, x1, y1, x2, y2)
 
 # OR 
