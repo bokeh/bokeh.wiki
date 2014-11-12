@@ -1,4 +1,4 @@
-Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" options to show what should be possible at some point (but not necessarily immediately).
+Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" (and "group" and "stack") options to show what should be possible at some point (but not necessarily immediately) because they can relate to the structure of the data. 
 
 # Histogram
 
@@ -152,6 +152,8 @@ Line(y0, (x1, y1), y2, (x3, y3)
 **NOTE**: important generalization: each positional argument is for a single line in all of these cases
 
 **NOTE**: also accepts `facet=True`
+
+
 
 # Bar
 
