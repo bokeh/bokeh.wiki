@@ -4,10 +4,11 @@
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/1373 |
 
+This is a discussion BEP to discuss and design the charts input interface.
+
 * [[Data Interface|Charts-interface#data-interface]]
 * [[Parameters|Charts-interface#parameters]]
 * [[Embedding|Charts-interface#embedding]]
-
 
 # Data Interface
 
