@@ -3,6 +3,8 @@
 |Authors| Bryan Van de Ven, Fabio Pliger and Damián Avila|
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/1373 |
+|Implementation| https://github.com/bokeh/bokeh/issues/1387 |
+
 
 This is a discussion BEP to discuss and design the next iteration in the charts interface.
 
