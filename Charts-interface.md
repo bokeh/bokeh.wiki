@@ -227,13 +227,18 @@ I believe this is largely similar to `Bar`, but with some fewer options for grou
 
 # Parameters
 
-The basic and always available interface is the "pile of kwargs" interface. However:
+The basic and always available interface is the "pile of kwargs" interface:
+```
+Histogram(df, width=400, height=400, facet="wrap", server="localhost", name="mychart", notebook=True)
+```
 
-**Epiphany**: The current "method chaining" can be used in service of context managers:
+However!
+
+**Epiphany**: The current "method chaining" can be kept, and used perfectly in service of context managers:
 ```
 with Histogram(df) as chart:
     chart.width(400).height(400)
     chart.facet("wrap")
-    chart.server("localhost")
+    chart.server("localhost").name("mychart")
     chart.notebook()
 ``` 
