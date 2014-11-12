@@ -1,6 +1,8 @@
+# Data Interface
+
 Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" (and "group" and "stack") options to show what should be possible at some point (but not necessarily immediately) because they can relate to the structure of the data. 
 
-# Histogram
+## Histogram
 
 generate a single histogram of a single series on one plot plot
 ```
@@ -23,7 +25,7 @@ Histogram(data, facet=True)
 **NOTE**: the "single series" is the special case. It should promote itself to the "multiple series" case automatically and transparently. 
 
 
-# TimeSeries
+## TimeSeries
 
 For time series it is important to distinguish the index. The "column names" of the "data frame" are the names of the series, and all the points from each series are plotted. 
 
@@ -94,7 +96,7 @@ TimeSeries(data, facet=True)
 
 In the last case it's possible that there are fewer indices than series, because each data frame may have more than one non-index column. But conceptually this is no different that the general case. 
 
-# Scatter
+## Scatter
 
 Here there is no need to distinguish the index, what is always needed is pairs of x/y sequences that have the same length. 
 
@@ -118,7 +120,7 @@ TimeSeries(data, x="x_column_name", y="y_column_name")
 
 **NOTE**: also accepts `facet=True` to facet multiple scatters on different plots.
 
-# BoxPlot
+## BoxPlot
 
 Box plots have a categorical X-axis with a box summary for the series associated with each category. In this case, the "column names" of the "data frame" are the categories, and the data in each column is reduced to a few statistical measures that define the summary box dimensions. 
 
@@ -132,17 +134,17 @@ BoxPlot(data)
 
 **NOTE**: can colormap by category
 
-# Violin Plot
+## Violin Plot
 
 `Violin` inputs identical to `BoxPlot` (draws violin summaries instead)
 
-# Dot
+## Dot
 
 `Dot` inputs identical to `BoxPlot` (draws a dot for each point in the series)
 
 **NOTE** options for jittering along categorical dimension
 
-# Line
+## Line
 
 Acceptable inputs basically identical to `Scatter` except also has an additional version that auto-generates a `range(N)` x-values:
 
@@ -165,13 +167,13 @@ Line(y0, y1, y2)
 
 With regards to data inputs I believe this is largely identical to `Line`
 
-# Area
+## Area
 
 With regards to data inputs I believe this is largely similar to `TimeSeries` + `Line`
 
 **NOTE** offers the option to `stack`. The hassle here will be computing the intermediate coordinates in the general case where there is more than one set of `x` coordinates (i.e. where is is more like `Line` with multiple lines, instead of like `TimeSeries` with a common index)
 
-# HeatMap
+## HeatMap
 
 **NOTE**: we should deprecate the `CategoricalHeatmap` option. There should just be one `HeatMap` and it should "do the right thing" with either categorial or scalar ranges. 
 
@@ -192,7 +194,7 @@ Heatmap(data, x, y)
 
 This really will only affect the auto-choice of color mapper, from a data perspective they are conceptually identical. 
 
-# Bar
+## Bar
 
 [To be completed]
 
@@ -200,6 +202,6 @@ Because of all the stacking/grouping/faceting possibilities, and how these actua
 
 One important distinction to maintain is that the x-axis is categorical by nature. 
 
-# Donut/Pie 
+## Donut/Pie 
 
 I believe this is largely similar to `Bar`, but with some fewer options for grouping.
