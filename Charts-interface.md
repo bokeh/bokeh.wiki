@@ -135,19 +135,22 @@ Acceptable inputs basically identical to `Scatter` except also has a version tha
 generate a single line plot but implicitly use `x=range(len(y)`
 ```
 y = # 1d iterable of any sort 
-Scatter(y)
+Line(y)
 ```
 
 generate a multiple line plots but implicitly use `x=range(len(y)` for each `y` series
 ```
 yn = # 1d iterable of any sort 
-Scatter(y0, y1, y2)
+Line(y0, y1, y2)
 ```
 
 combination possible too:
 ```
-Scatter(y0, (x1, y1), y2, (x3, y3)
+Line(y0, (x1, y1), y2, (x3, y3)
 ```
 
+**NOTE**: important generalization: each positional argument is for a single line
 
 **NOTE**: also accepts `facet=True`
+
+**NOTE**: probably not so useful, but could make `Scatter` auto generate x ranges too, so that they accept identical inputs (easier for implementors)
