@@ -172,7 +172,11 @@ y = # sequence of categories OR (start, end) range
 Heatmap(data, x, y)
 ```
 
-**NOTE**: data can either be scalar (numerical) data, or can be categorical data, e.g. `(country * year * primary export [category])`
+**NOTE**: data can either be scalar (numerical) data, or can be categorical data, examples:
+* `(country * year * primary export [category])`
+* `(country * year * total rainfall [scalar])`
+
+This really will only affect the auto-choice of color mapper, from a data perspective they are conceptually identical. 
 
 # Bar
 
