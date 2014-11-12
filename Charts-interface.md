@@ -24,7 +24,9 @@ Histogram(data, facet=True)
 
 TimeSeries
 ==========
-For time series it is important to distinguish the index. There are two possibilities: one common index shared by all the series, or each series with a distinct index of its own. 
+For time series it is important to distinguish the index. The "column names" of the "data frame" are the names of the series, and all the points from each series are plotted. 
+
+There are two possibilities: one common index shared by all the series, or each series with a distinct index of its own. 
 
 common index
 ------------
@@ -87,8 +89,32 @@ data = # 1d iterable of dataframes
 TimeSeries(data, facet=True)
 ```
 
+Scatter
+=======
+
+Here there is no need to distinguish the index
+
+generate a single time series of on one plot plot
+```
+x = # 1d iterable of any sort 
+y = # 1d iterable of any sort
+Scatter(x, y)
+```
+
+generate possibly multiple time series overlaid on one plot (a new color for each series):
+```
+# all vars = 1d iterable of any sort, each xn/yn pair must have the same length
+TimeSeries(x0, y0, x1, y1, x2, y2)
+
+# OR 
+
+data = # groupby of a data frame (a new color for each group)
+TimeSeries(data, x="x_column_name", y="y_column_name")
+```
+
 BoxPlot
 =======
+Box plots have a categorical X-axis with a box summary for the series associated with each category. In this case, the "column names" of the "data frame" are the categories, and the data in each column is reduced to a few statistical measures that define the summary box dimensions. 
 
 generate a box plot with summary boxes for each category:
 ```
