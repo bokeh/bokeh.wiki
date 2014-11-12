@@ -95,10 +95,18 @@ generate multiple time series overlaid on one plot (a new color for each series)
 data = # 1d iterable of (index, series) pairs
 TimeSeries(data)
 
+# OR
+
+TimeSeries(index0, series0, index1, series1, ...)
+
 # OR 
 
 data = # 1d iterable of dataframe
 TimeSeries(data)
+
+# OR
+
+Timeseries(df0, df1, df2, ...)
 ```
 
 generate multiple time series on multiple separate plots:
