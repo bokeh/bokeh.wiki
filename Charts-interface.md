@@ -6,6 +6,11 @@
 * [[BoxPlot|Charts-interface#boxplot]]
 * [[Violin|Charts-interface#violin]]
 * [[Dot|Charts-interface#dot]]
+* [[Line|Charts-interface#line]]
+* [[Step|Charts-interface#step]]
+* [[Area|Charts-interface#area]]
+* [[Heatmap|Charts-interface#heatmap]]
+* [[Bar|Charts-interface#bar]]
 
 
 Here I am really only concerned with the **data** formats that each plot accepts. Am including "facet" (and "group" and "stack") options to show what should be possible at some point (but not necessarily immediately) because they can relate to the structure of the data. 
@@ -171,7 +176,7 @@ Line(y0, y1, y2)
 
 **NOTE**: also accepts `facet=True`
 
-# Step
+## Step
 
 With regards to data inputs I believe this is largely identical to `Line`
 
@@ -210,6 +215,8 @@ Because of all the stacking/grouping/faceting possibilities, and how these actua
 
 One important distinction to maintain is that the x-axis is categorical by nature. 
 
-## Donut/Pie 
+## Donut
+
+**NOTE**: includes "pie" chart as a special case
 
 I believe this is largely similar to `Bar`, but with some fewer options for grouping.
