@@ -6,7 +6,7 @@
 
 This is a discussion BEP to discuss and design the next iteration in the charts interface.
 
-* [[Data Interface|Charts-interface#data-interface]]
+* [[Data Interface|BEP-3:-Charts-interface#data-interface]]
 * [[Parameters|Charts-interface#parameters]]
 * [[Embedding|Charts-interface#embedding]]
 
