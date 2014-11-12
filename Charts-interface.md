@@ -4,7 +4,7 @@ Here I am really only concerned with the **data** formats that each plot accepts
 
 generate a single histogram of a single series on one plot plot
 ```
-data = # 1d iterable of any sort
+data = # 1d iterable of scalars
 Histogram(data)
 ```
 
@@ -42,8 +42,8 @@ TimeSeries(index, data)
 
 generate possibly multiple time series overlaid on one plot (a new color for each series):
 ```
-index = # 1d iterable of any sort (of datetime values)
-data = # list of lists, dict/ordered dict of lists
+index = # 1d iterable of datetime values
+data = # list of lists, dict/ordered dict of lists 
 TimeSeries(index, data)
 
 # OR 
@@ -54,7 +54,7 @@ TimeSeries(data)
 
 generate multiple time series on multiple separate plots:
 ```
-index = # 1d iterable of any sort (of datetime values)
+index = # 1d iterable of datetime values
 data = # list of lists, dict/ordered dict of lists
 TimeSeries(index, data, facet=True)
 
@@ -70,7 +70,8 @@ By definition this only has the "multiple series case"
 
 generate multiple time series overlaid on one plot (a new color for each series):
 ```
-data = # 1d iterable of (index, data) pairs
+# here, index and series are both 1d iterables of scalars
+data = # 1d iterable of (index, series) pairs
 TimeSeries(data)
 
 # OR 
@@ -81,6 +82,7 @@ TimeSeries(data)
 
 generate multiple time series on multiple separate plots:
 ```
+# here, index and data are both 1d iterables of scalars
 data = # 1d iterable of (index, series) pairs
 TimeSeries(data, facet=True)
 
@@ -105,7 +107,7 @@ Scatter(x, y)
 
 generate possibly multiple time series overlaid on one plot (a new color for each series):
 ```
-# all vars = 1d iterable of any sort
+# all vars = 1d iterable of scalars
 TimeSeries((x0, y0), (x1, y1), (x2, y2))
 
 # OR 
@@ -146,13 +148,13 @@ Acceptable inputs basically identical to `Scatter` except also has an additional
 
 generate a single line plot but implicitly use `x=range(len(y)`
 ```
-y = # 1d iterable of any sort 
+y = # 1d iterable of scalars
 Line(y)
 ```
 
 generate a multiple line plots but implicitly use `x=range(len(y)` for each `y` series
 ```
-yn = # 1d iterable of any sort 
+yn = # 1d iterable of scalars
 Line(y0, y1, y2)
 ```
 **NOTE**: important generalization: each positional argument is for a single line in all of these cases
