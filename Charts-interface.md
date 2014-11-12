@@ -86,3 +86,14 @@ TimeSeries(data, facet=True)
 data = # 1d iterable of dataframes
 TimeSeries(data, facet=True)
 ```
+
+BoxPlot
+=======
+
+generate a box plot with summary boxes for each category:
+```
+data = # list of lists, dict/ordered dict of lists, data frame
+BoxPlot(data)
+```
+
+**NOTE**: might also accept an `order` parameter to order the categorical axis
