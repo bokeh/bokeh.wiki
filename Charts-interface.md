@@ -122,15 +122,23 @@ Box plots have a categorical X-axis with a box summary for the series associated
 
 generate a box plot with summary boxes for each category:
 ```
-data = # list of lists, dict/ordered dict of lists, data frame
+data = # list of lists, dict/ordered dict of lists, data frame, or groupby
 BoxPlot(data)
 ```
 
 **NOTE**: might also accept an `order` parameter to order the categorical axis
 
+**NOTE**: can colormap by category
+
 # Violin Plot
 
-Identical to `BoxPlot`
+`Violin` inputs identical to `BoxPlot` (draws violin summaries instead)
+
+# Dot
+
+`Dot` inputs identical to `BoxPlot` (draws a dot for each point in the series)
+
+**NOTE** options for jittering along categorical dimension
 
 # Line
 
