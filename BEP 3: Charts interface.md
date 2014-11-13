@@ -146,12 +146,12 @@ Scatter(x, y)
 generate possibly multiple time series overlaid on one plot (a new color for each series):
 ```
 # all vars = 1d iterable of scalars
-TimeSeries((x0, y0), (x1, y1), (x2, y2))
+Scatter((x0, y0), (x1, y1), (x2, y2))
 
 # OR 
 
 data = # groupby of a data frame (a new color for each group)
-TimeSeries(data, x="x_column_name", y="y_column_name")
+Scatter(data, x="x_column_name", y="y_column_name")
 ```
 
 **NOTE**: also accepts `facet=True` to facet multiple scatters on different plots.
