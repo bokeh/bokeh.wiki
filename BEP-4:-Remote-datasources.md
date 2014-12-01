@@ -2,7 +2,7 @@
 |------|---------------------------|
 |Authors| Hugo Shi|
 |Status| WIP |
-|Discussion|  |
+|Discussion| https://github.com/bokeh/bokeh/issues/1487 |
 |Implementation| Not implemented yet |
 
 ### Remote Data Sources
