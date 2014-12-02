@@ -30,6 +30,7 @@ from JSON and maintain object relationships (2 objects pointing to the same data
 
 The bokeh server is necessary for a few reasons
 -  If you want to make a plot, and retrieve it later
+-  If you want to make a selection on a plot, and retrieve the selection from the Python side.
 -  If you want to work side by side in an IPython console, and an open web browser pointing at a document
 which displays plots as you create them - then you need the websocket connection pushing new plots to the document
 -  If you want to write callbacks for events (Selections, widgets) in python.  In theory you could eliminate the server if you always worked in the notebook - in that context the IPython kernel is the proxy for the bokeh server.  The bokeh server is the python process that executes python code for a bokeh plot in all other cases
