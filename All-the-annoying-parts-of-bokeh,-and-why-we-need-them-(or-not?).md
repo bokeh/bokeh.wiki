@@ -5,6 +5,10 @@ Documents are namespaces for plot objects - we need them so that we have a coher
 
 Documents are also where we hang access controls on the bokeh server.  You can grant access to read or write to a document.  It sounds good in theory to give someone read access to a document, however in practice if one only has read access, they cannot interact with any python callbacks, so the read only mode only works if you're not relying on any python callbacks
 
+#### Applications
+My preferred mode of writing applications in Bokeh is to use the object_page decorator.  What this decorator does, is execute a function in the context of a brand new document.  This is a way to create a 
+web page that always serves up a new object graph each time someone browses to it.  IF we don't do this, every viewer will end up viewing the exact same object graph, and their state interactions will stomp on other viewers
+
 ## curdoc
 We need some sort of factory function for accessing the current document.  This is useful for 2 reasons
 
