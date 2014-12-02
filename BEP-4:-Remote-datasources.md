@@ -16,6 +16,7 @@ The scope of this dicussion is to support
 -  streaming pdates
 -  abstract rendering
 -  streaming updating plots without need for the Bokeh Server
+-  things like Ipython interact transforming blaze data sources feeding into abstract rendering
 
 With special consideration for to implement
 
