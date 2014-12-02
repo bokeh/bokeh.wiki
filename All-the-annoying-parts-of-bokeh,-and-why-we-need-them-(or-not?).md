@@ -21,7 +21,7 @@ The plot context is the top level object that stores the object graph.  We need 
 1.  We often serialize types that json can't handle (datetimes, pandas, numpy)
 2.  The bokeh json encoder also converts objects into references.  You could implement a pre-transformation step which converts a bokeh object graph into lists/dicts which are then passed into JSON.  I couldn't find an efficient way to do this without creating a copy of the object graph first, but others may have better luck.
 
-## Bokeh Refernces
+## Bokeh References
 
 1.  Bokeh objects contain pointers to other objects - these are references in the form `{'type' : typename, 'id' : id}`.  We need these so that we can serialize objects to JSON and reconstruct them
 from JSON and maintain object relationships (2 objects pointing to the same data source or range)
