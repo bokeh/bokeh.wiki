@@ -16,3 +16,5 @@ BEPs live on the GitHub wiki for the Bokeh project (i.e., right here). All BEPs 
 Pronunciation
 -------------
 BEP is to be pronounced `/biːp/` (i.e., "beep")
+
+If you have doubts about how to actually pronounce it, here you have a reference (we accept UK and US pronunciations): http://dictionary.cambridge.org/pronunciation/british/beep
