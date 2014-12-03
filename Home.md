@@ -5,7 +5,7 @@ Procedures and methods:
 * [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
 * [BEP 3: Charts Interface](https://github.com/bokeh/bokeh/wiki/BEP-3:-Charts-interface)
-* [BEP 4: Remote datasources](https://github.com/bokeh/bokeh/wiki/BEP-4:-Remote-datasources)
+* [BEP 4: Remote Datasources](https://github.com/bokeh/bokeh/wiki/BEP-4:-Remote-datasources)
 
 Working documents:
 * [Remote Data Interface](https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface)
