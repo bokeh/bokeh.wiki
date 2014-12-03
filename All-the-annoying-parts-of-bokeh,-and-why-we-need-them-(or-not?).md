@@ -20,6 +20,8 @@ We need some sort of factory function for accessing the current document.  This 
 
 The plot context is the top level object that stores the object graph.  We need this primarly for garbage collection reasons.  What does it mean to delete a plot?  Deleting a plot from Bokeh really means removing it from the plot context.  The reason we don't just delete the plot, is what do you do with all the object that the plot references.  You could remove them all, but then what if 2 plots are sharing a range or a data source.  I think we either need to use the plot context, or we need to implement reference counting + cycle detection
 
+problems with this approach:  https://github.com/bokeh/bokeh/issues/1469
+
 ## BokehJSONEncoder
 
 1.  We often serialize types that json can't handle (datetimes, pandas, numpy)
