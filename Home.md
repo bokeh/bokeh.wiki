@@ -1,6 +1,13 @@
 Welcome to the Bokeh wiki!
 
-Architectural discussions:
+Procedures and methods:
+* [BEP 0: Bokeh Enhancement Proposals](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals)
+* [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
+* [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
+* [BEP 3: Charts Interface](https://github.com/bokeh/bokeh/wiki/BEP-3:-Charts-interface)
+* [BEP 4: Remote datasources](https://github.com/bokeh/bokeh/wiki/BEP-4:-Remote-datasources)
+
+Working documents:
 * [Remote Data Interface](https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface)
 * [Selection Architecture](https://github.com/ContinuumIO/bokeh/wiki/Selection-Architecture)
 * [Server 0.4](https://github.com/ContinuumIO/bokeh/wiki/Server-0.4)
@@ -9,11 +16,4 @@ Architectural discussions:
 * [GIS integration](https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools)
 * [Object selection](https://github.com/ContinuumIO/bokeh/wiki/Object-Selection)
 * [Plotting.py interface refactor design](https://github.com/ContinuumIO/bokeh/wiki/Plotting.py-interface-refactor-design)
-
-Procedures and methods:
 * [Code template](https://gist.github.com/damianavila/9632346)
-* [BEP 0: Bokeh Enhancement Proposals](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals)
-* [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
-* [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
-* [BEP 3: Charts Interface](https://github.com/bokeh/bokeh/wiki/BEP-3:-Charts-interface)
-* [BEP 4: Remote datasources](https://github.com/bokeh/bokeh/wiki/BEP-4:-Remote-datasources)
