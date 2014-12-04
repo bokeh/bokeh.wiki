@@ -7,7 +7,9 @@ Documents are also where we hang access controls on the bokeh server.  You can g
 
 #### Applications
 My preferred mode of writing applications in Bokeh is to use the object_page decorator.  What this decorator does, is execute a function in the context of a brand new document.  This is a way to create a 
-web page that always serves up a new object graph each time someone browses to it.  IF we don't do this, every viewer will end up viewing the exact same object graph, and their state interactions will stomp on other viewers
+web page that always serves up a new object graph each time someone browses to it.  IF we don't do this, every viewer will end up viewing the exact same object graph, and their state interactions will stomp on other viewers.
+
+I think the while True loop approach should be deprecated as it's not publish/hostable
 
 ## curdoc
 We need some sort of factory function for accessing the current document.  This is useful for 2 reasons
