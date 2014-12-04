@@ -33,8 +33,10 @@ The other useful thing of the PC is it tracks the order with which top level obj
 
 ## Bokeh References
 
-1.  Bokeh objects contain pointers to other objects - these are references in the form `{'type' : typename, 'id' : id}`.  We need these so that we can serialize objects to JSON and reconstruct them
+Bokeh objects contain pointers to other objects - these are references in the form `{'type' : typename, 'id' : id}`.  We need these so that we can serialize objects to JSON and reconstruct them
 from JSON and maintain object relationships (2 objects pointing to the same data source or range)
+
+I don't think we can do anything about this - it's probably necessary.  It does get annoying though because it makes the python code hard (serialization and deserialization gets tricky), and the javascript APIs for accessing properties lazily constructs objects which makes the get/set methods a bit wierd and inconsistent (we don't currently know how to reconstruct objects inside an attr that is a dict)
 
 ## Bokeh Server
 
