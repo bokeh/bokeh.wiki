@@ -24,6 +24,8 @@ The plot context is the top level object that stores the object graph.  We need 
 
 problems with this approach:  https://github.com/bokeh/bokeh/issues/1469
 
+The other useful thing of the PC is it tracks the order with which top level objects are created - this is useful for things like the data portal, where we display a list of the users plots in the sidebar
+
 ## BokehJSONEncoder
 
 1.  We often serialize types that json can't handle (datetimes, pandas, numpy)
