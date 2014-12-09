@@ -1,4 +1,4 @@
-|BEP 5| Server Improvements|
+|BEP 5| Server Object State Fixes|
 |------|---------------------------|
 |Authors| Hugo Shi|
 |Status| WIP |
