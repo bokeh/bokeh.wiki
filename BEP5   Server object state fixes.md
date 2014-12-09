@@ -2,5 +2,5 @@
 |------|---------------------------|
 |Authors| Hugo Shi|
 |Status| WIP |
-|Discussion| https://github.com/bokeh/bokeh/issues/1487 |
+|Discussion| https://github.com/bokeh/bokeh/issues/1532 |
 |Implementation| Not implemented yet |
