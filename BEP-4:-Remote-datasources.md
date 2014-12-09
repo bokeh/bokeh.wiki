@@ -80,3 +80,12 @@ bokeh object graph in order to create applications, or in order to publish the p
 disparate copies
 -  Possibly we do something in blaze where the blaze server (or some bokeh wrapper around the blaze server)
 returns a sequence number, and the datasource can be configured to poll (Sending the latest sequence number)
+
+
+#### Proposal
+-  Long Term, we should do all of this with blaze, however in the short term I don't think we're ready for a blaze dependence yet.  This means we'll take out array management, and implement our built in server-side data storage stuff inside pytables.
+-  This means that bokeh.charts related plots which rely on data transforms won't be able to use server side data effortlessly until we move to blaze
+-  new APIs need to be added - a query request for row-based incremental updates
+-  as well as a data append operation
+-  On the object model side, the server data source will extend the ColumnDataSource.  we will modify javacript to query the data source for data, rather than accessing the data attributes directly
+-  Abstract Rendering transform information will be attached to the renderer, as ar_params maybe?
