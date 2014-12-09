@@ -35,7 +35,8 @@ This BEP will discuss several things
 -  /bokeh/<username>/<title> which renders the plot context for that document
 
 
-#### Object State 
+### Consistent Object State
+
 -  For #1469, we create a plot.  remove it, and then use the data source (which was removed when the plot was removed) in a subsequent plot.  This causes an error because the python client does not know that the object was removed, and so when it tries to use it the server does not have it
 -  We would like to introduce a vector clock, this is a version number that we increment on all bokeh documents.  
 -  The python client would also have a websocket subscription to listen for changes
