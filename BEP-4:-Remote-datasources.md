@@ -97,5 +97,6 @@ returns a sequence number, and the datasource can be configured to poll (Sending
   - The fake column data source approach is not desirable because it complicates the python API, and 
 it makes linked selections more difficult to implement
   - The extension approach is not desirable because even if we added accessor methods on the data source,  we really want to make abstract rendering queries in bulk, and not have that be dictated by the rendering order
+  - 
 -  Renderers will carry a transforms field, which will indicate things like slicing, or abstract rendering operations
 -  Server Data sources will have a polling interval field, that can be used to poll for updates or incremental updates
