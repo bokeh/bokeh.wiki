@@ -83,9 +83,17 @@ returns a sequence number, and the datasource can be configured to poll (Sending
 
 
 #### Proposal
+
+##### Long Term vs Short Term
 -  Long Term, we should do all of this with blaze, however in the short term I don't think we're ready for a blaze dependence yet.  This means we'll take out array management, and implement our built in server-side data storage stuff inside pytables.
 -  This means that bokeh.charts related plots which rely on data transforms won't be able to use server side data effortlessly until we move to blaze
+
+##### Bokeh Server
 -  new APIs need to be added - a query request for row-based incremental updates
 -  as well as a data append operation
--  On the object model side, the server data source will extend the ColumnDataSource.  we will modify javacript to query the data source for data, rather than accessing the data attributes directly
--  Abstract Rendering transform information will be attached to the renderer, as ar_params maybe?
+
+##### bokehjs
+-  On the object model side, the server data source will extend the ColumnDataSource.  We will modify the javascript so that we only access the data source using `@get_column` and `@columns`.
+That way the underlying 
+-  Renderers will carry a transforms field, which will indicate things like slicing, or abstract rendering operations
+-  Server Data sources will have a polling interval field, that can be used to poll for updates or incremental updates
