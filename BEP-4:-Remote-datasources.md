@@ -93,7 +93,9 @@ returns a sequence number, and the datasource can be configured to poll (Sending
 -  as well as a data append operation
 
 ##### bokehjs
--  On the object model side, the server data source will extend the ColumnDataSource.  We will modify the javascript so that we only access the data source using `@get_column` and `@columns`.
-That way the underlying 
+-  We had discussed 2 approaches - one where a fake ColumnDataSouce is created for each renderer, and presents the in-memory view for the renderer, populated by the ServerDataSource.  The other was to have the ServerDataSource extend the ColumnDataSource, and refactor the code to call accessor methods on the DataSource object
+  - The fake column data source approach is not desirable because it complicates the python API, and 
+it makes linked selections more difficult to implement
+  - The extension approach is not desirable because even if we added accessor methods on the data source,  we really want to make abstract rendering queries in bulk, and not have that be dictated by the rendering order
 -  Renderers will carry a transforms field, which will indicate things like slicing, or abstract rendering operations
 -  Server Data sources will have a polling interval field, that can be used to poll for updates or incremental updates
