@@ -68,9 +68,9 @@ We use Github milestones to represent a relative time-scale classification for *
 
 These are the current **mutually exclusive** milestones:
 
-* `x.y.z`: collects issues to resolve for the next release. 
+* `x.y.z`: collects issues to resolve for the next release.
 
-This milestone is created any time a new version release is planned, and incorporates all the desired **Issues** from the `short-term` milestone (see below). It is closed immediately after the release is made.
+This milestone is created any time a new version release is planned, and incorporates all the desired **Issues** from the `short-term` milestone (see below). It is closed immediately after the release is made. In some situations, usually when you are handling point and major releases concurrently, more than one `x.y.z` milestones can co-exist.
 
 * `short-term`: collects issues that need to be resolved soon, but not before the next release. 
 
@@ -97,7 +97,7 @@ We use *mutually exclusive* Github labels with the prefix `status:` to classify 
 * `status: WIP`: work in progress, exposed for early feedback or discussion. WIP **PR**'s cannot be paused, however, after 1 month (30 days) of inactivity, a WIP **PR** may be closed for housekeeping.
 * `status: ready`: ready for review
 * `status: accepted`: reviewed and accepted for merging
-* `status: paused`: two weeks (14 days) without any activity
+* `status: paused`: two weeks (14 days) without any activity. A paused PR will be closed after 1 month (30 days) of further inactivity.
 * `status: rejected`: reviewed and rejected for merging
 * `status: superseded`: reviewed and rejected in favour of a different **PR** for the same **Issue**
 
