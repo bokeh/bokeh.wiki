@@ -84,10 +84,18 @@ returns a sequence number, and the datasource can be configured to poll (Sending
 
 #### Proposal
 
-##### Long Term vs Short Term
--  Long Term, we should do all of this with blaze, however in the short term I don't think we're ready for a blaze dependence yet.  This means we'll take out array management, and implement our built in server-side data storage stuff inside pytables.
--  This means that bokeh.charts related plots which rely on data transforms won't be able to use server side data effortlessly until we move to blaze
-
+##### MultiUser Blaze Server
+-  Implement a multi user blaze server
+-  This server will have a single user and a multi user mode similar to how the bokeh server has both modes
+-  The server will also have global sources which are defined via a script which has no user affiliation
+and can only be modified by admin users
+-  Necessary endpoints
+  - datashape (from blaze)
+  - compute (from blaze)
+  - upload 
+  - append (for selected file formats)
+-  In addition, the bokeh server will add one more endpoint for abstract rendering
+ 
 ##### Bokeh Server
 -  new APIs need to be added - a query request for row-based incremental updates
 -  as well as a data append operation
