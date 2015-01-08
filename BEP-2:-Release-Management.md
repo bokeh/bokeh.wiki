@@ -109,7 +109,7 @@ Steps:
 7. Deploy documentation in `sphinx` directory:
   - ***Note:*** requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
-  - `fab deploy:bokeh`
+  - `fab deploy`
 
 8. Upload BokehJS release:
   - Rename the css and js files (located in bokehjs/build/js or css) including version and minified status, ie. `bokeh-0.6.0.js` and `bokeh-0.6.0.min.js`
