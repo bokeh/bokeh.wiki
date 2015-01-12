@@ -38,27 +38,31 @@ New `reso` values will only be considered after discussion in a new BEP, and mus
 
 **All issues must be tagged with a resolution when they are closed** 
 
+### Issue platform
+
+Another classification is `plat`. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to note a platform or browser specific dependency. These are the current `plat` values:
+
+* `plat: windows`
+* `plat: osx`
+* `plat: linux`
+* `plat: firefox`
+* `plat: chrome`
+* `plat: ie`
+* `plat: safari`
+
 ### Issue tags
 
 The last classification is `tag`. These are *NON-mutually exclusive* classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. These are the current `tag` values:
 
+* `tag: BEP`
+* `tag: bokehjs`
 * `tag: docs`
-* `tag: tests`
-* `tag: regression`
+* `tag: examples`
+* `tag: labels`
 * `tag: py3`
 * `tag: pypy`
-* `tag: BEP`
-* `tag: labels`
-
-Additionally, there are several tags to note a platform or browser specific issue:
-
-* `tag: windows`
-* `tag: osx`
-* `tag: linux`
-* `tag: firefox`
-* `tag: chrome`
-* `tag: ie`
-* `tag: safari`
+* `tag: regression`
+* `tag: tests`
 
 New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: discussion`, `tag: labels`) to document the change. 
 
