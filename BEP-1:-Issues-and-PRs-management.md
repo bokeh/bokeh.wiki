@@ -52,7 +52,7 @@ Another classification is `plat`. These are optional, *NON-mutually exclusive* c
 
 ### Issue tags
 
-The last classification is `tag`. These are *NON-mutually exclusive* classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. These are the current `tag` values:
+The last classification is `tag`. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. These are the current `tag` values:
 
 * `tag: BEP`
 * `tag: bokehjs`
