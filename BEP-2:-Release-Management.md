@@ -18,7 +18,7 @@ Steps:
 
 1. Create a devel build and upload to binstar. Also upload the devel docs to the Bokeh site.
 
-    a. Create dev branch
+    a. Create a "dev" branch
 
     b. Version number updates
       - `python version_update.py <version>-dev` (located in scripts directory)
