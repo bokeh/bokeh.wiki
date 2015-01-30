@@ -1,7 +1,7 @@
 |BEP 2| Issues and PRs management.|
 |------|---------------------------|
 |Authors| Damián Avila, Bryan Van de Ven |
-|Status| WIP |
+|Status| Implemented |
 |Discussion| https://github.com/ContinuumIO/bokeh/issues/1107 |
 
 The aim of this BEP is to make our release process better not only specifying all the steps included but also, and more importantly, discussing about all of them to minimize the *bugs surface* after each release point. 
@@ -18,17 +18,21 @@ Steps:
 
 1. Create a devel build and upload to binstar: `./build_and_upload.sh` script on bokeh repo.
 
+  a.
+
+  b.
+
 2. Installation in **OSX**, **Linux** and **Win**:
     * **conda**: `conda install -c bokeh/channel/dev bokeh`
     * **pip**: `pip install --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
-    * **source**: go to https://binstar.org/bokeh/bokeh/files, download the tar.gz archive, unpack it, cd into the distribution root directory and run `python setup.py install`.
+    * **source**: go to https://binstar.org/bokeh/bokeh/files, download the tar.gz archive, unpack it, cd into the distribution root directory and run `python setup.py install`. You can also try pip-based installation from the tar.gz file with `pip install bokeh-0.X.X.dev.xxxxxx.tar.gz`.
 
 3. Update in **OSX**, **Linux** and **Win**:
     * **conda**: `conda install bokeh` and then `conda update -c bokeh/channel/dev bokeh` 
     * **pip**: `pip install bokeh` and then `pip install --upgrade --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
 
 4. Documentation: 
-    Check if documentation is up-to-date with new features, whether enough examples are provided and whether       old ones can be erased or simplified.
+    Check if documentation is up-to-date with new features, whether enough examples are provided and whether old ones can be erased or simplified.
    This includes:
    - Docstrings
    - Site docs: http://bokeh.pydata.org/
@@ -38,6 +42,53 @@ Steps:
    You can easily build the site with `make clean all` and see it with `make serve` 
 
 5. Test examples on **Chromium**, **Firefox** and **Safari**:
+
+**Note**: You need to install some additional libraries to test all the machinery:
+
+In conda py27 naive, tests needs: 
+
+    nose
+    mock
+    beautiful-soup
+    abstract-rendering
+    websocket-client
+
+    ggplot
+    seaborn
+    icalendar
+    sympy
+
+    pip
+    arraymanagement (from pip)
+    PIL (for AR)
+
+In conda py34 naive, test needs:
+
+    nose
+    mock
+    beautiful-soup
+    abstract-rendering
+
+    ggplot
+    seaborn
+    icalendar
+    sympy
+
+In pip py27 naive, test needs:
+
+    nose
+    mock
+    beautifulsoup4
+    abstract-rendering
+    scipy
+
+In pip py34 naive, test needs:
+
+    nose
+    mock
+    beautifulsoup4
+    abstract-rendering (installation in py34 with pip is currently failing)
+    scipy
 
 **Note**: test not only plot/chart/app/site generation but also interactivity.
 
