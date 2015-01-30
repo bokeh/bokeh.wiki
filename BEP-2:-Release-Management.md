@@ -19,10 +19,12 @@ Steps:
 1. Create a devel build and upload to binstar. Also upload the devel docs to the Bokeh site.
 
     a. Create dev branch
+
     b. Version number updates
       - `python version_update.py <version>-dev` (located in scripts directory)
       - `git add .`
       - `git commit -m "Updating Bokeh to <version>-dev"`
+
     c. `./build_and_upload.sh -u username -k APIkey`
 
 **Note**: This script requires Rackspace username and APIkey credentials. The script also upload the devel docs into `http://bokeh.pydata.org/en/dev/` (requires SSH key for "bokeh" account on pydata.org).
