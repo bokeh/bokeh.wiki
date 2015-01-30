@@ -16,11 +16,16 @@ We can not add new enhancement after this devel build is uploaded but we can add
 
 Steps:
 
-1. Create a devel build and upload to binstar: `./build_and_upload.sh` script on bokeh repo.
+1. Create a devel build and upload to binstar. Also upload the devel docs to the Bokeh site.
 
-  a.
+    a. Create dev branch
+    b. Version number updates
+      - `python version_update.py <version>-dev` (located in scripts directory)
+      - `git add .`
+      - `git commit -m "Updating Bokeh to <version>-dev"`
+    c. `./build_and_upload.sh -u username -k APIkey`
 
-  b.
+**Note**: This script requires Rackspace username and APIkey credentials. The script also upload the devel docs into `http://bokeh.pydata.org/en/dev/` (requires SSH key for "bokeh" account on pydata.org).
 
 2. Installation in **OSX**, **Linux** and **Win**:
     * **conda**: `conda install -c bokeh/channel/dev bokeh`
@@ -134,12 +139,12 @@ You need to follow all the step described in the check-list to make a successful
 
 Steps:
 
-1. Suggest creating release branch, e.g "release_x.y.z" to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
+1. Create a release branch (e.g "release_x.y.z") to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
 
 2. Version number updates
   - `python version_update.py <version>` (located in scripts directory)
   - `git add .`
-  - `git commit -m"Updating Bokeh to <version>"`
+  - `git commit -m "Updating Bokeh to <version>"`
 
 3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst`
 
@@ -151,27 +156,27 @@ Steps:
 
    Finally add and commit the changes:
   - `git add .`
-  - `git commit -m"Updating CHANGELOG and release notes to <version>."`
+  - `git commit -m "Updating CHANGELOG and release notes to <version>."`
 
 4. Tagging: 
   - `git tag -a <version>` Note: For rc candidates use the form `number-rc`, ie, `0.6.1-rc`. 
   - `git push --tags`
 
 5. Build tarball: 
-  - ***Note:*** requires credentials for PyPI "bokeh" account
+  - **Note:** requires credentials for PyPI "bokeh" account
   - `python setup.py register sdist --formats=gztar,zip upload`
 
 6. Conda packges (Ilan)
   - deploy release candidates to binstar
 
 7. Deploy documentation in `sphinx` directory:
-  - ***Note:*** requires SSH key for "bokeh" account on pydata.org
+  - **Note:** requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
   - `fab deploy`
 
 8. Upload BokehJS release:
-  - Rename the css and js files (located in bokehjs/build/js or css) including version and minified status, ie. `bokeh-0.6.0.js` and `bokeh-0.6.0.min.js`
-  - upload to CDN at `https://mycloud.rackspace.com` (Troy or Bryan)
+  - **Note:** requires Rackspace username and APIkey.
+  - `./upload_js_css.sh -u username -k APIkey` (located in scripts directory)
 
 9. Publish BokehJS to npmjs.org:
   - ***Note:*** requires credentials for npm account. You will need to run `npm adduser` and fill with the requested data the first time.
