@@ -41,7 +41,7 @@ Steps:
 
    You can easily build the site with `make clean all` and see it with `make serve` 
 
-5. Test examples on **Chromium**, **Firefox** and **Safari**:
+5. General tests and examples on **Chromium**, **Firefox** and **Safari**:
 
 **Note**: You need to install some additional libraries to test all the machinery:
 
@@ -93,11 +93,18 @@ In pip py34 naive, test needs:
 **Note**: test not only plot/chart/app/site generation but also interactivity.
 
     **Apps**:
+    * examples/app/crossfilter
     * examples/app/slider_applet
     * examples/app/stocks_applet
 
     **Embed**:
-    * examples/embed
+    * examples/embed/simple
+    * examples/embed/slideshow
+    * examples/embed/spectogram
+    * examples/embed/*.*
+
+    **CLI**:
+    * examples/cli/*.*
 
     **MPL-based compatibility**:
     * examples/compat/ggplot
