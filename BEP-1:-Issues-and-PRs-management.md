@@ -62,6 +62,7 @@ The last classification is `tag`. These are optional, *NON-mutually exclusive* c
 * `tag: py3`
 * `tag: pypy`
 * `tag: regression`
+* `tag: starter`
 * `tag: tests`
 
 New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: discussion`, `tag: labels`) to document the change. 
