@@ -89,6 +89,8 @@ Such issues may require extensive work, or possibly archictecutual changes. This
 
 All new issues except `type: discussion` should be assigned to a milestone as soon as possible. The **Issues** in this group can feed any milestone classification depending according to team members' evaluation.
 
+**NOTE**: The milestone should be updated when the work on the issue is started or, at the latest, when the PR is merged.
+
 # Pull Requests
 
 **PR**'s are usually associated/linked with **Issues**. The *natural* path is from **Issue** to **PR**. But sometimes a new **PR** is created without an associated **Issue**. In such cases a new **Issue** should be created for that **PR** to engage people in a general discussion, not the technical review which is performed in the **PR** itself. 
