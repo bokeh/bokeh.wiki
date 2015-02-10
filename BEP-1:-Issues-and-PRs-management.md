@@ -89,7 +89,7 @@ Such issues may require extensive work, or possibly archictecutual changes. This
 
 All new issues except `type: discussion` should be assigned to a milestone as soon as possible. The **Issues** in this group can feed any milestone classification depending according to team members' evaluation.
 
-**The milestone should be updated when the work on the *Issue* is started or, at the latest, when the *PR* is merged.**
+If you start to work in an **Issue** from the `short-term` or `long-term` milestones, the milestone should be updated accordingly.
 
 # Pull Requests
 
