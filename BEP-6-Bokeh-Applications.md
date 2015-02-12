@@ -3,7 +3,7 @@
 |Authors| Hugo Shi|
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/1533 |
-|Implementation| Not implemented yet |
+|Implementation| Mostly implemented by #1881 |
 
 This is an attempt to unify creating bokeh applets inside, for example IPython, and deploying it to the bokeh server.
 
