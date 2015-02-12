@@ -3,7 +3,7 @@
 |Authors| Hugo Shi|
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/1487 |
-|Implementation| Not implemented yet |
+|Implementation| Mostly implemented by #1713 |
 
 ### Remote Data Sources
 This is a discussion of how Bokeh should integrate with remote data sources
