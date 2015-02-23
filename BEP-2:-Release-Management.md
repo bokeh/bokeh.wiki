@@ -161,8 +161,8 @@ Steps:
   - `git commit -m "Updating CHANGELOG and release notes to <version>."`
 
 4. Tagging: 
-  - `git tag -a <version>` Note: For rc candidates use the form `number-rc`, ie, `0.6.1-rc`. 
-  - `git push --tags`
+  - `git tag -a <version> -m "Release <version>` Note: For rc candidates use the form `number-rc`, ie, `0.6.1-rc`. 
+  - `git push origin <version>`
 
 5. Build tarball: 
   - **Note:** requires credentials for PyPI "bokeh" account
@@ -178,7 +178,7 @@ Steps:
 
 8. Upload BokehJS release:
   - **Note:** requires Rackspace username and APIkey.
-  - `./upload_js_css.sh -u username -k APIkey` (located in scripts directory)
+  - `./upload_js_css.sh -t <version> -u username -k APIkey` (located in scripts directory)
 
 9. Publish BokehJS to npmjs.org:
   - ***Note:*** requires credentials for npm account. You will need to run `npm adduser` and fill with the requested data the first time.
@@ -191,7 +191,10 @@ Steps:
   - To be done mainly on major releases.
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
 
-11. Announcement
+11. Make a "release" PR
+  - `git push origin released_<version>` 
+
+12. Announcement
   - Message mailing lists:
         * anaconda@continuum.io
         * numpy-discussion@scipy.org
@@ -204,61 +207,40 @@ Steps:
 Here is a previous announcement email that can be used as a template if desired:
 
 ```
-On behalf of the Bokeh team, I am very happy to announce the release of Bokeh version 0.7!
+Hi all,
 
-Bokeh is a Python library for visualizing large and realtime datasets on the web.
-Its goal is to provide to developers (and domain experts) with capabilities to easily create novel and powerful visualizations that extract insight from local or remote (possibly large) data sets, and to easily publish those visualization to the web for others to explore and interact with.
+We are excited to announce the release of version 0.8.1 of Bokeh, an interactive web plotting library for Python... and other languages!  This minor release includes many bug fixes and docs improvements:
 
-This release includes many major new features:
+* Fixed HoverTool
+* Fixed Abstract Rendering implementation and docs
+* Fixed Charts gallery and docs
+* Removed leftovers from the old plotting API implementation
+* Some other minor docs fixes
 
-* IPython widgets and animations without a Bokeh server
-* Touch UI working for tools on mobile devices
-* Vastly improved linked data table
-* More new (and improving) bokeh.charts (high level charting interface)
-* Color mappers on the python side
-* Improved toolbar
-* Many new tools: lasso, poly, and point selection, crosshair inspector
+See the CHANGELOG for full details.
 
-Check our blog post: http://continuum.io/blog/bokeh-0.7, to watch some of these tools in action! And you can also see the CHANGELOG for full details.
+If you are using Anaconda/minoconda, you can install with conda:
 
-We would like to mention that the Github Organization for Bokeh is growing! This organization was already home to bokeh-scala and bokeh.jl, and now the Bokeh project itself has a new home there as well, located at https://github.com/bokeh/bokeh. Anyone interested in developing new language bindings for Bokeh is encouraged to contact us about hosting your project under this organization.
+       conda install bokeh
 
-Also, the release of Bokeh 0.8 should happen in early 2015. Some notable features we intend to work on are:
+Alternatively, you can install with pip:
 
-* Simplifying production and multi-user Bokeh server deployments
-* Colorbar axis and axis location inspectors
-* Better support for maps and projections
+       pip install bokeh
 
-As usual, don't forget to check out the full documentation, interactive gallery, and tutorial at
-
-    http://bokeh.pydata.org
-
-as well as the Bokeh IPython notebook nbviewer index (including all the tutorials) at:
-
-    http://nbviewer.ipython.org/github/bokeh/bokeh-notebooks/blob/master/index.ipynb
-
-To install the latest release, if you are using Anaconda, you can install it with conda:
-
-    conda install bokeh
-
-Alternatively, you can install it with pip:
-
-    pip install bokeh
+Developer builds are also now made available to get features in the hands of interested users more quickly. See the Developer Builds section in the documentation for more details.
 
 BokehJS is also available by CDN for use in standalone Javascript applications:
 
-    http://cdn.pydata.org/bokeh-0.7.0.min.js
-    http://cdn.pydata.org/bokeh-0.7.0.min.css
+* http://cdn.pydata.org/bokeh/release/bokeh-0.8.1.min.js
+* http://cdn.pydata.org/bokeh/release/bokeh-0.8.1.min.css
 
-Finally, BokehJS is also installable with the Node Package Manager.
+Finally, BokehJS is also installable with the Node Package Manager at https://www.npmjs.com/package/bokehjs
 
 Issues, enhancement requests, and pull requests can be made on the Bokeh Github page: https://github.com/bokeh/bokeh
 
 Questions can be directed to the Bokeh mailing list: bokeh@continuum.io
 
-Thank you for your attention!
-
-Damián
+Cheers!
 ```
 
 And you are done! The Release process is complete!
