@@ -148,7 +148,7 @@ Steps:
   - `git add .`
   - `git commit -m "Updating Bokeh to <version>"`
 
-3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst` and create a <version>.rst in `sphinx/source/docs/releases`
+3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst` and create a `<version>.rst` in `sphinx/source/docs/releases`
 
    First check BEP 1 compliance with:
   - `python issues.py -t <previous release tag>` -c (located in scripts directory)
