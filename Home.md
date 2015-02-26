@@ -18,4 +18,4 @@ Working documents:
 * [GIS integration](https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools)
 * [Object selection](https://github.com/ContinuumIO/bokeh/wiki/Object-Selection)
 * [Plotting.py interface refactor design](https://github.com/ContinuumIO/bokeh/wiki/Plotting.py-interface-refactor-design)
-* [Code template](https://gist.github.com/damianavila/9632346)
+* [Code template](https://github.com/bokeh/bokeh/wiki/bokeh_template.py)
