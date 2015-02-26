@@ -3,15 +3,15 @@
 
 A longer description that spans multiple lines. Explain the purpose of the
 file and provide a short list of the key classes/functions it contains.  This
-is the docstring shown when some does 'import foo;foo?' in IPython, so it
+is the docstring shown when some does 'import foo; foo?' in IPython, so it
 should be reasonably useful and informative.
 """
 #-----------------------------------------------------------------------------
-# Copyright (c) 2012 - 2014, Continuum Analytics, Inc. All rights reserved.
+# Copyright (c) 2012 - 2015, Continuum Analytics, Inc. All rights reserved.
 #
 # Powered by the Bokeh Development Team.
 #
-# The full license is in the file LICENCE.txt, distributed with this software.
+# The full license is in the file LICENSE.txt, distributed with this software.
 #-----------------------------------------------------------------------------
 
 #-----------------------------------------------------------------------------
@@ -29,13 +29,13 @@ should be reasonably useful and informative.
 
 # Third-party imports
 
-# Our own imports
+# Bokeh imports
 
 
 # [remove this comment in production]
 #
 # Use broad section headers like this one that make it easier to navigate the
-# file, with descriptive titles.  For complex classes, simliar (but indented)
+# file, with descriptive titles.  For complex classes, similar (but indented)
 # headers are useful to organize the internal class structure.
 
 #-----------------------------------------------------------------------------
