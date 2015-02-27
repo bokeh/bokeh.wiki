@@ -16,18 +16,18 @@ We can not add new enhancement after this devel build is uploaded but we can add
 
 Steps:
 
-1. Create a devel build and upload to binstar. Also upload the devel docs to the Bokeh site.
+1. Create a devel build or release candidate.
 
-    a. Create a "dev" branch
+Go to the script folder and run:
 
-    b. Version number updates
-      - `python version_update.py <version>-dev` (located in scripts directory)
-      - `git add .`
-      - `git commit -m "Updating Bokeh to <version>-dev"`
+  - `./deploy.sh -t x.x.x-dev[rc]` (located in scripts directory)
 
-    c. `./build_and_upload.sh -u username -k APIkey`
+after https://github.com/bokeh/bokeh/pull/1993 is merged, it should be:
 
-**Note**: This script requires Rackspace username and APIkey credentials. The script also upload the devel docs into `http://bokeh.pydata.org/en/dev/` (requires SSH key for "bokeh" account on pydata.org).
+  - `./deploy.sh -t x.x.xdev[rc]` (located in scripts directory)
+
+where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so
+after 15 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
 
 2. Installation in **OSX**, **Linux** and **Win**:
     * **conda**: `conda install -c bokeh/channel/dev bokeh`
