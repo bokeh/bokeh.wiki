@@ -160,39 +160,42 @@ Steps:
   - `git add .`
   - `git commit -m "Updating CHANGELOG and release notes to <version>."`
 
-4. Tagging: 
-  - `git tag -a <version> -m "Release <version>` Note: For rc candidates use the form `number-rc`, ie, `0.6.1-rc`. 
+4. Make a "release" PR
+  - `git push origin released_<version>`
+  - Open the PR
+  - Make people to review it!!
+  - Merge the PR
+
+5. Tagging: 
+  - `git tag -a <version> -m "Release <version>`. 
   - `git push origin <version>`
 
-5. Build tarball: 
+6. Build tarball: 
   - **Note:** requires credentials for PyPI "bokeh" account
   - `python setup.py register sdist --formats=gztar,zip upload`
 
-6. Conda packges (Ilan)
-  - deploy release candidates to binstar
+7. Conda packages (Ilan)
+  - deploy packages to binstar
 
-7. Deploy documentation in `sphinx` directory:
+8. Deploy documentation in `sphinx` directory:
   - **Note:** requires SSH key for "bokeh" account on pydata.org
   - `make clean all`
   - `fab deploy`
 
-8. Upload BokehJS release:
+9. Upload BokehJS release:
   - **Note:** requires Rackspace username and APIkey.
   - `./upload_js_css.sh -t <version> -u username -k APIkey` (located in scripts directory)
 
-9. Publish BokehJS to npmjs.org:
+10. Publish BokehJS to npmjs.org:
   - ***Note:*** requires credentials for npm account. You will need to run `npm adduser` and fill with the requested data the first time.
 
   In the bokehjs directory run (in some cases, you will need to run this with root provileges):
   - `npm publish --tag <version>`
   - `npm tag bokehjs@<version> latest`
 
-10. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
+11. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
   - To be done mainly on major releases.
   - ***Note:*** requires credentials for jsfiddle "bokeh" account
-
-11. Make a "release" PR
-  - `git push origin released_<version>` 
 
 12. Announcement
   - Message mailing lists:
