@@ -174,8 +174,8 @@ Steps:
   - **Note:** requires credentials for PyPI "bokeh" account
   - `python setup.py register sdist --formats=gztar,zip upload`
 
-7. Conda packages (Ilan)
-  - deploy packages to binstar
+7. Conda packages (Ilan >> repo.continuum, Us >> Bokeh binstar)
+  - Deployment of tagged packages to binstar is automated through TravisCI ;-)
 
 8. Deploy documentation in `sphinx` directory:
   - **Note:** requires SSH key for "bokeh" account on pydata.org
