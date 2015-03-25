@@ -167,7 +167,7 @@ Steps:
   - Merge the PR
 
 5. Tagging: 
-  - `git tag -a <version> -m "Release <version>`. 
+  - `git tag -a <version> -m "Release <version>`". 
   - `git push origin <version>`
 
 6. Build tarball: 
