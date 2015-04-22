@@ -56,6 +56,8 @@ The last classification is `tag`. These are optional, *NON-mutually exclusive* c
 
 * `tag: BEP`
 * `tag: bokehjs`
+* `tag: build`
+* `tag: charts`
 * `tag: docs`
 * `tag: examples`
 * `tag: labels`
