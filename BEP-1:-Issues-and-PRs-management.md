@@ -60,8 +60,8 @@ The last classification is `tag`. These are optional, *NON-mutually exclusive* c
 * `tag: examples`
 * `tag: labels`
 * `tag: py3`
-* `tag: pypy`
 * `tag: regression`
+* `tag: server`
 * `tag: starter`
 * `tag: tests`
 
