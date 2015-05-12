@@ -52,46 +52,17 @@ after 15 min., you will see the packages on Binstar, the dev docs and the CDN up
 
 **Note**: You need to install some additional libraries to test all the machinery:
 
-In conda py27 naive, tests needs: 
+In conda envs, tests needs: 
 
-    nose
-    mock
-    beautiful-soup
-    abstract-rendering
-    websocket-client
-
-    ggplot
-    seaborn
-    icalendar
-    sympy
-
-    pip
-    arraymanagement (from pip)
-    PIL (for AR)
-
-In conda py34 naive, tests need:
-
-    conda install --yes nose mock blaze abstract-rendering beautiful-soup ipython scipy websocket-client multiuserblazeserver pillow
+    conda install nose mock blaze abstract-rendering beautiful-soup ipython scipy websocket-client multiuserblazeserver pillow
     
 and examples need:
 
-    conda install --yes ggplot seaborn icalendar sympy
+    conda install ggplot seaborn icalendar sympy
 
-In pip py27 naive, test needs:
+In pip envs, test needs:
 
-    nose
-    mock
-    beautifulsoup4
-    abstract-rendering
-    scipy
-
-In pip py34 naive, test needs:
-
-    nose
-    mock
-    beautifulsoup4
-    abstract-rendering (installation in py34 with pip is currently failing)
-    scipy
+    pip install nose mock blaze abstract-rendering beautifulsoup4 ipython scipy websocket-client multiuserblazeserver
 
 **Note**: test not only plot/chart/app/site generation but also interactivity.
 
