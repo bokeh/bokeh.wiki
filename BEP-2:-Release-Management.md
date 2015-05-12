@@ -69,17 +69,13 @@ In conda py27 naive, tests needs:
     arraymanagement (from pip)
     PIL (for AR)
 
-In conda py34 naive, test needs:
+In conda py34 naive, tests need:
 
-    nose
-    mock
-    beautiful-soup
-    abstract-rendering
+    conda install --yes nose mock blaze abstract-rendering beautiful-soup ipython scipy websocket-client multiuserblazeserver pillow
+    
+and examples need:
 
-    ggplot
-    seaborn
-    icalendar
-    sympy
+    conda install --yes ggplot seaborn icalendar sympy
 
 In pip py27 naive, test needs:
 
