@@ -64,41 +64,11 @@ In pip envs, test needs:
 
     pip install nose mock blaze abstract-rendering beautifulsoup4 ipython scipy websocket-client multiuserblazeserver
 
+and examples need:
+
+    pip install ggplot seaborn icalendar sympy
+
 **Note**: test not only plot/chart/app/site generation but also interactivity.
-
-    **Apps**:
-    * examples/app/crossfilter
-    * examples/app/slider_applet
-    * examples/app/stocks_applet
-
-    **Embed**:
-    * examples/embed/simple
-    * examples/embed/slideshow
-    * examples/embed/spectogram
-    * examples/embed/*.*
-
-    **CLI**:
-    * examples/cli/*.*
-
-    **MPL-based compatibility**:
-    * examples/compat/ggplot
-    * examples/compat/mpl	
-    * examples/compat/pandas
-    * examples/compat/seaborn
-
-    **High level API**:
-    * examples/charts
-
-    **Medium level API**:
-    * examples/plotting/file
-    * examples/plotting/server
-    * examples/plotting/notebook
-
-    **Low level API**:
-    * examples/glyphs
-
-    **Notebooks publishing**:
-    * nbconversion/nbviewer
 
 After the successful achievement of all these steps, you can follow with the second stage in this process, the Release itself:
 
