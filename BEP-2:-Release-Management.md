@@ -20,10 +20,6 @@ Steps:
 
 Go to the script folder and run:
 
-  - `./deploy.sh -t x.x.x-dev` (replace `dev` by `rc` in case of release candidate)
-
-after https://github.com/bokeh/bokeh/pull/1993 is merged, it should be:
-
   - `./deploy.sh -t x.x.xdev` (replace `dev` by `rc` in case of release candidate)
 
 where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so
@@ -62,7 +58,9 @@ and examples need:
 
 In pip envs, test needs:
 
-    pip install nose mock blaze abstract-rendering beautifulsoup4 ipython scipy websocket-client multiuserblazeserver
+    pip install nose mock blaze abstract-rendering beautifulsoup4 ipython scipy websocket-client multiuserblazeserver pillow
+
+**Note**: additionally, you will need `h5py` and `pytables` (which are not easy installable with pip, you can use conda instead to get it)
 
 and examples need:
 
