@@ -79,17 +79,17 @@ Steps:
 1. Create a release branch (e.g "release_x.y.z") to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
 
 2. Version number updates
-  - `python version_update.py <version>` (located in scripts directory)
+  - `python scripts/version_update.py <version>`
   - `git add .`
   - `git commit -m "Updating bokehjs version to <version>"`
 
 3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst` and create a `<version>.rst` in `sphinx/source/docs/releases`
 
    First check BEP 1 compliance with:
-  - `python issues.py -t <previous release tag>` -c (located in scripts directory)
+  - `python scripts/issues.py -t <previous release tag>` -c
 
    Then you can get the formatted changelog:
-  - `python issues.py -t <previous release tag>` 
+  - `python scripts/issues.py -t <previous release tag>` 
 
    Finally add and commit the changes:
   - `git add .`
