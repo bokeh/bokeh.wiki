@@ -93,7 +93,7 @@ Steps:
 
    Finally add and commit the changes:
   - `git add .`
-  - `git commit -m "Updating CHANGELOG and release notes to <version>."`
+  - `git commit -m "Updating CHANGELOG and release notes to version <version>."`
 
 4. Make a "release" PR
   - `git push origin released_<version>`
