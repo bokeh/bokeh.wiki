@@ -81,7 +81,7 @@ Steps:
 2. Version number updates
   - `python version_update.py <version>` (located in scripts directory)
   - `git add .`
-  - `git commit -m "Updating Bokeh to <version>"`
+  - `git commit -m "Updating bokehjs version to <version>"`
 
 3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst` and create a `<version>.rst` in `sphinx/source/docs/releases`
 
