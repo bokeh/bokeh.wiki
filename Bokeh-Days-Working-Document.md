@@ -1,46 +1,34 @@
 
-Classification:
-
-Things to consider: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
+**Things to consider**: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
 
 ALL CHARTS SUPPORT: [facet, overlay]
 
-Line
-Step
-TimeSeries
-[index vs value, no computation, colormapping, marker_selection]
+## Classification:
 
-Scatter
-[index vs index, no computation, colormapping, marker_selection]
+**Line, Step, TimeSeries**: index vs value, no computation, colormapping, marker_selection
 
-Histogram
-[index vs value, computation (binning), color and marker just selected]
+**Scatter**: index vs index, no computation, colormapping, marker_selection
 
-Area
-[index vs value, no computation, colormapping, stack]
+**Histogram**: index vs value, computation (binning), color and marker just selected
 
-Heatmap
-[2d-index vs value, computation, colormapping]
+**Area**: index vs value, no computation, colormapping, stack
 
-Horizon
-[index vs value, computation, colormapping]
+**Heatmap**: 2d-index vs value, computation, colormapping
 
-Boxplot
-Violin
-[index vs value, computation, grouping, colormapping]
+**Horizon**: index vs value, computation, colormapping
 
-Bar
-Donut
-[index vs value, computation, grouping, stacking, colormapping, ]
+**Boxplot, Violin**: index vs value, computation, grouping, colormapping
 
-Dot
-[index vs value, computation, grouping, stacking, colormapping, marker_selection]
+**Bar, Donut**: index vs value, computation, grouping, stacking, colormapping
 
-API
+**Dot**: index vs value, computation, grouping, stacking, colormapping, marker_selection
+
+
+## API
 
 Overlay:
 
-Overlay(Bar(df,...), Bar(df,...))
+```Overlay(Bar(df,...), Bar(df,...))```
 
 Examples:
 
