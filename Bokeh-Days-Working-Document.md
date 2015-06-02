@@ -54,4 +54,17 @@ df  | year | sales | dept | region | revenue
 
 Bar(df, year, (sales, revenue))
 
-Stuff
+
+# Concepts/Support Information
+
+## Data Dimensionality
+A dataset contains potentially many variables (columns, labeled, or unlabeled data). Bokeh should provide efficient methods for separating a global dataset into smaller datasets, which are then visualized in a way that separates each subset. You might use a variable to separate the data using color, shape, orientation, frame (faceting), etc. With charts, you should identify which variable should be used for which visual aspect of the plot, or group of plots.
+
+## Variable Operations
+* **Cross** (*) - a product of two separate variables. Like an outer join.
+* **Nest** (/) - produces a decomposition of one categorical variable, into only the valid categories for another variable. You must know the domain metadata (valid categories) to perform nest operations. Can view this as the second variable conditioned on the first. (ex. nesting of sex={Male, Female}, Pregnant={True, False} would not produce (Male, True) in the result). Like a left or inner join.
+* **Blend** (+) - combines two variables under a single variable. The operation is like an append.
+
+![Grammar of Graphics cross vs nest](http://i.imgur.com/a3IkV9Z.png)
+
+
