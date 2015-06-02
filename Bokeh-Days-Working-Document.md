@@ -36,19 +36,19 @@ ALL CHARTS SUPPORT: [facet, overlay]
 
 Examples:
 
-Bar(df, cat, values, grouped=True, agg='sum')
+```Bar(df, cat, values, grouped=True, agg='sum')```
 
-Bar(df, cat, values, grouped=False, stacked=True, agg='sum')
+```Bar(df, cat, values, grouped=False, stacked=True, agg='sum')```
 
-Bar(df, cat, values, grouped=True, stacked=True, agg='sum') ??
+```Bar(df, cat, values, grouped=True, stacked=True, agg='sum')``` ??
 
-Bar(df, cat, values, grouped="A", stacked=False, agg='sum')
+```Bar(df, cat, values, grouped="A", stacked=False, agg='sum')```
 
-Bar(df, cat, values, stacked="B", agg='sum')
+```Bar(df, cat, values, stacked="B", agg='sum')```
 
-Bar(df, cat, values, grouped="A", stacked="B", agg='sum')
+```Bar(df, cat, values, grouped="A", stacked="B", agg='sum')```
 
-Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')
+```Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')```
 
 df  | year | sales | dept | region | revenue
 
