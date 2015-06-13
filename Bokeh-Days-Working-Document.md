@@ -26,6 +26,23 @@ ALL CHARTS SUPPORT: [facet, overlay]
 
 ## API
 
+### Generic User-Facing API:
+
+```Chart( data, <form fields>, <surface fields>, <figure options> )```
+
+* data: dataframe-like, labeled arrays, where arrays accessible with data['field']. Typically, data is 'taller' than it is 'wide' (de-aggregated), but this could vary based on the chart.   
+* form: position (x, y, lat, lon, theta, etc.) shape, size, rotation, etc.
+* surface: color (hue, brightness, saturation), texture, blur, transparency
+* figure: valid kwargs to configure bokeh figure (title)
+
+Chart takes a series of key value pairs that specifies which "dimensions"/"measures", identified by the field name, map to which Chart attributes. The dimensions specified are used to split data into multiple subsets, which then are used to visualize the various chart attributes
+
+```composition_func( <Chart(...)[1..*] or composition_func(...)>, <composition func options> )```
+
+Chart is designed to support a number of functions which compose charts together, either by embedding two together, placing charts on a surface, and/or faceting charts into a grid layout. This interface is designed to takes one or more Charts, or another compositional function.
+
+It is possible that a compositional function will require access to the data that is input into the Chart. The functions and Chart should support delaying execution and retrieving data as needed, so that iterative use of Charts and functions doesn't require fundamentally changing how Chart is called on its own.
+
 ### Overlay:
 
 ```Overlay(Bar(df,...), Bar(df,...))```
