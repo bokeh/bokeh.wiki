@@ -3,27 +3,6 @@
 
 ALL CHARTS SUPPORT: [facet, overlay]
 
-## Classification:
-
-**Line, Step, TimeSeries**: index vs value, no computation, colormapping, marker_selection
-
-**Scatter**: index vs index, no computation, colormapping, marker_selection
-
-**Histogram**: index vs value, computation (binning), color and marker just selected
-
-**Area**: index vs value, no computation, colormapping, stack
-
-**Heatmap**: 2d-index vs value, computation, colormapping
-
-**Horizon**: index vs value, computation, colormapping
-
-**Boxplot, Violin**: index vs value, computation, grouping, colormapping
-
-**Bar, Donut**: index vs value, computation, grouping, stacking, colormapping
-
-**Dot**: index vs value, computation, grouping, stacking, colormapping, marker_selection
-
-
 ## API
 
 ### Generic User-Facing API:
@@ -48,10 +27,23 @@ It is possible that a compositional function will require access to the data tha
 ```Overlay(Bar(df,...), Bar(df,...))```
 
 ### Facet
+Facet is handling the generation of subsets of data, where each subset is positioned into a different plot coordinates. The traditional approach to this is to place each plot into a grid arrangement of plots, where each plot receives a coordinate of (0..n-1, 0..m-1), where n and m correspond to the number of unique values in the dimensions being faceted.
+
+However, you could also take the approach of faceting plots into a more abstract location, such as a tab in a user interface (1 dimensional: tab#), or a grid in a tab (2 dimensional: tab#, row, col), or a grid in a tab on a webpage (4 dimensional, page#, tab#, row, col).
 
 ```facet(Scatter(df, 'col a', 'col b'), 'col c')```
 
-Examples:
+#### Facet Implementation Challenges
+
+1. **Delayed Execution** - To use the approach shown above, the `Scatter` chart's rendering must be delayed, and must have access to `df`. The reason for taking this approach is because the interactive use of Scatter is most likely to start with using `Scatter`, then adding in faceting afterwards. The user should not have to significantly modify their use of `Scatter` to add in faceting.
+
+2. **Generic Applicability** - Most implementations of faceting center around the grid-based approach. To support grid, tab-based, or even geographic placement of charts, the approach should focus on yielding "coordinates" for a chart to be positioned into some abstract reference frame, whether the frame is cartesian, spherical, geographical, or abstract (web page).
+
+## Charts API
+Below are examples of different user-oriented applications of the core Chart types.
+
+#### Bar/Donut
+index vs value, computation, grouping, stacking, colormapping
 
 ```Bar(df, cat, values, grouped=True, agg='sum')```
 
@@ -71,6 +63,29 @@ df  | year | sales | dept | region | revenue
 
 Bar(df, year, (sales, revenue))
 
+#### Line, Step, TimeSeries
+index vs value, no computation, colormapping, marker_selection
+
+#### Scatter
+index vs index, no computation, colormapping, marker_selection
+
+#### Histogram
+index vs value, computation (binning), color and marker just selected
+
+#### Area
+index vs value, no computation, colormapping, stack
+
+#### Heatmap
+2d-index vs value, computation, colormapping
+
+#### Horizon
+index vs value, computation, colormapping
+
+#### Boxplot, Violin
+index vs value, computation, grouping, colormapping
+
+#### Dot
+index vs value, computation, grouping, stacking, colormapping, marker_selection
 
 # Concepts/Support Information
 
@@ -83,5 +98,4 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 * **Blend** (+) - combines two variables under a single variable. The operation is like an append.
 
 ![Grammar of Graphics cross vs nest](http://i.imgur.com/a3IkV9Z.png)
-
 
