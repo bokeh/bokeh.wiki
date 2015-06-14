@@ -39,6 +39,15 @@ However, you could also take the approach of faceting plots into a more abstract
 
 2. **Generic Applicability** - Most implementations of faceting center around the grid-based approach. To support grid, tab-based, or even geographic placement of charts, the approach should focus on yielding "coordinates" for a chart to be positioned into some abstract reference frame, whether the frame is cartesian, spherical, geographical, or abstract (web page).
 
+#### References
+[Faceting with Matplotlib](http://nbviewer.ipython.org/github/ChrisBeaumont/mplfacet/blob/master/guide.ipynb)
+
+[facet_grid with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_grid.html)
+
+[facet_wrap with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_wrap.html)
+
+[Faceting/Data Aware Grids with Seaborn](http://stanford.edu/~mwaskom/software/seaborn/tutorial/axis_grids.html)
+
 ## Charts API
 Below are examples of different user-oriented applications of the core Chart types.
 
@@ -98,4 +107,3 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 * **Blend** (+) - combines two variables under a single variable. The operation is like an append.
 
 ![Grammar of Graphics cross vs nest](http://i.imgur.com/a3IkV9Z.png)
-
