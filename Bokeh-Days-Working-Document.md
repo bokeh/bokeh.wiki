@@ -160,6 +160,37 @@ interact(MyBar(df), config='./custom_layout.dashboard')
 * [crossfilter.js](http://square.github.io/crossfilter/)
 * [dc.js](http://dc-js.github.io/dc.js/) 
 
+# Data Sources and Types
+Below is some discussion on different types of data that might be input into Charts, which can provide multiple use cases to ensure that the Charts API can handle the most likely cases.
+
+## Types of Table-Like Data
+During the Bokeh Days meetup, it was identified that the data structures can cause the user to need to change how they would identify the columns to use for plot aesthetics. The main difference is between de-aggregated (normalized) and aggregated data. Someone that is using data directly from a database might see normalized forms more often.
+
+* **Wide**: A table that spreads many measures over additional columns.
+* **Tall**: A table that tends to put multiple measures in a single column, then identify the measure type in a separate column.
+* **Pivoted**: A table that has been pre-aggregated via a pivoting-like operation, which places discrete categories along the columns and rows, then the intersection is typically characterized by a measure for the intersection. 
+
+## Data Sources for Demos
+
+### Kaggle Competitions
+Great source for data sets that go beyond the typical toy examples.
+
+* [Search Relevance](https://www.kaggle.com/c/crowdflower-search-relevance/data)
+* [Titanic](https://www.kaggle.com/c/titanic/data)
+* [Bike Sharing Demand](https://www.kaggle.com/c/bike-sharing-demand/data)
+* [Product Sales (Wide)](https://www.kaggle.com/c/online-sales/data)
+
+### Data Sources Compilation on Github
+
+* [Awesome Public Datasets](https://github.com/caesar0301/awesome-public-datasets)
+
+### FiveThirtyEight
+Most of their data is pre-aggregated.
+
+* [Drug Use by Age](https://github.com/fivethirtyeight/data/blob/master/drug-use-by-age/drug-use-by-age.csv)
+* [Bad Drivers by State](https://github.com/fivethirtyeight/data/blob/master/bad-drivers/bad-drivers.csv)
+* [NCAA Modeling] (https://github.com/fivethirtyeight/data/blob/master/historical-ncaa-forecasts/historical-538-ncaa-tournament-model-results.csv)
+
 # Concepts/Support Information
 
 ## Data Dimensionality
