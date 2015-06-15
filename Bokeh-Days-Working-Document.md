@@ -3,7 +3,7 @@
 
 ALL CHARTS SUPPORT: [facet, overlay]
 
-## API
+## Charts API
 
 ### Generic User-Facing API:
 
@@ -21,6 +21,8 @@ Chart takes a series of key value pairs that specifies which "dimensions"/"measu
 Chart is designed to support a number of functions which compose charts together, either by embedding two together, placing charts on a surface, and/or faceting charts into a grid layout. This interface is designed to takes one or more Charts, or another compositional function.
 
 It is possible that a compositional function will require access to the data that is input into the Chart. The functions and Chart should support delaying execution and retrieving data as needed, so that iterative use of Charts and functions doesn't require fundamentally changing how Chart is called on its own.
+
+## Operations API
 
 ### Overlay:
 
@@ -40,15 +42,12 @@ However, you could also take the approach of faceting plots into a more abstract
 2. **Generic Applicability** - Most implementations of faceting center around the grid-based approach. To support grid, tab-based, or even geographic placement of charts, the approach should focus on yielding "coordinates" for a chart to be positioned into some abstract reference frame, whether the frame is cartesian, spherical, geographical, or abstract (web page).
 
 #### References
-[Faceting with Matplotlib](http://nbviewer.ipython.org/github/ChrisBeaumont/mplfacet/blob/master/guide.ipynb)
+* [Faceting with Matplotlib](http://nbviewer.ipython.org/github/ChrisBeaumont/mplfacet/blob/master/guide.ipynb)
+* [facet_grid with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_grid.html)
+* [facet_wrap with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_wrap.html)
+* [Faceting/Data Aware Grids with Seaborn](http://stanford.edu/~mwaskom/software/seaborn/tutorial/axis_grids.html)
 
-[facet_grid with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_grid.html)
-
-[facet_wrap with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_wrap.html)
-
-[Faceting/Data Aware Grids with Seaborn](http://stanford.edu/~mwaskom/software/seaborn/tutorial/axis_grids.html)
-
-## Charts API
+## Chart Specifications
 Below are examples of different user-oriented applications of the core Chart types.
 
 #### Bar/Donut
@@ -95,6 +94,71 @@ index vs value, computation, grouping, colormapping
 
 #### Dot
 index vs value, computation, grouping, stacking, colormapping, marker_selection
+
+
+# Interactive Dashboards with Charts
+## Chart Modeling
+One opportunity with Charts is to specify additional metadata about the Chart, which can both reduce the edge cases the Chart must handle, and provide additional information for composing charts and controls for interactive applications. This enables another type of composition, view composition. Multiple Charts can be composed into a dashboard, to provide multiple views of the same data source.
+
+For example, a Bar Chart implementor might decide that they only want to handle discrete data for the x axis, and continuous data for the y axis. They could handle the continuous data as the x-input in multiple ways.
+
+1. Check for the dtype of the array, and throw an error
+2. Use Chart modeling to automatically throw an error
+3. Use Chart modeling to automatically convert continuous data to discrete
+
+### Chart Modeling Example
+The approach taken is the same used for modeling Glyphs, Widgets, etc. in Bokeh.
+
+```
+class MyBar(Chart):
+	x = Discrete(transform=True)
+	y = Continuous(name=['y', 'height'])
+	grouped = Discrete(required=False, transform=True)
+	horizontal = Boolean(required=False)
+	
+	constraints = [Either('x', 'y')]
+```
+
+This modeling can enable generation of default selectors for an interactive application. Use of MyBar could be as follows:
+
+```
+interact(MyBar(df))
+```
+
+In this example, Bokeh can infer that the following should be generated, using a default layout:
+
+```
+<Row>
+	<Col>
+		<ColumnSelector name='x' />
+		<ColumnSelector name='y' />
+		<ColumnSelector name='grouped' />
+		<Checkbox name='horizontal' />
+	</Col>
+	<Col>
+		<MyBar />
+	</Col
+</Row>
+```
+
+Because the contraints are specified, the interactive widget will not regenerate MyBar unless 'x' or 'y' selectors are set to a valid column.
+
+Note: The above example takes a React-like approach for demonstrating how Bokeh would interpret the Chart configuration, which could be used to provide a custom specification in a configuration file, with:
+
+```
+interact(MyBar(df), config='./custom_layout.dashboard')
+```
+
+## References
+
+* [ReactJS](https://facebook.github.io/react/)
+* [Tableau](http://www.tableau.com/)
+* [Shiny](http://shiny.rstudio.com/)
+* [Radiant](http://vnijs.github.io/radiant/index.html)
+* [Polestar](http://uwdata.github.io/polestar/)
+* [Lyra](http://idl.cs.washington.edu/projects/lyra/)
+* [crossfilter.js](http://square.github.io/crossfilter/)
+* [dc.js](http://dc-js.github.io/dc.js/) 
 
 # Concepts/Support Information
 
