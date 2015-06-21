@@ -46,26 +46,61 @@ Below are examples of different user-oriented applications of the core Chart typ
 A type of plot that places a glyph directly into a coordinate system without any aggregation. Another variable can be mapped into attributes of the glyph, such as the color, rotation, transparency, etc.
 
 ### Scatter
-Properties: - Rectangular coordinates - Performs a `cross` between the variables - index vs index - no aggregation for positional placement of graphics, but possible for size, color, etc. - Options: color, marker, line, size
 
-### One input
-When provided a single input of either value/cat, a scatter will `cross` the variable with `1`, yielding a special "None" axis, that places all points equally spaced from the primary axis, but with no label.
+- **GoG Example:** `point(position(d*r))`
 
-`Scatter(values)`
+- **Bokeh Equivalent:** `Scatter(d, r, glyph=circle) #circle=default`
 
-`Scatter(cat)`
+Properties:
+
+- Rectangular coordinates 
+- Performs a `cross` between the variables 
+- index vs index 
+- no aggregation for positional placement of graphics, but possible for size, color, etc. 
+- Options: color, marker, line, size
+
+**One Input**: When provided a single input of either value/cat, a scatter will `cross` the variable with `1`, yielding a special "None" axis, that places all points equally spaced from the primary axis, but with no label.
+
+- `Scatter(values)`
+
+- `Scatter(cat)`
+
+- `Scatter(values, 'index')` # 'index' => range(len(values))
+
 
 ### TimeSeries
 A specific type of line plot that uses a time axis, and likely comes in the **_Stock_** style of table, but doesn't have to.
 
 ### Line
+
+- **GoG Example:** `line(position(d*r))`
+
+- **Bokeh Equivalent:** `Scatter(df, 'd', 'r', glyph=line)`
+
 index vs value, no computation, colormapping, marker_selection
 
-### Step
-Plots a measure against itself
+### Step (aka Stair)
+Plots a variable against the index of each value, connected by a line.
+
+- **GoG Example:** `N/A`
+
+- **[ggplot2 Example](http://docs.ggplot2.org/0.9.3.1/geom_step.html)**: `qplot(seq_along(x), x, geom="step")`
+
+- **Bokeh Equivalent:** `Scatter(df, 'd', 'r', glyph=line)`
 
 ### Geographical
 Uses some kind of LLA, ECEF, ECER or other geographic coordinate system.
+
+- **GoG Example:**
+
+```
+ELEMENT: polygon(position(longitude*latitude))
+ELEMENT: point(position(longitude*latitude))
+```
+
+- **[ggplot2 Example](http://zevross.com/blog/2014/07/16/mapping-in-r-using-the-ggplot2-package/)**: `ggplot() +geom_polygon(data=counties, aes(x=long, y=lat, group=group))+  geom_point(data=mapdata, aes(x=x, y=y), color="red")`
+
+- **Bokeh Equivalent:** `Map(df, 'lon', 'lat', glyph=circle)`
 
 ## Aggregating
 This group of charts requires some computation be processed on groups of values associated with categories.
@@ -84,29 +119,58 @@ Options:
 - stacking
 - colormapping
 
-`Bar(df, cat, values, grouped=True, agg='sum')`
+#### Standard
+- **GoG Example:** `interval(position(d*r))`
+- **Bokeh Equivalent:** `Bar(df, 'd', 'r')`
 
-`Bar(df, cat, values, grouped=False, stacked=True, agg='sum')`
+#### Grouped
+- **GoG Example:** `interval.dodge(position(d*r), color(c))`
 
-`Bar(df, cat, values, grouped=True, stacked=True, agg='sum')` ??
 
-`Bar(df, cat, values, grouped="A", stacked=False, agg='sum')`
+#### Stacked
+- **GoG Example:** ` interval.stack(position(summary.proportion(r)), color(c))`
+- **GoG Example:** `interval.stack(position(summary.proportion(d*r)), color(c))
+`
 
-`Bar(df, cat, values, stacked="B", agg='sum')`
+#### Bokeh Examples:
+- `Bar(df, cat, values, grouped=True, agg='sum')`
 
-`Bar(df, cat, values, grouped="A", stacked="B", agg='sum')`
+- `Bar(df, cat, values, grouped=False, stacked=True, agg='sum')`
 
-`Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')`
+- `Bar(df, cat, values, grouped=True, stacked=True, agg='sum')` ??
+
+- `Bar(df, cat, values, grouped="A", stacked=False, agg='sum')`
+
+- `Bar(df, cat, values, stacked="B", agg='sum')`
+
+- `Bar(df, cat, values, grouped="A", stacked="B", agg='sum')`
+
+- `Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')`
 
 df | year | sales | dept | region | revenue
 
-Bar(df, year, (sales, revenue))
+- `Bar(df, year, (sales, revenue))`
+
+#### Pie
+
+- **GoG Example:** 
+
+```
+COORD: polar.theta(dim(1))
+ELEMENT: interval.stack(position(summary.proportion(r)), color(c))
+```
 
 #### Dot
 Very similar to a bar chart, except can be overlayed without an issue with overlap. marker_selection
 
 ### Histogram
 index vs value, computation (binning), color and marker just selected
+
+#### Standard
+- **GoG Example:** `interval(position(summary.count(bin.rect(y))))`
+
+#### KDE
+- **GoG Example:** `area(position(smooth.density.kernel(y)))`
 
 #### Empirical CDF
 
