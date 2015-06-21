@@ -2,7 +2,16 @@
 
 ALL CHARTS SUPPORT: [facet, overlay]
 
+# Charts Guiding Principles
+---
+- **Grammar**: a practical, pythonic implementation of grammar of graphics
+	- ggplot-like plotting of data frames
+	- value ease of use over perfect GoG implementation 
+- **Data Agnostic**: leverages [Blaze](http://blaze.pydata.org/en/latest/) internally to be data size and type agnostic
+- **Dashboard Building Block**: model chart properties, in same way as glyphs, opening door for quick and simple dashboards
+
 # Charts API
+---
 ## Generic User-Facing API:
 `Chart( data, <form fields>, <surface fields>, <figure options> )`
 - data: dataframe-like, labeled arrays, where arrays accessible with data['field']. Typically, data is 'taller' than it is 'wide' (de-aggregated), but this could vary based on the chart.  
@@ -19,10 +28,21 @@ Chart is designed to support a number of functions which compose charts together
 It is possible that a compositional function will require access to the data that is input into the Chart. The functions and Chart should support delaying execution and retrieving data as needed, so that iterative use of Charts and functions doesn't require fundamentally changing how Chart is called on its own.
 
 ## Data Guidelines
-One opportunity with Charts is to build them on top of Blaze. What this would provide is a way to feed a Chart data directly from any abstract data source. This approach is something that will make Bokeh charts uniquely suited to building interactive dashboards, compared to existing capabilities (ggplot, matplotlib, etc.).
+One opportunity with Charts is to build them on top of [Blaze](http://blaze.pydata.org/en/latest/). What this would provide is a way to feed a Chart data directly from any abstract data source. This approach is something that will make Bokeh charts uniquely suited to building interactive dashboards, compared to existing capabilities (ggplot, matplotlib, etc.).
 
 - Internal => Blaze
 - Valid Inputs => [Anything Blaze can convert to ColumnDataSource](https://github.com/ContinuumIO/odo/blob/master/odo/backends/bokeh.py)
+
+What does this mean for using Charts? Any of the following are valid and handled identically:
+
+- `Chart(df, 'mpg', 'disp', ... )`
+- `Chart('./path/to/hdf5::auto', 'mpg', 'disp', ... )`
+- `Chart('sqlite://path/to/sqlite::auto', 'mpg', 'disp', ... )`
+
+One implication with this approach is that you must think about what capabilities are available in Blaze, in regard to aggregation types. Additionally, you must both group and aggregate in the same operation with blaze, which is more limited as compared to Pandas. With Pandas, you can group, then iterate over groups to perform any custom operations. This isn't possible with Blaze.
+
+### Future Capability Notes
+One thing that would be useful is to be able to facilitate data joins across tables via API and/or a web interface that blaze would handle, ala Tableau.
 
 # Operations API
 ## Overlay:
@@ -330,8 +350,9 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 # Open Questions
 - Can we come up with a consistent approach for `dodge` and `stack`, as operations, at least internally?
 	- Where does this apply, other than with Bar.
-	- How does this relate to `overlay`?
-- How can we handle `facet`-like layouts that stay within the same frame? A grouped bar chart is similar to faceting, except with merged axes y axis, and a dodged x axis. 
+	- How does this relate to `overlay`? 
+- How can we handle `facet`-like layouts that stay within the same frame? A grouped bar chart is similar to faceting, except with merged axes y axis, and a dodged x axis.
+	- Should there be a simple implementation of Bar that is only ever a single group, then dodging of multiple bar charts creates a grouped bar chart? 
 
 # Tasks
 - Prototype of a few Charts
