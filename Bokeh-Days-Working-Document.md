@@ -1,17 +1,13 @@
-**Things to consider**: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
-
-ALL CHARTS SUPPORT: [facet, overlay]
-
 # Charts Guiding Principles
----
 - **Grammar**: a practical, pythonic implementation of grammar of graphics
 	- ggplot-like plotting of data frames
 	- value ease of use over perfect GoG implementation 
 - **Data Agnostic**: leverages [Blaze](http://blaze.pydata.org/en/latest/) internally to be data size and type agnostic
 - **Dashboard Building Block**: model chart properties, in same way as glyphs, opening door for quick and simple dashboards
 
-# Charts API
 ---
+
+# Charts API
 ## Generic User-Facing API:
 `Chart( data, <form fields>, <surface fields>, <figure options> )`
 - data: dataframe-like, labeled arrays, where arrays accessible with data['field']. Typically, data is 'taller' than it is 'wide' (de-aggregated), but this could vary based on the chart.  
@@ -45,6 +41,9 @@ One implication with this approach is that you must think about what capabilitie
 One thing that would be useful is to be able to facilitate data joins across tables via API and/or a web interface that blaze would handle, ala Tableau.
 
 # Operations API
+
+ALL CHARTS SUPPORT: [facet, overlay]
+
 ## Overlay:
 `Overlay(Bar(df,...), Bar(df,...))`
 
@@ -64,6 +63,8 @@ However, you could also take the approach of faceting plots into a more abstract
 - [facet_grid with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_grid.html)
 - [facet_wrap with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_wrap.html)
 - [Faceting/Data Aware Grids with Seaborn](http://stanford.edu/~mwaskom/software/seaborn/tutorial/axis_grids.html)
+
+---
 
 # Chart Specifications
 Below are examples of different user-oriented applications of the core Chart types.
@@ -214,6 +215,8 @@ index vs value, computation, colormapping
 ### Boxplot, Violin
 index vs value, computation, grouping, colormapping
 
+---
+
 # Interactive Dashboards with Charts
 ## Chart Modeling
 One opportunity with Charts is to specify additional metadata about the Chart, which can both reduce the edge cases the Chart must handle, and provide additional information for composing charts and controls for interactive applications. This enables another type of composition, view composition. Multiple Charts can be composed into a dashboard, to provide multiple views of the same data source.
@@ -272,6 +275,8 @@ interact(MyBar(df), config='./custom_layout.dashboard')
 - [Lyra](http://idl.cs.washington.edu/projects/lyra/)
 - [crossfilter.js](http://square.github.io/crossfilter/)
 - [dc.js](http://dc-js.github.io/dc.js/)
+
+---
 
 # Data Sources and Types
 Below is some discussion on different types of data that might be input into Charts, which can provide multiple use cases to ensure that the Charts API can handle the most likely cases.
@@ -347,12 +352,16 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 
 ![Grammar of Graphics cross vs nest](http://i.imgur.com/a3IkV9Z.png)
 
-# Open Questions
+---
+
+# Open Questions/Document ToDo
 - Can we come up with a consistent approach for `dodge` and `stack`, as operations, at least internally?
 	- Where does this apply, other than with Bar.
 	- How does this relate to `overlay`? 
 - How can we handle `facet`-like layouts that stay within the same frame? A grouped bar chart is similar to faceting, except with merged axes y axis, and a dodged x axis.
 	- Should there be a simple implementation of Bar that is only ever a single group, then dodging of multiple bar charts creates a grouped bar chart? 
+
+**Things to consider**: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
 
 # Tasks
 - Prototype of a few Charts
