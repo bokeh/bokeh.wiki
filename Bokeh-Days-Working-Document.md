@@ -41,13 +41,31 @@ One implication with this approach is that you must think about what capabilitie
 One thing that would be useful is to be able to facilitate data joins across tables via API and/or a web interface that blaze would handle, ala Tableau.
 
 # Operations API
+Chart operations that may or may not be user-facing, but should be optional methods implemented on the custom Chart implementation, if special behavior is required.
+
+Operations should be lowercase in most cases, compared to the uppercase Chart names.
 
 ALL CHARTS SUPPORT: [facet, overlay]
 
-## Overlay:
-`Overlay(Bar(df,...), Bar(df,...))`
+## Intra-Chart
 
-## Facet
+### overlay
+`overlay(Bar(df,...), Bar(df,...))`
+
+### stack
+
+### dodge
+
+
+## Extra-Chart
+
+### grid
+
+### hstack (or row?)
+
+### vstack (or col?)
+
+### facet
 Facet is handling the generation of subsets of data, where each subset is positioned into a different plot coordinates. The traditional approach to this is to place each plot into a grid arrangement of plots, where each plot receives a coordinate of (0..n-1, 0..m-1), where n and m correspond to the number of unique values in the dimensions being faceted.
 
 However, you could also take the approach of faceting plots into a more abstract location, such as a tab in a user interface (1 dimensional: tab#), or a grid in a tab (2 dimensional: tab#, row, col), or a grid in a tab on a webpage (4 dimensional, page#, tab#, row, col).
@@ -58,11 +76,42 @@ However, you could also take the approach of faceting plots into a more abstract
 - **Delayed Execution** - To use the approach shown above, the `Scatter` chart's rendering must be delayed, and must have access to `df`. The reason for taking this approach is because the interactive use of Scatter is most likely to start with using `Scatter`, then adding in faceting afterwards. The user should not have to significantly modify their use of `Scatter` to add in faceting.
 - **Generic Applicability** - Most implementations of faceting center around the grid-based approach. To support grid, tab-based, or even geographic placement of charts, the approach should focus on yielding "coordinates" for a chart to be positioned into some abstract reference frame, whether the frame is cartesian, spherical, geographical, or abstract (web page).
 
+### Specific Faceting
+
+- facet_grid
+- facet_wrap (special facet_grid) 
+- facet_tab
+- facet_page
+
 ### References
 - [Faceting with Matplotlib](http://nbviewer.ipython.org/github/ChrisBeaumont/mplfacet/blob/master/guide.ipynb)
 - [facet_grid with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_grid.html)
 - [facet_wrap with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_wrap.html)
 - [Faceting/Data Aware Grids with Seaborn](http://stanford.edu/~mwaskom/software/seaborn/tutorial/axis_grids.html)
+
+### interact
+Works similar to ipython notebook interact, except with more knowledge about the input types, and the types of controls that should be generated.
+
+Can be composed with inter-chart operations to create dashboards.
+
+Two bar charts with shared controls. X control changes X input for both bar charts.
+
+```
+interact(df, link(hstack(Bar(...), Bar(...)), 'x'))
+```
+
+## Inter-Chart
+
+### filter (include/exclude)
+
+### select
+
+### group
+
+### link
+Use cases:
+- column selection in one chart, is linked to column selection in another
+- Hover over item in one chart causes highlight in another
 
 ---
 
@@ -360,6 +409,8 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 	- How does this relate to `overlay`? 
 - How can we handle `facet`-like layouts that stay within the same frame? A grouped bar chart is similar to faceting, except with merged axes y axis, and a dodged x axis.
 	- Should there be a simple implementation of Bar that is only ever a single group, then dodging of multiple bar charts creates a grouped bar chart? 
+- Consider whether data could be input into the operation once, instead of having to put it in multiple charts. This could make things easier if you are composing multiple charts, sharing the same data. Instead of `operation(Chart(df, ...), Chart(df, ...))`, could use `operation(df, Chart(...), Chart(...))`.
+
 
 **Things to consider**: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
 
