@@ -59,11 +59,15 @@ ALL CHARTS SUPPORT: [facet, overlay]
 
 ## Extra-Chart
 
-### grid
+### layout-specific
+#### grid
+A grid already exists in Bokeh, need to look at how it fits in context of charts. 
 
-### hstack (or row?)
+#### hstack (or hbox, row?)
+A grid already exists in Bokeh, need to look at how it fits in context of charts.  
 
-### vstack (or col?)
+#### vstack (or vbox, col?)
+A grid already exists in Bokeh, need to look at how it fits in context of charts. 
 
 ### facet
 Facet is handling the generation of subsets of data, where each subset is positioned into a different plot coordinates. The traditional approach to this is to place each plot into a grid arrangement of plots, where each plot receives a coordinate of (0..n-1, 0..m-1), where n and m correspond to the number of unique values in the dimensions being faceted.
@@ -90,7 +94,7 @@ However, you could also take the approach of faceting plots into a more abstract
 - [Faceting/Data Aware Grids with Seaborn](http://stanford.edu/~mwaskom/software/seaborn/tutorial/axis_grids.html)
 
 ### interact
-Works similar to ipython notebook interact, except with more knowledge about the input types, and the types of controls that should be generated.
+The main thing that interact is doing is looking at the Charts it is given and helping in building an interactive context around one to many Charts. Works similar to ipython notebook interact, except with more knowledge about the input types, and the types of controls that should be generated.
 
 Can be composed with inter-chart operations to create dashboards.
 
@@ -101,17 +105,45 @@ interact(df, link(hstack(Bar(...), Bar(...)), 'x'))
 ```
 
 ## Inter-Chart
+By using the same ColumnDataSource, it is easy to enable linked selection/filtering. We may want to have some explicit operations for customizing the behavior of one or many charts. For example, you may not want filtering to apply to one of the charts.
 
 ### filter (include/exclude)
 
-### select
+By using ColumnDataSource internally, this is implied via interact:
 
-### group
+`filter(Chart(...), Chart(...), Chart(...))`
+
+But, you may not want to filter in certain circumstances:
+
+```
+def my_filter(data):
+	return data['my_value'] > 0.5 & data['my_cat']=='High'
+	
+interact(Chart(...), Chart(...), Chart(...), filter_cb=my_filter)
+```
+
+### select
+`select(Chart(...), callback=<custom_func>)`
+
+Or, likely part of interact:
+
+`interact(Chart(...), select_cb=<custom_func>)`
 
 ### link
 Use cases:
 - column selection in one chart, is linked to column selection in another
 - Hover over item in one chart causes highlight in another
+
+Link two charts by the same column selector.
+
+`link(hstack(Bar(...), Bar(...)), 'x')`
+
+Or, build the interactive dashboard object, then link the two columns through the object.
+
+```
+dash = interact(hstack(Bar(...), Bar(...)))
+link(dash.charts[0]['x'], dash.charts[0]['x'])
+```
 
 ---
 
