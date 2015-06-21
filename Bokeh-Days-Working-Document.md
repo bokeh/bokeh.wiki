@@ -50,12 +50,28 @@ ALL CHARTS SUPPORT: [facet, overlay]
 ## Intra-Chart
 
 ### overlay
+This concept is used to simply merge two plots that share the same axes. You may do this internally when grouping by a categorical variable, then coloring glyphs differently for the cats.
+
 `overlay(Bar(df,...), Bar(df,...))`
 
-### stack
+### collision modifiers
 
-### dodge
+> Sometimes stack and dodge can produce a similar-appearing graphic. Stack cumulates on a scale (e.g., a stacked bar chart) while dodge piles things in open space (e.g., a tally or dot plot) (GoG p168).
 
+#### stack
+
+> The stack method cumulates elements in order of the values on a splitter. For example, we can make a stacked bar chart by having superimposed bars stack on their second categorical dimension. The standard stacking option is asymmetric; that is, the bottoms of stacks are anchored on a common position. The other option is symmetric; the centers of stacks are anchored on a common position. (GoG p168)
+
+#### dodge
+
+> The dodge method does not cumulate. It simply moves objects around locally so they do not collide. (GoG p168)
+
+#### jitter
+Used to make sure it is easier to spot glyphs that might be laying directly on top of each other. This is common when using a scatter plot and having one or both dimensions as categorical variables.
+
+> Jitter method moves objects ran- domly in their local neighborhood. (GoG p168)
+
+`jitter(Chart(...), mean=<float>)`
 
 ## Extra-Chart
 
@@ -176,16 +192,35 @@ Properties:
 - `Scatter(values, 'index')` # 'index' => range(len(values))
 
 
-### TimeSeries
-A specific type of line plot that uses a time axis, and likely comes in the **_Stock_** style of table, but doesn't have to.
-
 ### Line
 
 - **GoG Example:** `line(position(d*r))`
 
 - **Bokeh Equivalent:** `Scatter(df, 'd', 'r', glyph=line)`
+	- or: `Line(df, 'd', 'r')` 
 
 index vs value, no computation, colormapping, marker_selection
+
+#### TimeSeries
+A specific type of line plot that uses a time axis, and likely comes in the **_Stock_** style of table, but doesn't have to.
+
+- **GoG Notes:**
+
+Time syntax: `time(dim(), min(), max(), origin(), cycle())`
+
+- Is there a difference in a timeseries plot an a line plot? 
+	- Or just a specialized version with additional formatting options?
+	- Should a line plot automatically provide the features if datetime column is detected? (offer to change level of plotting at year, month, day, etc)
+
+**Single Series**
+
+- `TimeSeries(data, <time_column>, <value_column>)`
+
+**Multiple Series**
+
+- Tall: `stack(TimeSeries(data, <time_column>, <value_column>), <cat_column>)`
+	- or: `TimeSeries(data, <time_column>, <value_column>, stack=<cat_column>)`
+- Wide: `TimeSeries(data, <time_column>, (<value_column>, <value_column>, ...))`
 
 ### Step (aka Stair)
 Plots a variable against the index of each value, connected by a line.
@@ -442,6 +477,7 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 - How can we handle `facet`-like layouts that stay within the same frame? A grouped bar chart is similar to faceting, except with merged axes y axis, and a dodged x axis.
 	- Should there be a simple implementation of Bar that is only ever a single group, then dodging of multiple bar charts creates a grouped bar chart? 
 - Consider whether data could be input into the operation once, instead of having to put it in multiple charts. This could make things easier if you are composing multiple charts, sharing the same data. Instead of `operation(Chart(df, ...), Chart(df, ...))`, could use `operation(df, Chart(...), Chart(...))`.
+- When in interactive mode, you may not want a static chart. The chart type may depend on the types of columns that are provided. For example, a Line chart might want to defer to a TimeSeries plot when certain conditions are encountered. This may be handled at a higher level than Chart, but should be considered.
 
 
 **Things to consider**: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
