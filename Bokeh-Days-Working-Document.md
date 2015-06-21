@@ -18,6 +18,12 @@ Chart is designed to support a number of functions which compose charts together
 
 It is possible that a compositional function will require access to the data that is input into the Chart. The functions and Chart should support delaying execution and retrieving data as needed, so that iterative use of Charts and functions doesn't require fundamentally changing how Chart is called on its own.
 
+## Data Guidelines
+One opportunity with Charts is to build them on top of Blaze. What this would provide is a way to feed a Chart data directly from any abstract data source. This approach is something that will make Bokeh charts uniquely suited to building interactive dashboards, compared to existing capabilities (ggplot, matplotlib, etc.).
+
+- Internal => Blaze
+- Valid Inputs => [Anything Blaze can convert to ColumnDataSource](https://github.com/ContinuumIO/odo/blob/master/odo/backends/bokeh.py)
+
 # Operations API
 ## Overlay:
 `Overlay(Bar(df,...), Bar(df,...))`
@@ -86,7 +92,7 @@ Plots a variable against the index of each value, connected by a line.
 
 - **[ggplot2 Example](http://docs.ggplot2.org/0.9.3.1/geom_step.html)**: `qplot(seq_along(x), x, geom="step")`
 
-- **Bokeh Equivalent:** `Scatter(df, 'd', 'r', glyph=line)`
+- **Bokeh Equivalent:** `Step(df, 'd', start=<'h'/'v'>)`
 
 ### Geographical
 Uses some kind of LLA, ECEF, ECER or other geographic coordinate system.
@@ -99,7 +105,6 @@ ELEMENT: point(position(longitude*latitude))
 ```
 
 - **[ggplot2 Example](http://zevross.com/blog/2014/07/16/mapping-in-r-using-the-ggplot2-package/)**: `ggplot() +geom_polygon(data=counties, aes(x=long, y=lat, group=group))+  geom_point(data=mapdata, aes(x=x, y=y), color="red")`
-
 - **Bokeh Equivalent:** `Map(df, 'lon', 'lat', glyph=circle)`
 
 ## Aggregating
@@ -124,28 +129,31 @@ Options:
 - **Bokeh Equivalent:** `Bar(df, 'd', 'r')`
 
 #### Grouped
+The grammar of graphics term for the grouped bar is 
 - **GoG Example:** `interval.dodge(position(d*r), color(c))`
 
+	**Bokeh Equivalent:**
+
+- `Bar(df, cat, values, grouped=True, agg='sum')`
+- `Bar(df, cat, values, grouped="A", stacked=False, agg='sum')`
 
 #### Stacked
 - **GoG Example:** ` interval.stack(position(summary.proportion(r)), color(c))`
 - **GoG Example:** `interval.stack(position(summary.proportion(d*r)), color(c))
 `
 
-#### Bokeh Examples:
-- `Bar(df, cat, values, grouped=True, agg='sum')`
+**Bokeh Equivalent:**
 
 - `Bar(df, cat, values, grouped=False, stacked=True, agg='sum')`
-
-- `Bar(df, cat, values, grouped=True, stacked=True, agg='sum')` ??
-
-- `Bar(df, cat, values, grouped="A", stacked=False, agg='sum')`
-
 - `Bar(df, cat, values, stacked="B", agg='sum')`
 
-- `Bar(df, cat, values, grouped="A", stacked="B", agg='sum')`
+#### Group & Stack
 
+- `Bar(df, cat, values, grouped=True, stacked=True, agg='sum')` ??
+- `Bar(df, cat, values, grouped="A", stacked="B", agg='sum')`
 - `Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')`
+
+#### ?????
 
 df | year | sales | dept | region | revenue
 
@@ -288,6 +296,7 @@ A table that has been pre-aggregated via a pivoting-like operation, which places
 ## Data Sources for Demos
 ### Kaggle Competitions
 Great source for data sets that go beyond the typical toy examples.
+
 - [Search Relevance](https://www.kaggle.com/c/crowdflower-search-relevance/data)
 - [Titanic](https://www.kaggle.com/c/titanic/data)
 - [Bike Sharing Demand](https://www.kaggle.com/c/bike-sharing-demand/data)
@@ -298,9 +307,14 @@ Great source for data sets that go beyond the typical toy examples.
 
 ### FiveThirtyEight
 Most of their data is pre-aggregated.
+
 - [Drug Use by Age](https://github.com/fivethirtyeight/data/blob/master/drug-use-by-age/drug-use-by-age.csv)
 - [Bad Drivers by State](https://github.com/fivethirtyeight/data/blob/master/bad-drivers/bad-drivers.csv)
 - [NCAA Modeling](https://github.com/fivethirtyeight/data/blob/master/historical-ncaa-forecasts/historical-538-ncaa-tournament-model-results.csv)
+
+### Others
+- [Baseball Sqlite Database (suggested by blaze docs)](https://github.com/jknecht/baseball-archive-sqlite)
+- [Ergast Formula 1/E MySql Database](http://ergast.com/mrd/db) - rothnic has some of a wrapper around REST API with [formulapy](https://github.com/rothnic/formulapy)  
 
 # Concepts/Support Information
 ## Data Dimensionality
@@ -312,3 +326,24 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 - **Blend** (`+`) - combines two variables under a single variable. The operation is like an append.
 
 ![Grammar of Graphics cross vs nest](http://i.imgur.com/a3IkV9Z.png)
+
+# Open Questions
+- Can we come up with a consistent approach for `dodge` and `stack`, as operations, at least internally?
+	- Where does this apply, other than with Bar.
+	- How does this relate to `overlay`?
+- How can we handle `facet`-like layouts that stay within the same frame? A grouped bar chart is similar to faceting, except with merged axes y axis, and a dodged x axis. 
+
+# Tasks
+- Prototype of a few Charts
+	- Scatter, Bar
+- Create models for Chart input types
+	- Column (and specific column types), Option, etc.
+- Prototype feeding chart directly with out of core source
+	- `Chart('./path/to/hdf5::auto', 'mpg', 'disp', ... )`
+	- `Chart('sqlite://path/to/sqlite::auto', 'mpg', 'disp', ... )`
+- Reconcile concepts, where it makes sense, with Vega 
+- (Long Term) Prototype driving Chart with [Polestar](https://github.com/uwdata/polestar)
+
+  
+
+    
