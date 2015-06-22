@@ -116,8 +116,14 @@ Can be composed with inter-chart operations to create dashboards.
 
 Two bar charts with shared controls. X control changes X input for both bar charts.
 
-```
+```python
 interact(df, link(hstack(Bar(...), Bar(...)), 'x'))
+```
+
+For completely exploratory analysis, you could input a database, instead of a table in a database, to also receive a selector for the table to use for populating the column selectors.
+
+```python
+interact('sqlite://path/to/db', link(hstack(Bar(...), Bar(...)), 'x'))
 ```
 
 ## Inter-Chart
@@ -131,7 +137,7 @@ By using ColumnDataSource internally, this is implied via interact:
 
 But, you may not want to filter in certain circumstances:
 
-```
+```python
 def my_filter(data):
 	return data['my_value'] > 0.5 & data['my_cat']=='High'
 	
@@ -156,7 +162,7 @@ Link two charts by the same column selector.
 
 Or, build the interactive dashboard object, then link the two columns through the object.
 
-```
+```python
 dash = interact(hstack(Bar(...), Bar(...)))
 link(dash.charts[0]['x'], dash.charts[0]['x'])
 ```
@@ -185,11 +191,11 @@ Properties:
 
 **One Input**: When provided a single input of either value/cat, a scatter will `cross` the variable with `1`, yielding a special "None" axis, that places all points equally spaced from the primary axis, but with no label.
 
-- `Scatter(values)`
+- `Scatter(data, values)`
 
-- `Scatter(cat)`
+- `Scatter(data, cat)`
 
-- `Scatter(values, 'index')` # 'index' => range(len(values))
+- `Scatter(data, values, 'index')` # 'index' => range(len(values))
 
 
 ### Line
@@ -202,7 +208,7 @@ Properties:
 index vs value, no computation, colormapping, marker_selection
 
 #### TimeSeries
-A specific type of line plot that uses a time axis, and likely comes in the **_Stock_** style of table, but doesn't have to.
+A specific type of line plot that uses a time axis, and likely comes in the **_Stock_** style of table, but doesn't have to. The main feature of a timeseries is that you have a specific scale that is used, and you'd typically want to sort, so that the line glyph doesn't produce nonsensical output.
 
 - **GoG Notes:**
 
@@ -211,6 +217,24 @@ Time syntax: `time(dim(), min(), max(), origin(), cycle())`
 - Is there a difference in a timeseries plot an a line plot? 
 	- Or just a specialized version with additional formatting options?
 	- Should a line plot automatically provide the features if datetime column is detected? (offer to change level of plotting at year, month, day, etc)
+
+- **[ggplot2 example](http://docs.ggplot2.org/current/scale_date.html)**
+
+```R
+# We'll start by creating some nonsense data with dates
+df <- data.frame(
+  date = seq(Sys.Date(), len=100, by="1 day")[sample(100, 50)],
+  price = runif(50)
+)
+df <- df[order(df$date), ]
+dt <- qplot(date, price, data=df, geom="line") + theme(aspect.ratio = 1/4)
+
+# We can control the format of the labels, and the frequency of
+# the major and minor tickmarks.  See ?format.Date and ?seq.Date
+# for more details.
+library(scales) # to access breaks/formatting functions
+dt + scale_x_date()
+```
 
 **Single Series**
 
@@ -229,7 +253,14 @@ Plots a variable against the index of each value, connected by a line.
 
 - **[ggplot2 Example](http://docs.ggplot2.org/0.9.3.1/geom_step.html)**: `qplot(seq_along(x), x, geom="step")`
 
-- **Bokeh Equivalent:** `Step(df, 'd', start=<'h'/'v'>)`
+- **Bokeh Equivalent:** 
+
+```python
+Step(df, 'd', start=<'h'/'v'>)
+# or
+Line(df, 'd', glyph='step', ...)
+```
+
 
 ### Geographical
 Uses some kind of LLA, ECEF, ECER or other geographic coordinate system.
@@ -271,8 +302,10 @@ The grammar of graphics term for the grouped bar is
 
 	**Bokeh Equivalent:**
 
-- `Bar(df, cat, values, grouped=True, agg='sum')`
-- `Bar(df, cat, values, grouped="A", stacked=False, agg='sum')`
+```python
+`Bar(df, cat, values, grouped=True, agg='sum')`
+`Bar(df, cat, values, grouped="A", stacked=False, agg='sum')`
+```
 
 #### Stacked
 - **GoG Example:** ` interval.stack(position(summary.proportion(r)), color(c))`
@@ -281,14 +314,20 @@ The grammar of graphics term for the grouped bar is
 
 **Bokeh Equivalent:**
 
-- `Bar(df, cat, values, grouped=False, stacked=True, agg='sum')`
-- `Bar(df, cat, values, stacked="B", agg='sum')`
+```python
+`Bar(df, cat, values, grouped=False, stacked=True, agg='sum')`
+`Bar(df, cat, values, stacked="B", agg='sum')`
+```
 
 #### Group & Stack
 
-- `Bar(df, cat, values, grouped=True, stacked=True, agg='sum')` ??
-- `Bar(df, cat, values, grouped="A", stacked="B", agg='sum')`
-- `Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')`
+```python
+`Bar(df, cat, values, grouped=True, stacked=True, agg='sum')` ??
+
+`Bar(df, cat, values, grouped="A", stacked="B", agg='sum')`
+
+`Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')`
+```
 
 #### ?????
 
@@ -342,7 +381,7 @@ For example, a Bar Chart implementor might decide that they only want to handle 
 ### Chart Modeling Example
 The approach taken is the same used for modeling Glyphs, Widgets, etc. in Bokeh.
 
-```
+```python
 class MyBar(Chart):
     x = Discrete(transform=True)
     y = Continuous(name=['y', 'height'])
@@ -354,13 +393,13 @@ class MyBar(Chart):
 
 This modeling can enable generation of default selectors for an interactive application. Use of MyBar could be as follows:
 
-```
+```python
 interact(MyBar(df))
 ```
 
 In this example, Bokeh can infer that the following should be generated, using a default layout:
 
-```
+```html
 <Row>
     <Col>
         <ColumnSelector name='x' />
@@ -378,7 +417,7 @@ Because the contraints are specified, the interactive widget will not regenerate
 
 Note: The above example takes a React-like approach for demonstrating how Bokeh would interpret the Chart configuration, which could be used to provide a custom specification in a configuration file, with:
 
-```
+```python
 interact(MyBar(df), config='./custom_layout.dashboard')
 ```
 
@@ -427,12 +466,10 @@ A table that has been pre-aggregated via a pivoting-like operation, which places
 
 **_Aggregated_**:
 
-```
 | product category | Month 1 | Month 2 | Month 3 | ... |
 |:-----------------|:--------|:--------|:--------|:----|
 | computers        | $100    | $250    | $225    | ... |
 | mobile           | ...     | ...     | ...     | ... |
-```
 
 ## Data Sources for Demos
 ### Kaggle Competitions
