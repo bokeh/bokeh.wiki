@@ -235,7 +235,7 @@ Properties:
 - no aggregation for positional placement of graphics, but possible for size, color, etc. 
 - Options: color, marker, line, size
 
-**One Input**: When provided a single input of either value/cat, a scatter will `cross` the variable with `1`, yielding a special "None" axis, that places all points equally spaced from the primary axis, but with no label.
+**One Dimension**: When provided a single input of either value/cat, a scatter will `cross` the variable with `1`, yielding a special "None" axis, that places all points equally spaced from the primary axis, but with no label.
 
 ```python
 Scatter(data, values)
@@ -245,8 +245,40 @@ Scatter(data, cat)
 Scatter(data, values, 'index') # 'index' => range(len(values))
 ```
 
+**Two Dimensions**
+
+```python
+Scatter(data, 'cat', 'val')
+
+Scatter(data, x='cat', y='val')
+
+Scatter(data, y='val', x='cat')
+```
+
+**Property Formatting**
+
+```python
+# unique marker for values associated with each cat in 'cat2'
+Scatter(data, 'cat1', 'val', marker='cat2')
+
+# cross color and marker column, each unique combination gets a unique color/marker combination
+Scatter(data, 'cat1', 'val', color='cat3', marker='cat2')
+
+# same col iterates over color and marker
+Scatter(data, 'cat1', 'val', color='cat2', marker='cat2')
+
+# wide data - color by series
+Scatter(data, 'cat2', ['val1', 'val2, 'val3']) 
+
+# wide data - color by series explicit
+Scatter(data, 'cat2', ['val1', 'val2, 'val3'], color='series')
+
+# wide data - don't color by series
+Scatter(data, 'cat2', ['val1', 'val2, 'val3'], color=None)
+```
 
 ### Line
+Same as scatter, except the points are connected by a line.
 
 - **GoG Example:** `line(position(d*r))`
 
