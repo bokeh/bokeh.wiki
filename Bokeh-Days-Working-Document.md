@@ -9,11 +9,13 @@
 
 # Charts API
 ## Generic User-Facing API:
+
 `Chart( data, <form fields>, <surface fields>, <figure options> )`
-- data: dataframe-like, labeled arrays, where arrays accessible with data['field']. Typically, data is 'taller' than it is 'wide' (de-aggregated), but this could vary based on the chart.  
-- form: position (x, y, lat, lon, theta, etc.) shape, size, rotation, etc.
-- surface: color (hue, brightness, saturation), texture, blur, transparency
-- figure: valid kwargs to configure bokeh figure (title)
+
+- **data**: dataframe-like, labeled arrays, where arrays accessible with data['field']. Typically, data is 'taller' than it is 'wide' (de-aggregated), but this could vary based on the chart.  
+- **form**: position (x, y, lat, lon, theta, etc.) shape, size, rotation, etc.
+- **surface**: color (hue, brightness, saturation), texture, blur, transparency
+- **figure**: valid kwargs to configure bokeh figure (title, output file, etc.)
 
 Chart takes a series of key value pairs that specifies which "dimensions"/"measures", identified by the field name, map to which Chart attributes. The dimensions specified are used to split data into multiple subsets, which then are used to visualize the various chart attributes
 
@@ -31,14 +33,39 @@ One opportunity with Charts is to build them on top of [Blaze](http://blaze.pyda
 
 What does this mean for using Charts? Any of the following are valid and handled identically:
 
-- `Chart(df, 'mpg', 'disp', ... )`
-- `Chart('./path/to/hdf5::auto', 'mpg', 'disp', ... )`
-- `Chart('sqlite://path/to/sqlite::auto', 'mpg', 'disp', ... )`
+```python
+Chart(df, 'mpg', 'disp', ... )
+
+Chart('./path/to/hdf5::auto', 'mpg', 'disp', ... )
+
+Chart('sqlite://path/to/sqlite::auto', 'mpg', 'disp', ... )
+```
 
 One implication with this approach is that you must think about what capabilities are available in Blaze, in regard to aggregation types. Additionally, you must both group and aggregate in the same operation with blaze, which is more limited as compared to Pandas. With Pandas, you can group, then iterate over groups to perform any custom operations. This isn't possible with Blaze.
 
 ### Future Capability Notes
 One thing that would be useful is to be able to facilitate data joins across tables via API and/or a web interface that blaze would handle, ala Tableau.
+
+## Higher Level Glyphs
+Bokeh contains many low level glyphs, which can be customized to specific needs. It might make sense in some cases to implement the customized glyphs as higher-order glyphs, so they are available for reuse, and they can serve as a specification for the specific formatting that is being requested.
+
+For example, the difference in a Step chart and a Line chart are very minimal. If the specific formatting was contained in a glyph, then the Line chart could be directly used and supplied the special glyph to use. A thin wrapper could be provided to create a Step Chart that just provides the `Step(...)` interface.
+
+Where the higher level glyphs would differ from Charts is that there would be a one-to-one relationship between creating a glyph and the objects created. There would be no handling of dataframes, or coloring by categories. Instead, they would take some semi-processed, more direct form of the data.
+
+```python
+bar(data.mpg.sum())
+
+dodge(bar(1), bar(2), bar(3))
+```
+
+**Potential Higher Level Glyphs**:
+
+- step
+- bar
+- box
+
+These could also open the door for completely unique plots via the use of the `overlay` operation.
 
 # Operations API
 Chart operations that may or may not be user-facing, but should be optional methods implemented on the custom Chart implementation, if special behavior is required.
@@ -52,7 +79,9 @@ ALL CHARTS SUPPORT: [facet, overlay]
 ### overlay
 This concept is used to simply merge two plots that share the same axes. You may do this internally when grouping by a categorical variable, then coloring glyphs differently for the cats.
 
-`overlay(Bar(df,...), Bar(df,...))`
+```python
+overlay(Bar(df,...), Bar(df,...))
+```
 
 ### collision modifiers
 
@@ -71,7 +100,9 @@ Used to make sure it is easier to spot glyphs that might be laying directly on t
 
 > Jitter method moves objects ran- domly in their local neighborhood. (GoG p168)
 
-`jitter(Chart(...), mean=<float>)`
+```python
+jitter(Chart(...), mean=<float>)
+```
 
 ## Extra-Chart
 
@@ -90,7 +121,9 @@ Facet is handling the generation of subsets of data, where each subset is positi
 
 However, you could also take the approach of faceting plots into a more abstract location, such as a tab in a user interface (1 dimensional: tab#), or a grid in a tab (2 dimensional: tab#, row, col), or a grid in a tab on a webpage (4 dimensional, page#, tab#, row, col).
 
-`facet(Scatter(df, 'col a', 'col b'), 'col c')`
+```python
+facet(Scatter(df, 'col a', 'col b'), 'col c')
+```
 
 ### Facet Implementation Challenges
 - **Delayed Execution** - To use the approach shown above, the `Scatter` chart's rendering must be delayed, and must have access to `df`. The reason for taking this approach is because the interactive use of Scatter is most likely to start with using `Scatter`, then adding in faceting afterwards. The user should not have to significantly modify their use of `Scatter` to add in faceting.
@@ -133,7 +166,9 @@ By using the same ColumnDataSource, it is easy to enable linked selection/filter
 
 By using ColumnDataSource internally, this is implied via interact:
 
-`filter(Chart(...), Chart(...), Chart(...))`
+```python
+filter(Chart(...), Chart(...), Chart(...))`
+```
 
 But, you may not want to filter in certain circumstances:
 
@@ -145,11 +180,16 @@ interact(Chart(...), Chart(...), Chart(...), filter_cb=my_filter)
 ```
 
 ### select
-`select(Chart(...), callback=<custom_func>)`
+
+```python
+select(Chart(...), callback=<custom_func>)
+```
 
 Or, likely part of interact:
 
-`interact(Chart(...), select_cb=<custom_func>)`
+```python
+interact(Chart(...), select_cb=<custom_func>)
+```
 
 ### link
 Use cases:
@@ -158,7 +198,9 @@ Use cases:
 
 Link two charts by the same column selector.
 
-`link(hstack(Bar(...), Bar(...)), 'x')`
+```python
+link(hstack(Bar(...), Bar(...)), 'x')
+```
 
 Or, build the interactive dashboard object, then link the two columns through the object.
 
@@ -179,7 +221,11 @@ A type of plot that places a glyph directly into a coordinate system without any
 
 - **GoG Example:** `point(position(d*r))`
 
-- **Bokeh Equivalent:** `Scatter(d, r, glyph=circle) #circle=default`
+- **Bokeh Equivalent:**
+
+```python
+Scatter(d, r, glyph=circle) #circle=default
+```
 
 Properties:
 
@@ -191,19 +237,26 @@ Properties:
 
 **One Input**: When provided a single input of either value/cat, a scatter will `cross` the variable with `1`, yielding a special "None" axis, that places all points equally spaced from the primary axis, but with no label.
 
-- `Scatter(data, values)`
+```python
+Scatter(data, values)
 
-- `Scatter(data, cat)`
+Scatter(data, cat)
 
-- `Scatter(data, values, 'index')` # 'index' => range(len(values))
+Scatter(data, values, 'index') # 'index' => range(len(values))
+```
 
 
 ### Line
 
 - **GoG Example:** `line(position(d*r))`
 
-- **Bokeh Equivalent:** `Scatter(df, 'd', 'r', glyph=line)`
-	- or: `Line(df, 'd', 'r')` 
+- **Bokeh Equivalent:** 
+
+```python
+Scatter(df, 'd', 'r', glyph=line)
+# or
+Line(df, 'd', 'r')
+```
 
 index vs value, no computation, colormapping, marker_selection
 
@@ -238,13 +291,24 @@ dt + scale_x_date()
 
 **Single Series**
 
-- `TimeSeries(data, <time_column>, <value_column>)`
+```python
+TimeSeries(data, <time_column>, <value_column>)
+```
 
 **Multiple Series**
 
-- Tall: `stack(TimeSeries(data, <time_column>, <value_column>), <cat_column>)`
-	- or: `TimeSeries(data, <time_column>, <value_column>, stack=<cat_column>)`
-- Wide: `TimeSeries(data, <time_column>, (<value_column>, <value_column>, ...))`
+- Tall
+
+```python
+stack(TimeSeries(data, <time_column>, <value_column>), <cat_column>)
+# or
+TimeSeries(data, <time_column>, <value_column>, stack=<cat_column>)
+```
+- Wide
+
+```python
+TimeSeries(data, <time_column>, (<value_column>, <value_column>, ...))
+```
 
 ### Step (aka Stair)
 Plots a variable against the index of each value, connected by a line.
@@ -294,7 +358,11 @@ Options:
 
 #### Standard
 - **GoG Example:** `interval(position(d*r))`
-- **Bokeh Equivalent:** `Bar(df, 'd', 'r')`
+- **Bokeh Equivalent:** 
+
+```python
+Bar(df, 'd', 'r')
+```
 
 #### Grouped
 The grammar of graphics term for the grouped bar is 
@@ -303,8 +371,8 @@ The grammar of graphics term for the grouped bar is
 	**Bokeh Equivalent:**
 
 ```python
-`Bar(df, cat, values, grouped=True, agg='sum')`
-`Bar(df, cat, values, grouped="A", stacked=False, agg='sum')`
+Bar(df, cat, values, grouped=True, agg='sum')
+Bar(df, cat, values, grouped="A", stacked=False, agg='sum')
 ```
 
 #### Stacked
@@ -315,8 +383,8 @@ The grammar of graphics term for the grouped bar is
 **Bokeh Equivalent:**
 
 ```python
-`Bar(df, cat, values, grouped=False, stacked=True, agg='sum')`
-`Bar(df, cat, values, stacked="B", agg='sum')`
+Bar(df, cat, values, grouped=False, stacked=True, agg='sum')
+Bar(df, cat, values, stacked="B", agg='sum')
 ```
 
 #### Group & Stack
@@ -333,7 +401,9 @@ The grammar of graphics term for the grouped bar is
 
 df | year | sales | dept | region | revenue
 
-- `Bar(df, year, (sales, revenue))`
+```python
+Bar(df, year, (sales, revenue))
+```
 
 #### Pie
 
