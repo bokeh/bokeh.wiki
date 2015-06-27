@@ -288,6 +288,8 @@ Same as scatter, except the points are connected by a line. This is just a speci
 Scatter(df, 'd', 'r', glyph=line)
 # or
 Line(df, 'd', 'r')
+
+Line(data, 
 ```
 
 index vs value, no computation, colormapping, marker_selection
@@ -502,6 +504,53 @@ index vs value, computation, grouping, colormapping
 ---
 
 # Interactive Dashboards with Charts
+
+## Data Modeling
+Use concepts defined in blaze/odo to model the data sources for charts. Beyond knowing the datashape, it is also important for charts to perform some inspection of the data to understand what it is. This can drive how charts will interpret and display the data.
+
+For example, a case where just looking at the datatype isn't good enough is when you have a small number of integer ids. If you consider any numerical column to be continuous, you'd misinterpret the data type. Instead, this really is a type of categorical label. 
+
+**Resource:** A bokeh model equivalent to odo's resource, used by Blaze. This is not necessarily a single table-like entity, but can be a database-like entity with many fields, where each is table-like.
+
+```python
+Resource('/path/to/csv/file.csv')
+Resource('/path/to/hdf5/file')
+Resource('sql connection string')
+Resource('/path/to/folder/of/csvs/')
+```
+
+**Field:** A type of labeled data. Can be a label for another Resource, or a Column.
+
+**ColumnDataSource:** Exists today in bokeh. Represents a table-like entity
+
+**Column:** A special type of field representing a column in a table-like entity. Columns are the main source of data for Bokeh charts.
+
+### Column Metatypes
+Blaze utilizes datashape, which describes data in a type-oriented manner useful for data manipulation. Bokeh can benefit from mapping the data types into higher order types that are focused on attributes that affect the visual display. Providing these metatypes can limit the repeated work performed in general purpose chart building of inspecting, guarding, transforming, and providing feedback to the user.
+
+This is especially important for interactive applications that you may want to fail gracefully. Bokeh can provide the feedback in a consistent way.
+
+A challenge with visualizing data is especially difficult with categorical data, since you likely don't have communicated to you from the Resource what are the *possible* values the variable can take, in contrast to the *distinct* values that actually exist. For example, you may collect data from a column and only ever see `True`. 
+
+#### Attributes
+An attribute of the data in the column, independent of the type.
+**Continuous**: can be any value between a range
+**Discrete**: can only be specific values. A continuous column can be transformed into a discrete one.
+**Constant**: only single value exists
+
+#### Types
+**Numerical**: integer, float, etc.
+**Categorical**: id, string, e.g., Ford/Toyota/BMW, can be hierarchical in nature
+**Ordinal**: Low/Med/High, Star Rating (1, 2, 3, 4, 5)
+**Logical**: string, boolean, Yes/No, True/False, T/F, 0/1
+**Date**: Date, Time, DateTime
+
+### Data Operations / Transformations
+
+**ToDo**: look through GoG for chart-focused transformations. List them out here.
+
+**
+
 ## Chart Modeling
 One opportunity with Charts is to specify additional metadata about the Chart, which can both reduce the edge cases the Chart must handle, and provide additional information for composing charts and controls for interactive applications. This enables another type of composition, view composition. Multiple Charts can be composed into a dashboard, to provide multiple views of the same data source.
 
@@ -599,6 +648,7 @@ A table that has been pre-aggregated via a pivoting-like operation, which places
 |:-----------------|:--------|:--------|:--------|:----|
 | computers        | $100    | $250    | $225    | ... |
 | mobile           | ...     | ...     | ...     | ... |
+
 
 ## Data Sources for Demos
 ### Kaggle Competitions
