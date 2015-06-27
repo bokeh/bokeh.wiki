@@ -1,7 +1,7 @@
 # Charts Guiding Principles
 - **Grammar**: a practical, pythonic implementation of grammar of graphics
 	- ggplot-like plotting of data frames
-	- value ease of use over perfect GoG implementation 
+	- value ease of use over perfect GoG implementation
 - **Data Agnostic**: leverages [Blaze](http://blaze.pydata.org/en/latest/) internally to be data size and type agnostic
 - **Dashboard Building Block**: model chart properties, in same way as glyphs, opening door for quick and simple dashboards
 
@@ -108,13 +108,13 @@ jitter(Chart(...), mean=<float>)
 
 ### layout-specific
 #### grid
-A grid already exists in Bokeh, need to look at how it fits in context of charts. 
+A grid already exists in Bokeh, need to look at how it fits in context of charts.
 
 #### hstack (or hbox, row?)
 A grid already exists in Bokeh, need to look at how it fits in context of charts.  
 
 #### vstack (or vbox, col?)
-A grid already exists in Bokeh, need to look at how it fits in context of charts. 
+A grid already exists in Bokeh, need to look at how it fits in context of charts.
 
 ### facet
 Facet is handling the generation of subsets of data, where each subset is positioned into a different plot coordinates. The traditional approach to this is to place each plot into a grid arrangement of plots, where each plot receives a coordinate of (0..n-1, 0..m-1), where n and m correspond to the number of unique values in the dimensions being faceted.
@@ -132,7 +132,7 @@ facet(Scatter(df, 'col a', 'col b'), 'col c')
 ### Specific Faceting
 
 - facet_grid
-- facet_wrap (special facet_grid) 
+- facet_wrap (special facet_grid)
 - facet_tab
 - facet_page
 
@@ -175,7 +175,7 @@ But, you may not want to filter in certain circumstances:
 ```python
 def my_filter(data):
 	return data['my_value'] > 0.5 & data['my_cat']=='High'
-	
+
 interact(Chart(...), Chart(...), Chart(...), filter_cb=my_filter)
 ```
 
@@ -229,10 +229,10 @@ Scatter(d, r, glyph=circle) #circle=default
 
 Properties:
 
-- Rectangular coordinates 
-- Performs a `cross` between the variables 
-- index vs index 
-- no aggregation for positional placement of graphics, but possible for size, color, etc. 
+- Rectangular coordinates
+- Performs a `cross` between the variables
+- index vs index
+- no aggregation for positional placement of graphics, but possible for size, color, etc.
 - Options: color, marker, line, size
 
 **One Dimension**: When provided a single input of either value/cat, a scatter will `cross` the variable with `1`, yielding a special "None" axis, that places all points equally spaced from the primary axis, but with no label.
@@ -268,21 +268,21 @@ Scatter(data, 'cat1', 'val', color='cat3', marker='cat2')
 Scatter(data, 'cat1', 'val', color='cat2', marker='cat2')
 
 # wide data - color by series
-Scatter(data, 'cat2', ['val1', 'val2, 'val3']) 
+Scatter(data, 'cat2', ['val1', 'val2, 'val3'])
 
 # wide data - color by series explicit
-Scatter(data, 'cat2', ['val1', 'val2, 'val3'], color='series')
+Scatter(data, 'cat2', ['val1', 'val2', 'val3'], color='series')
 
 # wide data - don't color by series
-Scatter(data, 'cat2', ['val1', 'val2, 'val3'], color=None)
+Scatter(data, 'cat2', ['val1', 'val2', 'val3'], color=None)
 ```
 
 ### Line
-Same as scatter, except the points are connected by a line.
+Same as scatter, except the points are connected by a line. This is just a specific formatting mode of scatter. There may be special cases that make leveraging scatter difficult, so need to identify any here.
 
 - **GoG Example:** `line(position(d*r))`
 
-- **Bokeh Equivalent:** 
+- **Bokeh Equivalent:**
 
 ```python
 Scatter(df, 'd', 'r', glyph=line)
@@ -299,7 +299,7 @@ A specific type of line plot that uses a time axis, and likely comes in the **_S
 
 Time syntax: `time(dim(), min(), max(), origin(), cycle())`
 
-- Is there a difference in a timeseries plot an a line plot? 
+- Is there a difference in a timeseries plot an a line plot?
 	- Or just a specialized version with additional formatting options?
 	- Should a line plot automatically provide the features if datetime column is detected? (offer to change level of plotting at year, month, day, etc)
 
@@ -349,7 +349,7 @@ Plots a variable against the index of each value, connected by a line.
 
 - **[ggplot2 Example](http://docs.ggplot2.org/0.9.3.1/geom_step.html)**: `qplot(seq_along(x), x, geom="step")`
 
-- **Bokeh Equivalent:** 
+- **Bokeh Equivalent:**
 
 ```python
 Step(df, 'd', start=<'h'/'v'>)
@@ -390,14 +390,14 @@ Options:
 
 #### Standard
 - **GoG Example:** `interval(position(d*r))`
-- **Bokeh Equivalent:** 
+- **Bokeh Equivalent:**
 
 ```python
 Bar(df, 'd', 'r')
 ```
 
 #### Grouped
-The grammar of graphics term for the grouped bar is 
+The grammar of graphics term for the grouped bar is
 - **GoG Example:** `interval.dodge(position(d*r), color(c))`
 
 	**Bokeh Equivalent:**
@@ -439,7 +439,7 @@ Bar(df, year, (sales, revenue))
 
 #### Pie
 
-- **GoG Example:** 
+- **GoG Example:**
 
 ```
 COORD: polar.theta(dim(1))
@@ -461,6 +461,33 @@ index vs value, computation (binning), color and marker just selected
 #### Empirical CDF
 
 ### Area
+The area chart is similar to a bar chart, except the independent variable is continuous, instead of discrete. [Ggplot treats the area chart as a special case of a ribbon plot](http://docs.ggplot2.org/current/geom_ribbon.html), where the minimum value of the ribbon is fixed to 0, then the height is provided by a measure.
+
+There is no aggregation of the measures plotted, but the stacking is provided by summing the measures for each group, for the given value the variable is plotted against.
+
+**ggplot2 example:** `h <- ggplot(huron, aes(x=year)) + geom_ribbon(aes(ymin=0, ymax=water_level))`
+
+**bokeh**
+
+```python
+# equivalent to ggplot2 example
+Area(data, x='year', y='water_level')
+
+# stacked area
+Area(data, x='year', y='water_level', color='lake_name')
+
+# stacked area alternative
+Area(data, x='year', y='water_level', stack='lake_name')
+
+# stacks and colors by state, then lake_name
+# might want this to use different shades of the same color per state
+Area(data, x='year', y='water_level', stack='lake_name', color='state')
+
+# stacked area by lake name, but user provides custom coloring function
+Area(data, x='year', y='water_level', stack='lake_name', color=<my_coloring_func>)
+```
+
+
 index vs value, no computation, colormapping, stack
 
 ### Heatmap
@@ -612,9 +639,9 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 # Open Questions/Document ToDo
 - Can we come up with a consistent approach for `dodge` and `stack`, as operations, at least internally?
 	- Where does this apply, other than with Bar.
-	- How does this relate to `overlay`? 
+	- How does this relate to `overlay`?
 - How can we handle `facet`-like layouts that stay within the same frame? A grouped bar chart is similar to faceting, except with merged axes y axis, and a dodged x axis.
-	- Should there be a simple implementation of Bar that is only ever a single group, then dodging of multiple bar charts creates a grouped bar chart? 
+	- Should there be a simple implementation of Bar that is only ever a single group, then dodging of multiple bar charts creates a grouped bar chart?
 - Consider whether data could be input into the operation once, instead of having to put it in multiple charts. This could make things easier if you are composing multiple charts, sharing the same data. Instead of `operation(Chart(df, ...), Chart(df, ...))`, could use `operation(df, Chart(...), Chart(...))`.
 - When in interactive mode, you may not want a static chart. The chart type may depend on the types of columns that are provided. For example, a Line chart might want to defer to a TimeSeries plot when certain conditions are encountered. This may be handled at a higher level than Chart, but should be considered.
 
@@ -629,9 +656,5 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 - Prototype feeding chart directly with out of core source
 	- `Chart('./path/to/hdf5::auto', 'mpg', 'disp', ... )`
 	- `Chart('sqlite://path/to/sqlite::auto', 'mpg', 'disp', ... )`
-- Reconcile concepts, where it makes sense, with Vega 
+- Reconcile concepts, where it makes sense, with Vega
 - (Long Term) Prototype driving Chart with [Polestar](https://github.com/uwdata/polestar)
-
-  
-
-    
