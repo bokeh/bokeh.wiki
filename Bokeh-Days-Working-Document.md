@@ -107,14 +107,14 @@ jitter(Chart(...), mean=<float>)
 ## Extra-Chart
 
 ### layout-specific
-#### grid
+#### Grid
 A grid already exists in Bokeh, need to look at how it fits in context of charts.
 
-#### hstack (or hbox, row?)
-A grid already exists in Bokeh, need to look at how it fits in context of charts.  
+#### HBox
+Horizontal layout already exists in Bokeh, need to look at how it fits in context of charts.  
 
-#### vstack (or vbox, col?)
-A grid already exists in Bokeh, need to look at how it fits in context of charts.
+#### VBox
+Vertical layout already exists in Bokeh, need to look at how it fits in context of charts.
 
 ### facet
 Facet is handling the generation of subsets of data, where each subset is positioned into a different plot coordinates. The traditional approach to this is to place each plot into a grid arrangement of plots, where each plot receives a coordinate of (0..n-1, 0..m-1), where n and m correspond to the number of unique values in the dimensions being faceted.
@@ -267,13 +267,42 @@ Scatter(data, 'cat1', 'val', color='cat3', marker='cat2')
 # same col iterates over color and marker
 Scatter(data, 'cat1', 'val', color='cat2', marker='cat2')
 
-# wide data - color by series
-Scatter(data, 'cat2', ['val1', 'val2, 'val3'])
 
-# wide data - color by series explicit
+```
+
+**Advanced Coloring**
+This strategy should be consistent across all charts, but scatter is a good test case. Generically, there are possible glyph attributes that can be colored, and here we just provide a column that should be discrete, or discretized, where each unique value is mapped to whatever color attribute. This is the same for rgb color, alpha, shade, etc.
+
+There should probably be some thought put into a Charts coloring iterator, which can be used across all charts.
+
+```python
+# someone more familiar with color theory should review this
+
+# Option1: vary color by one category and shade/tint by another via color iterator
+Scatter(data, 'cat1', 'val1', color=color('cat2', shade='cat3'))
+
+# Option2: vary color by one category and shade/tint by another via nesting
+Scatter(data, 'cat1', 'val1', color=nest('cat2', 'cat3'))
+
+# Option3: vary color by one category and shade/tint by another via kwargs
+Scatter(data, 'cat1', 'val1', color='cat2', shade='cat3')
+
+# Using values for any option should discretize and work as normal
+Scatter(data, 'cat1', 'val1', color='val2')
+
+# might want to allow using the function used for previous example as input for more specific use cases where we control things a bit more
+Scatter(data, 'cat1', 'val1', color=Discrete('val2', bins=5))
+```
+
+**Wide Data**
+```python
+# color by series
+Scatter(data, 'cat2', ['val1', 'val2', 'val3']))
+
+# color by series explicit
 Scatter(data, 'cat2', ['val1', 'val2', 'val3'], color='series')
 
-# wide data - don't color by series
+# don't color by series
 Scatter(data, 'cat2', ['val1', 'val2', 'val3'], color=None)
 ```
 
@@ -452,6 +481,23 @@ ELEMENT: interval.stack(position(summary.proportion(r)), color(c))
 Very similar to a bar chart, except can be overlayed without an issue with overlap. marker_selection
 
 ### Histogram
+
+Important to utilize [optimal bin width calculation](http://toyoizumilab.brain.riken.jp/hideaki/res/histogram.html) by default. Should this be in the core discretizing functionality instead of inside histogram?
+
+```python
+Hist(data, 'val')
+
+# specify stat to use (percent requires N samples to be meaningful)
+Hist(data, 'val', stat='count')
+Hist(data, 'val', stat='percent')
+
+Hist(data, 'val', 'cat')
+
+Hist(data, 'val', color='cat')
+
+Hist(data, 'val', stat='count')
+```
+
 index vs value, computation (binning), color and marker just selected
 
 #### Standard
@@ -461,6 +507,11 @@ index vs value, computation (binning), color and marker just selected
 - **GoG Example:** `area(position(smooth.density.kernel(y)))`
 
 #### Empirical CDF
+
+#### Boxplot, Violin
+Box/Violin plots are similar to a histogram, except you are creating a very specific glyph that represents the key elements of the distribution. The benefit is that you can compare a larger quantity of distinct things than with a histogram. The violin uses a slightly different glyph, but the interface should be the same. The interface for box/violin should be near identical to histogram, except for some specific options.
+
+index vs value, computation, grouping, colormapping
 
 ### Area
 The area chart is similar to a bar chart, except the independent variable is continuous, instead of discrete. [Ggplot treats the area chart as a special case of a ribbon plot](http://docs.ggplot2.org/current/geom_ribbon.html), where the minimum value of the ribbon is fixed to 0, then the height is provided by a measure.
@@ -497,9 +548,6 @@ index vs value, no computation, colormapping, stack
 
 ### Horizon
 index vs value, computation, colormapping
-
-### Boxplot, Violin
-index vs value, computation, grouping, colormapping
 
 ---
 
