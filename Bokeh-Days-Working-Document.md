@@ -471,7 +471,6 @@ Bar(df, year, (sales, revenue))
 #### Pie
 
 - **GoG Example:**
-
 ```
 COORD: polar.theta(dim(1))
 ELEMENT: interval.stack(position(summary.proportion(r)), color(c))
@@ -483,6 +482,11 @@ Very similar to a bar chart, except can be overlayed without an issue with overl
 ### Histogram
 
 Important to utilize [optimal bin width calculation](http://toyoizumilab.brain.riken.jp/hideaki/res/histogram.html) by default. Should this be in the core discretizing functionality instead of inside histogram?
+
+**GoG Example**: 
+```
+ELEMENT: interval(position(summary.count(bin.rect(y))))
+```
 
 ```python
 Hist(data, 'val')
@@ -496,20 +500,43 @@ Hist(data, 'val', 'cat')
 Hist(data, 'val', color='cat')
 
 Hist(data, 'val', stat='count')
+
+# no fill, black outline
+Hist(data, 'val', color=None, line_color='black')
+
+# no boxes, just height?
+Hist(data, 'val', color=None, line_color='black', glyph='step')
 ```
 
-index vs value, computation (binning), color and marker just selected
-
-#### Standard
-- **GoG Example:** `interval(position(summary.count(bin.rect(y))))`
-
 #### KDE
+Instead of binning and summarizing, KDE estimates the distribution the variable was sampled from. This would require some bit of implementation or reuse of statistical algorithms, not available in Blaze.
+
 - **GoG Example:** `area(position(smooth.density.kernel(y)))`
 
+**Bokeh**
+```python
+# filled by default
+Hist(data, 'val', stat='kde')
+
+Hist(data, 'val', 'cat', stat='kde')
+
+Hist(data, 'val', stat='kde', color=None, line_color='black')
+```
+
 #### Empirical CDF
+Handled sample as histogram, but [calculated differently](https://en.wikipedia.org/wiki/Empirical_distribution_function).
+
+```python
+Hist(data, 'val', 'cat', stat='cdf')
+```
 
 #### Boxplot, Violin
 Box/Violin plots are similar to a histogram, except you are creating a very specific glyph that represents the key elements of the distribution. The benefit is that you can compare a larger quantity of distinct things than with a histogram. The violin uses a slightly different glyph, but the interface should be the same. The interface for box/violin should be near identical to histogram, except for some specific options.
+
+```python
+# one box
+Box(data, 'val')
+```
 
 index vs value, computation, grouping, colormapping
 
@@ -754,4 +781,5 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 	- `Chart('./path/to/hdf5::auto', 'mpg', 'disp', ... )`
 	- `Chart('sqlite://path/to/sqlite::auto', 'mpg', 'disp', ... )`
 - Reconcile concepts, where it makes sense, with Vega
+- Create table marking valid input types to chart types (enable suggesting plots to user, like polestar)
 - (Long Term) Prototype driving Chart with [Polestar](https://github.com/uwdata/polestar)
