@@ -306,6 +306,41 @@ Scatter(data, 'cat2', ['val1', 'val2', 'val3'], color='series')
 Scatter(data, 'cat2', ['val1', 'val2', 'val3'], color=None)
 ```
 
+#### Scatter Model
+Pseudocode for what scatter's Chart model would look like.
+ 
+```python
+# example in work
+
+ColumnSelection(HasProps):
+	name = String
+	min = Optional(Int, 1)
+	max = Optional(Int, -1)
+
+# encode reuseable constraints into classes to be used during constraint checking
+ExclusiveMultiSelect(HasProps):
+	'''A reuseable constraint that only allows one column to have more than one selection.'''
+
+EitherSelect(HasProps):
+	'''Either of the column names provided must have a selection. 
+
+This would drive what options are provided in selection widgets during interactive use.
+	error = String
+'''
+
+Scatter(Chart):
+
+	data = Resource()
+
+	# x and y both accept one or many columns
+	x = ColumnSelection('x', min=0, max=-1)
+	y = ColumnSelection('y', min=0, max=-1)
+	color = Either(ColumnSelection(), Instance(ColorIterator), String)
+	marker = Either(ColumnSelection(), Instance(MarkerIterator), String)
+
+	constraints = [EitherSelect('x', 'y'), ExclusiveMultiSelect('x', 'y')]
+```
+
 ### Line
 Same as scatter, except the points are connected by a line. This is just a specific formatting mode of scatter. There may be special cases that make leveraging scatter difficult, so need to identify any here.
 
