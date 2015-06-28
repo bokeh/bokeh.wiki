@@ -644,16 +644,17 @@ Wide data would be handled in the same way as Line/Area.
 Horizon(data, 'values')
 
 # special colormap generated from single color (atypical)
-Horizon(data, 'values', color='blue')
+Horizon(data, 'time/value', 'values', color='blue')
 
 # special colormap
-Horizon(data, 'values', color=<custom_colormap>)
+Horizon(data, 'time/value', 'values', color=<custom_colormap>)
 
 # special colormap
-Horizon(data, 'values', neg_color='red', pos_color='green')
+Horizon(data, 'time/value', 'values', neg_color='red', pos_color='green')
 
 # stacking many skinny plots on each other (tableau example)
-Horizon(data, 'values', stack='cat')
+# need to consider how to specify tightly stacked plots, versus stacked glyphs
+Horizon(data, 'time/value', 'values', stack='cat')
 ```
 
 **References**:
@@ -900,6 +901,7 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 - Consider whether data could be input into the operation once, instead of having to put it in multiple charts. This could make things easier if you are composing multiple charts, sharing the same data. Instead of `operation(Chart(df, ...), Chart(df, ...))`, could use `operation(df, Chart(...), Chart(...))`.
 - When in interactive mode, you may not want a static chart. The chart type may depend on the types of columns that are provided. For example, a Line chart might want to defer to a TimeSeries plot when certain conditions are encountered. This may be handled at a higher level than Chart, but should be considered.
 -  Should Bokeh Charts yield vega/[vega-lite](https://github.com/uwdata/vega-lite) specifications where possible, then have the rendering portion separate? This would allow you do initial pre-processing with python initially, but eventually shift responsibility to javascript if possible, reducing the need for bokeh server.
+- List requirements, constraints, and options for each chart type
 
 
 **Things to consider**: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
