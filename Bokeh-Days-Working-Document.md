@@ -529,6 +529,25 @@ Hist(data, 'val', color=None, line_color='black')
 Hist(data, 'val', color=None, line_color='black', glyph='step')
 ```
 
+#### 2D Histogram
+Glyph used for displaying can vary.
+
+**GoG Examples**
+```
+# rect
+ELEMENT: polygon(position(bin.rect(rainfall*degdays)),
+color.hue(summary.count()))
+
+# hex
+ELEMENT: polygon(position(bin.hex(rainfall*degdays)),
+color.hue(summary.count()))
+```
+
+**Bokeh**
+```python
+
+```
+
 #### KDE
 Instead of binning and summarizing, KDE estimates the distribution the variable was sampled from. This would require some bit of implementation or reuse of statistical algorithms, not available in Blaze.
 
@@ -592,14 +611,54 @@ Area(data, x='year', y='water_level', stack='lake_name', color=<my_coloring_func
 index vs value, no computation, colormapping, stack
 
 ### Heatmap
-This is a 2d histogram, but the glyph used for displaying this can vary.
+A 2D graphic of tiles, colored by a third variable. If the x/y coordinates are continuous (floats), then you must first bin them. 
 
+**GoG**
+```
+DATA: x = reshape.rect(x(1..62), "colname")
+DATA: y = reshape.rect(x(1..62), "rowname")
+DATA: d = reshape.rect(x(1..62), "value")
+ELEMENT: polygon(position(bin.rect(x*y)), color.hue(d))
+```
 
+**Bokeh**
+It seems that this could be generalized to a scatter plot with rect glyphs, colored by some value.
 
-2d-index vs value, computation, colormapping
+```python
+Heatmap(data, 'cat1', 'cat2', color='value')
+
+# binning required
+Heatmap(data, 'val1', 'val2', color='val3')
+```
 
 ### Horizon
-index vs value, computation, colormapping
+This chart combines position and color to reduce vertical space. If you decrease the height of an Area chart, you will lose sight of the lower values. Here you allow them to become "clipped", at which point you go to a darker shade.
+
+Sometimes you stack many (See tableau example), one for each cat.
+
+Wide data would be handled in the same way as Line/Area.
+
+**Bokeh**
+```python
+# one plot using standard neg to pos colormap
+Horizon(data, 'values')
+
+# special colormap generated from single color (atypical)
+Horizon(data, 'values', color='blue')
+
+# special colormap
+Horizon(data, 'values', color=<custom_colormap>)
+
+# special colormap
+Horizon(data, 'values', neg_color='red', pos_color='green')
+
+# stacking many skinny plots on each other (tableau example)
+Horizon(data, 'values', stack='cat')
+```
+
+**References**:
+- [D3 Example](http://bl.ocks.org/mbostock/1483226)
+- [Tableau Example](http://public.tableau.com/views/UnemploymentHorizionChart/HorizonChart?:showVizHome=no)
 
 ### Candlestick
 This chart is a hybrid of a timeseries chart and something like a box plot. Time is typically on the x axis, then for each discrete date, a span is created to represent the min and max on that date. This helps demonstrate volatility that might be hidden if you just summed all values per day up and plotted that point.
