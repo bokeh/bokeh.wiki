@@ -314,12 +314,17 @@ Same as scatter, except the points are connected by a line. This is just a speci
 - **Bokeh Equivalent:**
 
 ```python
-Scatter(df, 'd', 'r', glyph=line)
+Scatter(data, 'd', 'r', glyph=line)
 # or
-Line(df, 'd', 'r')
+Line(data, 'd', 'r')
 
-Line(data, 
+# default
+Line(data, 'd', 'r', marker=None)
+
+# specify marker
+Line(data, 'd', 'r', marker='+')
 ```
+
 
 index vs value, no computation, colormapping, marker_selection
 
@@ -429,19 +434,24 @@ Bar(df, 'd', 'r')
 
 #### Grouped
 The grammar of graphics term for the grouped bar is
-- **GoG Example:** `interval.dodge(position(d*r), color(c))`
 
-	**Bokeh Equivalent:**
+- **GoG Example:**
+```
+interval.dodge(position(d*r), color(c))
+```
 
+**Bokeh Equivalent:**
 ```python
 Bar(df, cat, values, grouped=True, agg='sum')
 Bar(df, cat, values, grouped="A", stacked=False, agg='sum')
 ```
 
 #### Stacked
-- **GoG Example:** ` interval.stack(position(summary.proportion(r)), color(c))`
-- **GoG Example:** `interval.stack(position(summary.proportion(d*r)), color(c))
-`
+- **GoG Example:**
+```
+interval.stack(position(summary.proportion(r)), color(c))
+interval.stack(position(summary.proportion(d*r)), color(c))
+```
 
 **Bokeh Equivalent:**
 
@@ -453,11 +463,11 @@ Bar(df, cat, values, stacked="B", agg='sum')
 #### Group & Stack
 
 ```python
-`Bar(df, cat, values, grouped=True, stacked=True, agg='sum')` ??
+Bar(df, cat, values, grouped=True, stacked=True, agg='sum') ??
 
-`Bar(df, cat, values, grouped="A", stacked="B", agg='sum')`
+Bar(df, cat, values, grouped="A", stacked="B", agg='sum')
 
-`Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')`
+Bar(df, cat, values, grouped="A", stacked=["B","C"], agg='sum')
 ```
 
 #### ?????
@@ -483,11 +493,22 @@ Very similar to a bar chart, except can be overlayed without an issue with overl
 
 Important to utilize [optimal bin width calculation](http://toyoizumilab.brain.riken.jp/hideaki/res/histogram.html) by default. Should this be in the core discretizing functionality instead of inside histogram?
 
+#### Histogram Glyph Reuse Thoughts
+A histogram typically will use bars for the visualization, but doesn't have to. If we only want the outline, then it must be generic to the type of glyph used. If there was a higher level Bar glyph that automatically expands its width until it reaches the next (also default to bottom being at 0), then you could just plot bar after bar at `x=<bin center>` and `y=<bar height>`.
+
+So, maybe a bar glyph would look like this:
+```python
+Bar(<x>, <y>, <(optional) margin>)
+```
+
+Then, a Step glyph could be used for the outline-only method. So, a histogram is defined by the values used, any categorical variable used to separate multiple histograms by color, the statistical function used, and the glyph used for representing the output of the statistical function.
+
 **GoG Example**: 
 ```
 ELEMENT: interval(position(summary.count(bin.rect(y))))
 ```
 
+**Bokeh**
 ```python
 Hist(data, 'val')
 
@@ -571,10 +592,31 @@ Area(data, x='year', y='water_level', stack='lake_name', color=<my_coloring_func
 index vs value, no computation, colormapping, stack
 
 ### Heatmap
+This is a 2d histogram, but the glyph used for displaying this can vary.
+
+
+
 2d-index vs value, computation, colormapping
 
 ### Horizon
 index vs value, computation, colormapping
+
+### Candlestick
+This chart is a hybrid of a timeseries chart and something like a box plot. Time is typically on the x axis, then for each discrete date, a span is created to represent the min and max on that date. This helps demonstrate volatility that might be hidden if you just summed all values per day up and plotted that point.
+
+**GoG Example**:
+```
+SCALE: time(dim(1))
+GUIDE: axis(dim(1), format("mm/dd/yy"))
+ELEMENT: interval(position(region.spread.range(date*(high+low))))
+```
+
+[Bokeh Example](http://bokeh.pydata.org/en/latest/docs/gallery/candlestick.html)
+
+**Bokeh**
+```python
+# good example to use for composability
+```
 
 ---
 
@@ -684,7 +726,7 @@ interact(MyBar(df), config='./custom_layout.dashboard')
 
 ---
 
-# Data Sources and Types
+# Data
 Below is some discussion on different types of data that might be input into Charts, which can provide multiple use cases to ensure that the Charts API can handle the most likely cases.
 
 ## Types of Table-Like Data
@@ -722,6 +764,37 @@ A table that has been pre-aggregated via a pivoting-like operation, which places
 | computers        | $100    | $250    | $225    | ... |
 | mobile           | ...     | ...     | ...     | ... |
 
+
+## Transforms
+Use of graphical functions result in applying data transforms, or they may be used directly.
+
+**ToDo**: cross reference with Blaze, dask, numpy, pandas, etc.
+
+### Bin
+Partitions and meshes for tiling and histograms.
+
+- rect, tri, hex, quantile, boundary, voronoi, dot, stem
+
+### Summary
+Basic statistics.
+
+- count, proportion, sum, mean, median, mode, std, ste, range, leaf
+
+### Region
+Interval and region bounds.
+
+- spread (std, ste, range), confidence (mean, std, smooth)
+
+### Smooth
+Regression, smoothing, interpolation, and density estimation. Can be further qualified by the type of method used (e.g. linear.ols).
+
+- linear, quadratic, cubic, log, mean, median, mode, spline, density (normal, kernel)
+
+### Link
+- join, sequence, mst, delaunay, hull, tsp, complete, neighbor
+
+
+***Source: GoG pg 113.***
 
 ## Data Sources for Demos
 ### Kaggle Competitions
