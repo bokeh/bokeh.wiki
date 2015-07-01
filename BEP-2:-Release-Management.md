@@ -26,6 +26,8 @@ where `x.x.x` is the next version to release (replace `dev` by `rc` in case of r
 
 2- Setup the environments using the the test_matrix.py located in the bokeh/script folder
 
+Not working now... issue: 2486, please create the envs manually...
+
 ~~First, check you have the bokeh channel in your `.condarc` file, then:~~
 
 ~~python test_matrix.py -v <current_version> -p <previous_version> --keep~~
