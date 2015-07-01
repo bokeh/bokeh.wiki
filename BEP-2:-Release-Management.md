@@ -20,9 +20,9 @@ Steps:
 
 Go to the script folder and run:
 
-    ./deploy.sh -d x.x.xdev (replace `dev` by `rc` in case of release candidate)
+    ./deploy.sh -d x.x.xdev
 
-where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so after 25 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
+where `x.x.x` is the next version to release (replace `dev` by `rc` in case of release candidate). The process is completely automated on TravisCI, so after 25 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
 
 2- Setup the environments using the the test_matrix.py located in the bokeh/script folder
 
@@ -66,7 +66,6 @@ and examples need:
 3- Test examples on **Chromium**, **Firefox** and **Safari**:
 
 You can use the automated tester located in the bokeh/scripts folder as follows:
-
 
 **Note**: test not only plot/chart/app/site generation but also interactivity.
 
