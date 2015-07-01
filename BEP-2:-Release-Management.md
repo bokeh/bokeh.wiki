@@ -19,7 +19,7 @@ Steps:
 1. Create a devel build or release candidate.
    Go to the script folder and run:
 
-       ./deploy.sh -d x.x.xdev
+   `./deploy.sh -d x.x.xdev`
 
    where `x.x.x` is the next version to release (replace `dev` by `rc` in case of release candidate). The process is completely automated on TravisCI, so after 25 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
 
@@ -54,7 +54,7 @@ Steps:
 
    and examples need:
 
-       conda install ggplot seaborn icalendar sympy
+   `conda install ggplot seaborn icalendar sympy`
 
    In pip envs, test needs:
 
@@ -66,7 +66,7 @@ Steps:
 
    and examples need:
 
-       pip install ggplot seaborn icalendar sympy
+   `pip install ggplot seaborn icalendar sympy`
 
 3. Test examples on **Chromium**, **Firefox** and **Safari**:
 
@@ -109,19 +109,19 @@ Steps:
 3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst` and create a `<version>.rst` in `sphinx/source/docs/releases`
 
    * First check BEP 1 compliance with:
-       python scripts/issues.py -t <previous release tag>` -c
+     `python scripts/issues.py -t <previous release tag>` -c`
 
    * Then you can get the formatted changelog:
-       python scripts/issues.py -t <previous release tag>` 
+     `python scripts/issues.py -t <previous release tag>` 
 
    * Finally add and commit the changes:
-       git add .
-       git commit -m "Updating CHANGELOG and release notes to version <version>."
+     `git add .`
+     `git commit -m "Updating CHANGELOG and release notes to version <version>."`
 
 4. Make a "release" PR
 
    * First push the branch
-       git push origin released_<version>
+     `git push origin released_<version>`
    * Open the PR
    * Make people to review it!!
    * Merge the PR
