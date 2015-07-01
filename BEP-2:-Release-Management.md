@@ -59,7 +59,7 @@ In pip envs, test needs:
 
     pip install nose mock blaze abstract-rendering beautifulsoup4 ipython scipy websocket-client multiuserblazeserver pillow
 
-**Note**: additionally, you will need `h5py` and `pytables` (which are not easy installable with pip, you can use conda instead to get it)
+>**Note**: additionally, you will need `h5py` and `pytables` (which are not easy installable with pip, you can use conda instead to get it)
 
 and examples need:
 
