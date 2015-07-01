@@ -69,6 +69,8 @@ and examples need:
 
 You can use the automated tester located in the bokeh/scripts folder as follows:
 
+TODO
+
 **Note**: test not only plot/chart/app/site generation but also interactivity.
 
 You should report the problem in the test_matrix spreadsheet which will be available for each release process.
