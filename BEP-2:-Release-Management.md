@@ -17,37 +17,36 @@ We can not add new enhancement after this devel build is uploaded but we can add
 Steps:
 
 1. Create a devel build or release candidate.
+   Go to the script folder and run:
 
-Go to the script folder and run:
+   ./deploy.sh -d x.x.xdev
 
-    ./deploy.sh -d x.x.xdev
-
-where `x.x.x` is the next version to release (replace `dev` by `rc` in case of release candidate). The process is completely automated on TravisCI, so after 25 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
+   where `x.x.x` is the next version to release (replace `dev` by `rc` in case of release candidate). The process is completely automated on TravisCI, so after 25 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
 
 2. Setup the environments using the the test_matrix.py located in the bokeh/script folder
 
-Not working now... issue: 2486, please create the envs manually.
+   Not working now... issue: 2486, please create the envs manually.
 
-~~First, check you have the bokeh channel in your `.condarc` file, then:~~
+   ~~First, check you have the bokeh channel in your `.condarc` file, then:~~
 
-~~python test_matrix.py -v <current_version> -p <previous_version> --keep~~
+   ~~python test_matrix.py -v <current_version> -p <previous_version> --keep~~
 
-~~Use `--keep` for now to keep the envs and test if the server start (automatically detection is not implemented yet) and also to test the examples in the py27_conda_clean or/and py34_conda_clean (in one or all the platforms).~~
+   ~~Use `--keep` for now to keep the envs and test if the server start (automatically detection is not implemented yet) and also to test the examples in the py27_conda_clean or/and py34_conda_clean (in one or all the platforms).~~
 
-You can also setup the envs manually and test the installation steps as follow:
+   You can also setup the envs manually and test the installation steps as follow:
 
-* Installation in **OSX**, **Linux** and **Win**:
-    * **conda**: `conda install -c bokeh/channel/dev bokeh`
-    * **pip**: `pip install --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
-    * **source**: go to https://binstar.org/bokeh/bokeh/files, download the tar.gz archive, unpack it, cd into the distribution root directory and run `python setup.py install`. You can also try pip-based installation from the tar.gz file with `pip install bokeh-0.X.X.dev.xxxxxx.tar.gz`.
+   * Installation in **OSX**, **Linux** and **Win**:
+     * **conda**: `conda install -c bokeh/channel/dev bokeh`
+     * **pip**: `pip install --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
+     * **source**: go to https://binstar.org/bokeh/bokeh/files, download the tar.gz archive, unpack it, cd into the distribution root directory and run `python setup.py install`. You can also try pip-based installation from the tar.gz file with `pip install bokeh-0.X.X.dev.xxxxxx.tar.gz`.
 
-* Update in **OSX**, **Linux** and **Win**:
+  * Update in **OSX**, **Linux** and **Win**:
     * **conda**: `conda install bokeh` and then `conda update -c bokeh/channel/dev bokeh` 
     * **pip**: `pip install bokeh` and then `pip install --upgrade --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
 
-Then, to run the test machinery, you will need to install some additional libraries.
+   Then, to run the test machinery, you will need to install some additional libraries.
 
-In conda envs, tests needs: 
+   In conda envs, tests needs: 
 
     conda install nose mock blaze abstract-rendering beautiful-soup ipython scipy websocket-client multiuserblazeserver pillow
     
