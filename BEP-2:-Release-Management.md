@@ -28,7 +28,7 @@ where `x.x.x` is the next version to release (replace `dev` by `rc` in case of r
 
 ~~First, check you have the bokeh channel in your `.condarc` file, then:~~
 
-    ~~python test_matrix.py -v <current_version> -p <previous_version> --keep~~
+~~python test_matrix.py -v <current_version> -p <previous_version> --keep~~
 
 ~~Use `--keep` for now to keep the envs and test if the server start (automatically detection is not implemented yet) and also to test the examples in the py27_conda_clean or/and py34_conda_clean (in one or all the platforms).~~
 
