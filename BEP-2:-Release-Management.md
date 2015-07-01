@@ -20,10 +20,10 @@ Steps:
 
 Go to the script folder and run:
 
-  - `./deploy.sh -t x.x.xdev` (replace `dev` by `rc` in case of release candidate)
+  - `./deploy.sh -d x.x.xdev` (replace `dev` by `rc` in case of release candidate)
 
 where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so
-after 15 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
+after 25 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
 
 2. Installation in **OSX**, **Linux** and **Win**:
     * **conda**: `conda install -c bokeh/channel/dev bokeh`
