@@ -74,7 +74,7 @@ Steps:
 
    `BOKEH_BROWSER=firefox python interactive_tester.py -l /home/damian/miniconda3/envs/py34_conda_clean/Examples/bokeh/charts/file`
 
-   In this case we test, with firefox, the `charts/file` directory. You can see that I pointed to the Example in my `py34_conda_clean` test env.
+   In this case we test, with firefox, the `charts/file` directory. You can see here, that I pointed to the `Example/charts/file` directory in my `py34_conda_clean` test env. You should test all the directories inside the Example one (which are also listed in the test matrix spreadsheet).
 
    If you are testing notebooks, here you have a little trick:
 
