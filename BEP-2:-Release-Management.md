@@ -72,7 +72,35 @@ Steps:
 
    You can use the automated tester located in the bokeh/scripts folder as follows:
 
-   TODO
+   `BOKEH_BROWSER=firefox python interactive_tester.py -l /home/damian/miniconda3/envs/py34_conda_clean/Examples/bokeh/charts/file`
+
+   In this case we test, with firefox, the `charts/file` directory. You can see that I pointed to the Example in my `py34_conda_clean` test env.
+
+   If you are testing notebooks, here you have a little trick:
+
+   `ipython profile create runall`
+   
+   then
+
+   `gedit ~/.ipython/profile_runall/static/custom/custom.js`
+
+   (or use your own editor) and add this to the custom.js file:
+
+   ```javascript 
+   "using strict";
+
+   require(["base/js/events"], function (events) {
+     events.on("kernel_ready.Kernel", function () {
+       IPython.notebook.execute_all_cells();
+     });
+   });
+   ```
+
+   and use the interactive script with the profile option:
+   
+   `python interactive_tester.py -l /home/damian/miniconda3/envs/testconda/Examples/bokeh/charts/notebook --notebook-options="--profile runall"`
+
+   And the ipynb will be run all after loading... 
 
    >**Note**: test not only plot/chart/app/site generation but also interactivity.
 
