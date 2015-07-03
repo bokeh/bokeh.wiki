@@ -100,6 +100,8 @@ Steps:
    
    `python interactive_tester.py -l /home/damian/miniconda3/envs/testconda/Examples/bokeh/charts/notebook --notebook-options="--profile runall"`
 
+   You can also pass the browser option here in the `--notebook-options="--profile runall --browser=firefox"`.
+
    And the ipynb will be run all after loading... 
 
    >**Note**: test not only plot/chart/app/site generation but also interactivity.
