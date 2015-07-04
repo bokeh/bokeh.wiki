@@ -128,77 +128,24 @@ You need to follow all the step described in the check-list to make a successful
 
 Steps:
 
-1. Create a release branch (e.g "release_x.y.z") to track all release candidates up to final release. Repeat steps 2 through 7 as necessary on the branch for each release candidate. Merge branch into master after final release.
-
-2. Version number updates
-
-   * `python scripts/version_update.py <version>`
-   * `git add .`
-   * `git commit -m "Updating bokehjs version to <version>."`
-
-3. Update `CHANGELOG` and `sphinx/source/docs/release_notes.rst` and create a `<version>.rst` in `sphinx/source/docs/releases`
+1. Validate the CHANGELOG
 
    * First check BEP 1 compliance with:
-     `python scripts/issues.py -t <previous release tag>` -c`
+     `python scripts/issues.py -p <previous release tag>` -c`
 
-   * Then you can get the formatted changelog:
-     `python scripts/issues.py -t <previous release tag>` 
+2. Write the release highlights in `sphinx/source/docs/releases/<elease tag>.rst` (according the the format already shown in previous released and update `sphinx/source/docs/release_notes.rst` with the new release file.
 
-   * Finally add and commit the changes:
-     `git add .`
-     `git commit -m "Updating CHANGELOG and release notes to version <version>."`
+3. Go to the `scripts` folder and run (python 2 for now because a bug in ``issues.py``):
 
-4. Make a "release" PR
+    ` ./deploy.sh -p 0.9.0 -r 0.9.1`
 
-   * First push the branch
-     `git push origin released_<version>`
-   * Open the PR
-   * Make people to review it!!
-   * Merge the PR
-
-5. Tagging: 
-
-   * `git tag -a <version> -m "Release <version>`". 
-   * `git push origin <version>`
-
-6. Build tarball: 
-
-   > **Note:** requires credentials for PyPI "bokeh" account
-
-   * `python setup.py register sdist --formats=gztar,zip upload`
-
-7. Conda packages (Ilan >> repo.continuum, Us >> Bokeh binstar)
-
-   * Deployment of tagged packages to binstar is automated through TravisCI ;-)
-
-8. Deploy documentation in `sphinx` directory:
-
-   >**Note:** requires SSH key for "bokeh" account on pydata.org
-
-   * `make clean all`
-   * `fab deploy`
-
-9. Upload BokehJS release (located in scripts directory):
-
-   > **Note:** requires Rackspace username and APIkey.
-   * `./upload_js_css.sh -t <version> -u username -k APIkey` 
-
-10. Publish BokehJS to npmjs.org:
-
-   >**Note:** requires credentials for npm account. You will need to run `npm adduser` and fill with the requested data the first time.
-
-   In the bokehjs directory run (in some cases, you will need to run this with root provileges):
-
-   * `npm publish --tag <version>`
-   * `npm tag bokehjs@<version> latest`
-
-11. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
+4. (OPTIONAL) Update JSFiddle examples at `http://jsfiddle.net/user/bokeh/fiddles/` to new CDN links 
 
    > **Note:** requires credentials for jsfiddle "bokeh" account
 
    * To be done mainly on major releases.
 
-12. Announcement
+5. Announcement
    * Message mailing lists:
      * anaconda@continuum.io
      * numpy-discussion@scipy.org
