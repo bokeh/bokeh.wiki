@@ -131,7 +131,7 @@ Steps:
 1. Validate the CHANGELOG
 
    * First check BEP 1 compliance with:
-     `python scripts/issues.py -p <previous release tag>` -c`
+     `python scripts/issues.py -p <previous release tag> -c`
 
 2. Write the release highlights in `sphinx/source/docs/releases/<elease tag>.rst` (according the the format already shown in previous released and update `sphinx/source/docs/release_notes.rst` with the new release file.
 
