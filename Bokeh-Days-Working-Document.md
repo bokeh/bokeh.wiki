@@ -1,10 +1,53 @@
 # Charts Guiding Principles
 - **Grammar**: a practical, pythonic implementation of grammar of graphics
 	- ggplot-like plotting of data frames
-	- value ease of use over perfect GoG implementation
+	- ease of use over perfect GoG implementation
 - **Data Agnostic**: leverages [Blaze](http://blaze.pydata.org/en/latest/) internally to be data size and type agnostic
 - **Dashboard Building Block**: model chart properties, in same way as glyphs, opening door for quick and simple dashboards
+- **Declarative**: charts produce specification of the collection of glyphs to be rendered (like Vega/Vega-lite), supporting ease of composing chart functions affecting dodging, stacking, faceting, etc. 
+	- i.e, tweaking a visualization by adding faceting should be a natural extension, without requiring rework of inputs into the existing visualization
 
+## Target Use Case
+
+### Data
+User downloaded a csv file of vehicle data, not knowing column types, etc. This fake dataset demonstrates a typical denormalized or joined example, and includes cases that may be difficult for visualization. 
+
+| make | cyl | mpg | displ | type | model | year | mt_coy | engine | style |
+| ---- | --- | --- | ----- | ---- | ----- | ---- | ------ | ------ | ----- |
+| Ford | 6 | 22 | 3.0 | Car | Taurus | 1999 | 0 | Duratec 30 | SE Sedan 4D |
+
+* **make**: the car manufacturer, which is a string, considered a categorical column or dimension
+*  **cyl**: a numerical categorical column/dimension, representing the number of cylinders for the car
+* **mpg**: a continuous measure of miles per gallon for the car
+* **displ**: a continuous measure of the displacement of the engine
+* **type**: the kind of vehicle, categorical variable as a string (car, truck, etc)
+* **model**: string name of the specific car model, dimension and nested to make
+* **year**: a datepart year, likely provided as integer, considered a dimension in this case
+* **mt_coy**: a logical variable stored as 0/1 to indicate whether the car model was motor trend car of the year for that year in its vehicle type category
+* **engine**: the engine model as a string, sometimes used across makes/models, a dimension with a likely large quantity of uniques
+* **style**: string describing specifics about a model configuration, this separates the multiple entries for a single model on the same year, with potentially different engines
+
+With this data, it is difficult to directly generate simple bar charts without some kind of aggregation, and there are many different ways that you could group and compare the two measures available.
+
+### Bokeh Charts Use Case
+```python
+# User imports charts
+from Bokeh.charts import facet, Bar, Data
+
+# Utilize wrapper around blaze to assist in loading arbitrary data, interactive tabular display
+d = Data('./mydata.csv')
+d # shows interactive, sortable table
+
+# generate bar chart
+Bar(d, 'vehicle_make', 'mpg', agg='avg')
+
+# add faceting by cylinders
+facet(Bar(d, 'make', 'mpg', agg='avg'), 'cyl')
+
+# add grouping by vehicle type
+facet(Bar(d, 'make', 'mpg', agg='avg', grouped='type'), 'cyl')
+
+```
 ---
 
 # Charts API
@@ -608,9 +651,39 @@ Hist(data, 'val', 'cat', stat='cdf')
 #### Boxplot, Violin
 Box/Violin plots are similar to a histogram, except you are creating a very specific glyph that represents the key elements of the distribution. The benefit is that you can compare a larger quantity of distinct things than with a histogram. The violin uses a slightly different glyph, but the interface should be the same. The interface for box/violin should be near identical to histogram, except for some specific options.
 
+**GoG Single Box Plot**
+```
+schema(position(bin.quantile.letter(hp)))
+```
+
+**GoG Grouped Bar vs. Grouped Box Plot**
+```
+# The color function produces the separate groups, interval produces the bars, dodge makes them not overlap
+interval.dodge(position(summary.mean(gov*birth)), color(urban))
+
+# Bar and Box treated in similar ways
+schema.dodge(position(bin.quantile.letter(gov*birth)), color(urban))
+```
+
+**Bokeh**
 ```python
 # one box
 Box(data, 'val')
+
+# One Box per unique cat
+Box(data, 'val', 'cat')
+
+# Group the boxes similar to bar charts, different color for each cat in 'cat2'
+Box(data, 'val', 'cat', grouped='cat2')
+
+# Grouped by discretized values using default num bins
+Box(data, 'val', 'cat', grouped='val')
+
+# Treats cat1->cat2 as a hierarchy for coloring
+Box(data, 'val', 'cat1', grouped='cat2', color='cat1')
+
+# possible sort function to sort categorical by max value in each group's values
+Box(data, 'val', sort('cat', 'val', 'max'))
 ```
 
 index vs value, computation, grouping, colormapping
@@ -749,9 +822,12 @@ An attribute of the data in the column, independent of the type.
 **Continuous**: can be any value between a range
 **Discrete**: can only be specific values. A continuous column can be transformed into a discrete one.
 **Constant**: only single value exists
+**Numerical**: integer, float, etc.
+**Sparse**: contains nulls
 
 #### Types
-**Numerical**: integer, float, etc.
+**Measure**: a continuous numerical value
+##### Dimensions
 **Categorical**: id, string, e.g., Ford/Toyota/BMW, can be hierarchical in nature
 **Ordinal**: Low/Med/High, Star Rating (1, 2, 3, 4, 5)
 **Logical**: string, boolean, Yes/No, True/False, T/F, 0/1
@@ -937,6 +1013,7 @@ A dataset contains potentially many variables (columns, labeled, or unlabeled da
 - When in interactive mode, you may not want a static chart. The chart type may depend on the types of columns that are provided. For example, a Line chart might want to defer to a TimeSeries plot when certain conditions are encountered. This may be handled at a higher level than Chart, but should be considered.
 -  Should Bokeh Charts yield vega/[vega-lite](https://github.com/uwdata/vega-lite) specifications where possible, then have the rendering portion separate? This would allow you do initial pre-processing with python initially, but eventually shift responsibility to javascript if possible, reducing the need for bokeh server.
 - List requirements, constraints, and options for each chart type
+- One idea is to allow users to provide some kind of styling via YAML, or a custom function. The custom function would need to take some specific inputs, like a tuple identifying the unique subset of data, plus any attributes required to produce the glyph they must return.
 
 
 **Things to consider**: dimensions, needs computation, splitting/reduction operations (facet, group, stack, overlay, aggregation, colormapping, marker_selection)
