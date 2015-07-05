@@ -165,7 +165,13 @@ Facet is handling the generation of subsets of data, where each subset is positi
 However, you could also take the approach of faceting plots into a more abstract location, such as a tab in a user interface (1 dimensional: tab#), or a grid in a tab (2 dimensional: tab#, row, col), or a grid in a tab on a webpage (4 dimensional, page#, tab#, row, col).
 
 ```python
+# option 1
+# better suites the functional/compositional style
 facet(Scatter(df, 'col a', 'col b'), 'col c')
+
+# option 2
+# probably more natural, working better with tools, easier to add in one place (closing parens)
+Scatter(df, 'col a', 'col b', facet=facet('col c'))
 ```
 
 ### Facet Implementation Challenges
@@ -179,11 +185,27 @@ facet(Scatter(df, 'col a', 'col b'), 'col c')
 - facet_tab
 - facet_page
 
+### Faceting with Vega-Lite
+Faceting with vega is accomplished with row/column designation. By specifying `"type":"O"`, the numerical cylinder column is interpreted as categorical/ordinal.
+```json
+{
+ "marktype": "point",
+ "enc": {
+ "x": {"name":"Horse_Power", "type":"Q"},
+ "y": {"name":"Miles_per_Gallon", "type":"Q"},
+ "col": {"name":"Cylinders", "type":"O"}
+ }
+}
+```
+
+![resulting faceting](http://i.imgur.com/Jv1GS9b.png)
+
 ### References
 - [Faceting with Matplotlib](http://nbviewer.ipython.org/github/ChrisBeaumont/mplfacet/blob/master/guide.ipynb)
 - [facet_grid with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_grid.html)
 - [facet_wrap with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_wrap.html)
 - [Faceting/Data Aware Grids with Seaborn](http://stanford.edu/~mwaskom/software/seaborn/tutorial/axis_grids.html)
+- [open vis conference vega-lite](http://homes.cs.washington.edu/~jheer/talks/RaisingTheBar-OpenVisConf.pdf)
 
 ### interact
 The main thing that interact is doing is looking at the Charts it is given and helping in building an interactive context around one to many Charts. Works similar to ipython notebook interact, except with more knowledge about the input types, and the types of controls that should be generated.
