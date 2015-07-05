@@ -264,7 +264,20 @@ A type of plot that places a glyph directly into a coordinate system without any
 
 - **GoG Example:** `point(position(d*r))`
 
-- **Bokeh Equivalent:**
+**Vega-lite**
+Can't find documentation on their type system, seen only in examples and the [vega-lite schema](https://github.com/uwdata/vega-lite/blob/master/src/schema/schema.js).
+```json
+{
+ "marktype": "point",
+ "enc": {
+ "x": {"name":"Horse_Power", "type":"Q"},
+ "y": {"name":"Miles_per_Gallon", "type":"Q"},
+ "color": {"name":"Cylinders", "type":"O"}
+ }
+}
+```
+
+**Bokeh**
 
 ```python
 Scatter(d, r, glyph=circle) #circle=default
