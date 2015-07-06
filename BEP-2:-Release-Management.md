@@ -128,12 +128,11 @@ You need to follow all the step described in the check-list to make a successful
 
 Steps:
 
-1. Validate the CHANGELOG
+1. Write the release highlights in `sphinx/source/docs/releases/<elease tag>.rst` (according the the format already shown in previous releases) and update `sphinx/source/docs/release_notes.rst` with the new release file.
 
-   * First check BEP 1 compliance with:
+2. Validate the CHANGELOG, checking BEP-1 compliance with:
+
      `python scripts/issues.py -p <previous release tag> -c`
-
-2. Write the release highlights in `sphinx/source/docs/releases/<elease tag>.rst` (according the the format already shown in previous releases) and update `sphinx/source/docs/release_notes.rst` with the new release file.
 
 3. Go to the `scripts` folder and run (python 2 for now because a bug in ``issues.py``):
 
@@ -160,38 +159,44 @@ Steps:
 ```
 Hi all,
 
-We are excited to announce the release of version 0.8.1 of Bokeh, an interactive web plotting library for Python... and other languages!  This minor release includes many bug fixes and docs improvements:
+On behalf of the Bokeh team, I am excited to announce the release of version 0.9.1 of Bokeh, an interactive web plotting library for Python... and other languages!  
 
-* Fixed HoverTool
-* Fixed Abstract Rendering implementation and docs
-* Fixed Charts gallery and docs
-* Removed leftovers from the old plotting API implementation
-* Some other minor docs fixes
+This release focused on extending Bokeh’s new callback system by adding more places where callbacks can be used, expanding and improving the new User’s Guide, exposing better ways to embed Bokeh plots and widgets into your own layouts, and providing validation error and warning feedback to diagnose problems.
 
+Some of the highlights are:
+
+* New callbacks options for hover, selection, and range updates
+* Documentation for widgets and new callbacks in the User’s Guide
+* Much more flexible embed.components that can embed multiple objects
+* Implemented a validation framework to provide errors and warnings
+* More than 30 smaller bugfixes
+ 
 See the CHANGELOG for full details.
 
-If you are using Anaconda/minoconda, you can install with conda:
+If you are using Anaconda/miniconda, you can install it with conda:
 
-       conda install bokeh
+    conda install bokeh
 
-Alternatively, you can install with pip:
+or directly from our Binstar main channel with:
 
-       pip install bokeh
+    conda install -c bokeh bokeh
 
-Developer builds are also now made available to get features in the hands of interested users more quickly. See the Developer Builds section in the documentation for more details.
+Alternatively, you can also install it with pip:
 
-BokehJS is also available by CDN for use in standalone Javascript applications:
+    pip install bokeh
 
-* http://cdn.pydata.org/bokeh/release/bokeh-0.8.1.min.js
-* http://cdn.pydata.org/bokeh/release/bokeh-0.8.1.min.css
+If you want to use Bokeh in standalone Javascript applications, BokehJS is available by CDN at:
 
-Finally, BokehJS is also installable with the Node Package Manager at https://www.npmjs.com/package/bokehjs
+* http://cdn.pydata.org/bokeh/release/bokeh-0.9.1.min.js
+* http://cdn.pydata.org/bokeh/release/bokeh-0.9.1.min.css
+
+Additionally, BokehJS is also installable with the Node Package Manager at https://www.npmjs.com/package/bokehjs
 
 Issues, enhancement requests, and pull requests can be made on the Bokeh Github page: https://github.com/bokeh/bokeh
 
 Questions can be directed to the Bokeh mailing list: bokeh@continuum.io
 
-Cheers!
+Cheers.
 ```
 
 And you are done! The Release process is complete!
