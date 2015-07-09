@@ -7,4 +7,5 @@ GIS and mapping is a hugely important aspect of visualization.  There already ex
 * [GeoJSON Python](https://pypi.python.org/pypi/geojson/)
 * [PySAL](http://pysal.readthedocs.org/en/v1.7/) - Python Spatial Analysis library
 * [GeoJS](https://github.com/OpenGeoscience/geojs) - Kitware open-source Geospatial Javascript Analysis lib; integrates with OSM and Tilemill, and can use D3Renderer
+* [TurfJS](https://github.com/Turfjs/turf) - Turf is a JavaScript library for spatial analysis. It includes traditional spatial operations, helper functions for creating GeoJSON data, and data classification and statistics tools.
 
