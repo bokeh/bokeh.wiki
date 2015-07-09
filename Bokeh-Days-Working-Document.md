@@ -908,7 +908,7 @@ In this example, Bokeh can infer that the following should be generated, using a
     </Col>
     <Col>
         <MyBar />
-    </Col
+    </Col>
 </Row>
 ```
 
