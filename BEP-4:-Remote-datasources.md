@@ -34,9 +34,9 @@ ColumnDataSources
 in order to determine what plots to construct (Bokeh.charts) i.e. computing histograms, Facetting data
 to create grid plots, computing max/mins for determine various bounds
 
--  If the data volume is small, this is we can probably fetch a copy of the data, and process it.  If the
+-  If the data volume is small, we can probably fetch a copy of the data, and process it.  If the
 data is large, we probably require it to be in blaze, since that will be the strategy for AR going forward.
-Then we assume whatever computations are done on the dataset in the bokeh python code  can be done in blaze
+Then we assume whatever computations are done on the dataset in the bokeh python code can be done in blaze
 
 -  This also suggests that blaze should be a bokeh dependency - of course this gets a bit tricky because
 bokeh is pip installable, and blaze isn't really
@@ -64,11 +64,10 @@ it's copy of the data source(which contains no data) and that wipes out the copy
 
 -  Bokeh supports linking selections across renderers by sharing the same data source object.  Bokeh also
 supports (or will) an explicit link command, to link selections across different data sources.
-For ColumnDataSources, rendering selecitons is fairly straight forward, because we have access to
+For ColumnDataSources, rendering selections is fairly straight forward, because we have access to
 the entire dataset in the clien.  What should happen for remote data sources?
   -  We could filter the data out for remote data sources when it comes to selection
-  -  We could continue to send the entire dataset, and use selections on the client side to render selection and
-  non selection glyphs
+  -  We could continue to send the entire dataset, and use selections on the client side to render selection and non selection glyphs
   -  What about for abstract rendering - Does the abstract rendering function now need to understand
   how to render selection and non-selection glyphs?
 
