@@ -184,13 +184,13 @@ BoxPlot(data)
 
 Acceptable inputs basically identical to `Scatter` except also has an additional version that auto-generates a `range(N)` x-values:
 
-generate a single line plot but implicitly use `x=range(len(y)`
+generate a single line plot but implicitly use `x=range(len(y))`
 ```
 y = # 1d iterable of scalars
 Line(y)
 ```
 
-generate a multiple line plots but implicitly use `x=range(len(y)` for each `y` series
+generate a multiple line plots but implicitly use `x=range(len(y))` for each `y` series
 ```
 yn = # 1d iterable of scalars
 Line(y0, y1, y2)
