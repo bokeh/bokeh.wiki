@@ -201,19 +201,19 @@ Line(y0, y1, y2)
 
 ## Step
 
-With regards to data inputs I believe this is largely identical to `Line`
+With regards to data inputs, I believe this is largely identical to `Line`
 
 ## Area
 
-With regards to data inputs I believe this is largely similar to `TimeSeries` + `Line`
+With regards to data inputs, I believe this is largely similar to `TimeSeries` + `Line`
 
-**NOTE** offers the option to `stack`. The hassle here will be computing the intermediate coordinates in the general case where there is more than one set of `x` coordinates (i.e. where is is more like `Line` with multiple lines, instead of like `TimeSeries` with a common index)
+**NOTE** offers the option to `stack`. The hassle here will be computing the intermediate coordinates in the general case where there is more than one set of `x` coordinates (i.e. where is more like `Line` with multiple lines, instead of like `TimeSeries` with a common index)
 
 ## HeatMap
 
 **NOTE**: we should deprecate the `CategoricalHeatmap` option. There should just be one `HeatMap` and it should "do the right thing" with either categorial or scalar ranges. 
 
-This one is a little different: the main input conceptually needs to be a dense 2D array of data,but there's a couple of more generalized cases we should accept. 
+This one is a little different: the main input conceptually needs to be a dense 2D array of data, but there's a couple of more generalized cases we should accept. 
 
 For the dense 2d array of data case: `x` and `y` ranges can either be lists of categories, *OR* scalar (numerical) bounds. 
 
