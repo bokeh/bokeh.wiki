@@ -12,7 +12,7 @@ These are some guidelines to deal with our **Issues** and **Pull Requests** (**P
 
 ### Issue types
 
-The first classification is `type`, which is one of four *mutually exclusive* type values:
+The first classification is `type`, which is one of five *mutually exclusive* type values:
 
 * `type: bug`: a fix for a bug or unintended behaviour 
 * `type: feature`: a self-contained enhancement
