@@ -134,9 +134,38 @@ overlay(Bar(df,...), Bar(df,...))
 
 > The stack method cumulates elements in order of the values on a splitter. For example, we can make a stacked bar chart by having superimposed bars stack on their second categorical dimension. The standard stacking option is asymmetric; that is, the bottoms of stacks are anchored on a common position. The other option is symmetric; the centers of stacks are anchored on a common position. (GoG p168)
 
+Produces a relative shift to the other elements within the deepest dimension, on the scale of the measure.
+
+```python
+# the deepest dimension is stacked on
+# produces single stacked bar of height 15
+# 'a' is 5, 'b' is 10
+stack(bar((1, 'a'), 5), bar((1, 'b'), 10))
+```
+
+This generates two rects:
+```python
+r1 = rect(x=1, y=2.5, width=0.5, height=5)
+r2 = rect(x=1, y=(r1.height/2) + r1.y, width=0.5, height=10)
+```
+
+Note: stacking does not specify coloring, but it could be applied by default. 
+
 #### dodge
 
 > The dodge method does not cumulate. It simply moves objects around locally so they do not collide. (GoG p168)
+
+The common purpose of dodge is to provide a way to group like elements around each other on a hierarchical scale (nesting), which is what a grouped bar chart is doing. The grouping is performed by assigning coordinates relative to the positions of the parent category.
+
+For example, taking the auto dataset described in the opening. The unique car makes and the car types can be nested, where some makes may not exist for some car makes. You end up with a group for each make (assigned to position 1, 2, 3 ...), then each type will receive a position within the bounds of the group, ((-0.25) 0.75, (0) 1, (+0.25) 1.25).
+
+So, dodge is just calculating relative positioning for grouped elements.
+
+```python
+# bar is special rect/interval fixed at min=0
+# this is 1 main group, with an 'a', and 'b' subgroup
+dodge(bar((1, 'a'), 5), bar((1, 'b'), 10))
+```
 
 #### jitter
 Used to make sure it is easier to spot glyphs that might be laying directly on top of each other. This is common when using a scatter plot and having one or both dimensions as categorical variables.
@@ -1023,7 +1052,8 @@ Most of their data is pre-aggregated.
 
 ### Others
 - [Baseball Sqlite Database (suggested by blaze docs)](https://github.com/jknecht/baseball-archive-sqlite)
-- [Ergast Formula 1/E MySql Database](http://ergast.com/mrd/db) - rothnic has some of a wrapper around REST API with [formulapy](https://github.com/rothnic/formulapy)  
+- [Ergast Formula 1/E MySql Database](http://ergast.com/mrd/db) - rothnic has some of a wrapper around REST API with [formulapy](https://github.com/rothnic/formulapy) 
+- [northwind buisiness database](https://github.com/tmcnab/northwind-mongo) - contains example of a typical business database with products, sales, sales team, etc.
 
 # Concepts/Support Information
 ## Data Dimensionality
