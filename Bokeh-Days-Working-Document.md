@@ -62,9 +62,9 @@ facet(Bar(d, 'make', 'mpg', agg='avg', grouped='type'), 'cyl')
 
 Chart takes a series of key value pairs that specifies which "dimensions"/"measures", identified by the field name, map to which Chart attributes. The dimensions specified are used to split data into multiple subsets, which then are used to visualize the various chart attributes
 
-`composition_func( <Chart(...)[1..*] or composition_func(...)>, <composition func options> )`
-
 Chart is designed to support a number of functions which compose charts together, either by embedding two together, placing charts on a surface, and/or faceting charts into a grid layout. This interface is designed to takes one or more Charts, or another compositional function.
+
+`composition_func( <Chart(...)[1..*] or composition_func(...)>, <composition func options> )`
 
 It is possible that a compositional function will require access to the data that is input into the Chart. The functions and Chart should support delaying execution and retrieving data as needed, so that iterative use of Charts and functions doesn't require fundamentally changing how Chart is called on its own.
 
@@ -157,7 +157,7 @@ Note: stacking does not specify coloring, but it could be applied by default.
 
 The common purpose of dodge is to provide a way to group like elements around each other on a hierarchical scale (nesting), which is what a grouped bar chart is doing. The grouping is performed by assigning coordinates relative to the positions of the parent category.
 
-For example, taking the auto dataset described in the opening. The unique car makes and the car types can be nested, where some makes may not exist for some car makes. You end up with a group for each make (assigned to position 1, 2, 3 ...), then each type will receive a position within the bounds of the group, ((-0.25) 0.75, (0) 1, (+0.25) 1.25).
+For example, taking the auto dataset described in the opening. The unique car makes and the car types can be nested, where some types may not exist for some car makes. You end up with a group for each make (assigned to position 1, 2, 3 ...), then each type will receive a position within the bounds of the group, ((-0.25) 0.75, (0) 1, (+0.25) 1.25).
 
 So, dodge is just calculating relative positioning for grouped elements.
 
