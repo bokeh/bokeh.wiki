@@ -72,7 +72,9 @@ It is possible that a compositional function will require access to the data tha
 One opportunity with Charts is to build them on top of [Blaze](http://blaze.pydata.org/en/latest/). What this would provide is a way to feed a Chart data directly from any abstract data source. This approach is something that will make Bokeh charts uniquely suited to building interactive dashboards, compared to existing capabilities (ggplot, matplotlib, etc.).
 
 - Internal => Blaze
-- Valid Inputs => [Anything Blaze can convert to ColumnDataSource](https://github.com/ContinuumIO/odo/blob/master/odo/backends/bokeh.py)
+- Valid Inputs => A valid blaze resource with columnar-accessible fields. (dict of lists, pandas DataFrame, sqlite database table)
+
+[Reference to Blaze ColumnDataSource Conversion](https://github.com/ContinuumIO/odo/blob/master/odo/backends/bokeh.py)
 
 What does this mean for using Charts? Any of the following are valid and handled identically:
 
@@ -107,8 +109,52 @@ dodge(bar(1), bar(2), bar(3))
 - step
 - bar
 - box
+- area
 
 These could also open the door for completely unique plots via the use of the `overlay` operation.
+
+## Common Functionality
+This section discusses functionality that would be utilized across many chart implementations.
+
+### Data
+#### grouping
+Often, charts will take a categorical column(s), and interpret that to mean we should find the distinct items in the column(s), then assign unique attributes to the glyphs to be rendered to represent them.
+
+#### discretizing
+Things like coloring and faceting will need to turn continuous data into discrete.
+
+Not only do we need the discrete data, we need a "pretty" form of it for communicating what was performed.
+
+### Iterators
+
+#### aesthetic builder
+A generic tool for producing unique visual aesthetics for unique values in one to many columns. This would likely provide a nice interface for utilizing itertools to generate the combination of aesthetics (color, marker, line style, etc.).
+
+#### coloring
+Quickly utilizing smart color palettes, without need to manually specify colors is essential for quick exploratory analysis. The proposal is that charts utilizing coloring inputs would allow:
+
+```python
+Chart(..., color='cat 1')
+
+Chart(..., color=['cat 1', 'cat 2'])
+
+# could interpret as needing a sequential color map, but what about discrete?
+Chart(..., color=['val 1'])
+
+# using a color function that returns an object or iterable can support more specific coloring
+Chart(..., color=color('val 1', bins=5))
+
+Chart(..., color=color('cat 1', brightness='cat 2'))
+``` 
+
+Additional things this should address:
+* hierarchical coloring of groups (nesting)
+* varying shade of a single color
+
+[palettable](https://jiffyclub.github.io/palettable/) looks like a potential option for quickly adding many popular colormaps
+
+#### markers
+Similar issue as with color, except we may want to iterate over a combination of colors and markers
 
 # Operations API
 Chart operations that may or may not be user-facing, but should be optional methods implemented on the custom Chart implementation, if special behavior is required.
@@ -117,7 +163,7 @@ Operations should be lowercase in most cases, compared to the uppercase Chart na
 
 ALL CHARTS SUPPORT: [facet, overlay]
 
-## Intra-Chart
+## Intra-Chart (inside)
 
 ### overlay
 This concept is used to simply merge two plots that share the same axes. You may do this internally when grouping by a categorical variable, then coloring glyphs differently for the cats.
@@ -176,7 +222,7 @@ Used to make sure it is easier to spot glyphs that might be laying directly on t
 jitter(Chart(...), mean=<float>)
 ```
 
-## Extra-Chart
+## Extra-Chart (outside)
 
 ### layout-specific
 #### Grid
@@ -203,18 +249,18 @@ facet(Scatter(df, 'col a', 'col b'), 'col c')
 Scatter(df, 'col a', 'col b', facet=facet('col c'))
 ```
 
-### Facet Implementation Challenges
+#### Facet Implementation Challenges
 - **Delayed Execution** - To use the approach shown above, the `Scatter` chart's rendering must be delayed, and must have access to `df`. The reason for taking this approach is because the interactive use of Scatter is most likely to start with using `Scatter`, then adding in faceting afterwards. The user should not have to significantly modify their use of `Scatter` to add in faceting.
 - **Generic Applicability** - Most implementations of faceting center around the grid-based approach. To support grid, tab-based, or even geographic placement of charts, the approach should focus on yielding "coordinates" for a chart to be positioned into some abstract reference frame, whether the frame is cartesian, spherical, geographical, or abstract (web page).
 
-### Specific Faceting
+#### Specific Faceting
 
 - facet_grid
 - facet_wrap (special facet_grid)
 - facet_tab
 - facet_page
 
-### Faceting with Vega-Lite
+#### Faceting with Vega-Lite
 Faceting with vega is accomplished with row/column designation. By specifying `"type":"O"`, the numerical cylinder column is interpreted as categorical/ordinal.
 ```json
 {
@@ -229,7 +275,7 @@ Faceting with vega is accomplished with row/column designation. By specifying `"
 
 ![resulting faceting](http://i.imgur.com/Jv1GS9b.png)
 
-### References
+#### References
 - [Faceting with Matplotlib](http://nbviewer.ipython.org/github/ChrisBeaumont/mplfacet/blob/master/guide.ipynb)
 - [facet_grid with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_grid.html)
 - [facet_wrap with ggplot2](http://docs.ggplot2.org/0.9.3.1/facet_wrap.html)
@@ -253,7 +299,7 @@ For completely exploratory analysis, you could input a database, instead of a ta
 interact('sqlite://path/to/db', link(hstack(Bar(...), Bar(...)), 'x'))
 ```
 
-## Inter-Chart
+## Inter-Chart (between)
 By using the same ColumnDataSource, it is easy to enable linked selection/filtering. We may want to have some explicit operations for customizing the behavior of one or many charts. For example, you may not want filtering to apply to one of the charts.
 
 ### filter (include/exclude)
