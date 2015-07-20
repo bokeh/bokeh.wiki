@@ -2,13 +2,11 @@ ClientDataStore operations
 --------------------------
 Stores actual columns of data on the client. Used by lightweight
 "data source" models. Supports performing the following CRUD
-operations.
-
-* create new columns
-
-* replace all columns
-
-* replace selected columns
+operations. `ClientDataStore` objects are not part of any Bokeh 
+Document, their loading/updating is handled as a separate concern.
+The motivation for this is to allow Bokeh Documents to only contain
+lightweight models, so that loading/saving the document is a very 
+fast operation. 
 
 * append to all columns
 
