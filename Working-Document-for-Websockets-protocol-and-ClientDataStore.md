@@ -23,6 +23,9 @@ happens when it actually needs to happen.
 
 * delete columns
 
+The `ClientDataStore` object will present a JS API for these operations. Separately, 
+a Websocket protocol will support performing these operations from a Bokeh server. 
+
 Bokeh._data_store
 -----------------
 
