@@ -1,0 +1,49 @@
+ClientDataStore operations
+--------------------------
+Stores actual columns of data on the client. Used by lightweight
+"data source" models. Supports performing the following CRUD
+operations.
+
+* create new columns
+
+* replace all columns
+
+* replace selected columns
+
+* append to all columns
+
+* append to all columns, roll buffer
+
+* patch arbitrary indices
+
+* delete columns
+
+Bokeh._data_store
+-----------------
+
+Index of <docid> to ClientDataStore, does not live in any Bokeh Document.
+
+ClientDataSource
+----------------
+
+A lightweight data source object that lives in a Bokeh Document. Is
+configured with, or can reference a ClientDataStore in Bokeh._data_store
+
+Array Header
+------------
+```
+{
+    type: <type>   # float32, float64, int32, int64, int8, uint8
+    shape: [<int32>, <int32>, <int32>]  # trailing nulls for missing dimensions
+    size: <int>    # array size in bytes
+}
+```
+WebSocket Protocol
+------------------
+```
+<int32>     # header size, N bytes
+
+<N bytes>   # utf-8 header, interpreted as JSON
+
+[<payload>] # optional binary payload described by header
+```
