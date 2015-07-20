@@ -43,7 +43,7 @@ Currently to include a NumPy array in a data source, it is: converted to python 
 ```
 {
     type: <type>   # float32, float64, int32, int64, int8, uint8
-    shape: [<int32>, <int32>, <int32>]  # trailing nulls for missing dims
+    shape: [<int32>, <int32>, <int32>]  # nulls for missing dims
     size: <int>    # array size in bytes
 }
 ```
