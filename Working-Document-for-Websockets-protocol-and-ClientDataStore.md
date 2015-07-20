@@ -9,6 +9,12 @@ lightweight models, so that loading/saving the document is a very
 fast operation, and so that reloading or updating the data only 
 happens when it actually needs to happen. 
 
+* create new columns
+
+* replace all columns
+
+* replace selected columns
+
 * append to all columns
 
 * append to all columns, roll buffer
