@@ -6,7 +6,8 @@ operations. `ClientDataStore` objects are not part of any Bokeh
 Document, their loading/updating is handled as a separate concern.
 The motivation for this is to allow Bokeh Documents to only contain
 lightweight models, so that loading/saving the document is a very 
-fast operation. 
+fast operation, and so that reloading or updating the data only 
+happens when it actually needs to happen. 
 
 * append to all columns
 
