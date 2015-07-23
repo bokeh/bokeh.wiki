@@ -37,12 +37,12 @@ Steps:
 
    * Installation in **OSX**, **Linux** and **Win**:
      * **conda**: `conda install -c bokeh/channel/dev bokeh`
-     * **pip**: `pip install --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
-     * **source**: go to https://binstar.org/bokeh/bokeh/files, download the tar.gz archive, unpack it, cd into the distribution root directory and run `python setup.py install`. You can also try pip-based installation from the tar.gz file with `pip install bokeh-0.X.X.dev.xxxxxx.tar.gz`.
+     * **pip**: `pip install --pre -i https://pypi.anaconda.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
+     * **source**: go to https://anaconda.org/bokeh/bokeh/files, download the tar.gz archive, unpack it, cd into the distribution root directory and run `python setup.py install`. You can also try pip-based installation from the tar.gz file with `pip install bokeh-0.X.X.dev.xxxxxx.tar.gz`.
 
    * Update in **OSX**, **Linux** and **Win**:
      * **conda**: `conda install bokeh` and then `conda update -c bokeh/channel/dev bokeh` 
-     * **pip**: `pip install bokeh` and then `pip install --upgrade --pre -i https://pypi.binstar.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
+     * **pip**: `pip install bokeh` and then `pip install --upgrade --pre -i https://pypi.anaconda.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
 
    Then, to run the test machinery, you will need to install some additional libraries.
 
