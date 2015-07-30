@@ -1,11 +1,11 @@
-|BEP 5| Server Object State Fixes|
+|WD| Server Object State Fixes|
 |------|---------------------------|
 |Authors| Hugo Shi|
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/1532 |
 |Implementation| Not implemented yet |
 
-This BEP will discuss several things
+This Working Document will discuss several things
 -  Tightening up the scope of the bokeh server API (removing accordion page)
 -  Dealing with Bokeh garbage collection issues (https://github.com/bokeh/bokeh/issues/1469)
 
