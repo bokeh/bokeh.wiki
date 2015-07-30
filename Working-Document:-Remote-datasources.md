@@ -1,4 +1,4 @@
-|BEP 4| Remote datasources|
+|WD| Remote datasources|
 |------|---------------------------|
 |Authors| Hugo Shi|
 |Status| WIP |
