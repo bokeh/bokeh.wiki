@@ -1,4 +1,4 @@
-|BEP 6| Bokeh Applications|
+|WD| Bokeh Applications|
 |------|---------------------------|
 |Authors| Hugo Shi|
 |Status| WIP |
