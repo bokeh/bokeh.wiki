@@ -22,11 +22,11 @@ Steps:
 
    `./deploy.sh -d x.x.x[dev/rc][number]`
 
-   where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so after 25 min. you will see the packages on [anaconda.org/bokeh](https://anaconda.org/bokeh/bokeh), the [rc docs](http://bokeh.pydata.org/en/dev) and the CDN updated with the release candidate JS and CSS files. 
+   where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so after 25 min. you will see the packages on [anaconda.org/bokeh](https://anaconda.org/bokeh/bokeh), the [rc docs](http://bokeh.pydata.org/en/dev) and the CDN updated with the release candidate JS and CSS files (for instance: http://cdn.pydata.org/bokeh/dev/bokeh-0.10.0rc1.min.js). 
 
 2. Setup the environments using the the test_matrix.py located in the bokeh/script folder
 
-   Alternative you can use [this gist](https://gist.github.com/damianavila/39a590228c276f542b85) containing all the commands to quick test the installation.
+   Alternatively, you can use [this gist](https://gist.github.com/damianavila/39a590228c276f542b85) containing all the commands to quick test the installation.
 
 3. Test examples on **Chromium**, **Firefox** and **Safari**:
 
