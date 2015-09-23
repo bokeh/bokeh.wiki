@@ -16,57 +16,17 @@ We cannot add new enhancement after this devel build is uploaded but we can add 
 
 Steps:
 
-1. Create a devel build or release candidate.
+1. Create a release candidate.
+
    Go to the script folder and run:
 
-   `./deploy.sh -d x.x.xdev`
+   `./deploy.sh -d x.x.x[dev/rc][number]`
 
-   where `x.x.x` is the next version to release (replace `dev` by `rc` in case of release candidate). The process is completely automated on TravisCI, so after 25 min., you will see the packages on Binstar, the dev docs and the CDN updated. 
+   where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so after 25 min. you will see the packages on [anaconda.org/bokeh](https://anaconda.org/bokeh/bokeh), the [rc docs](http://bokeh.pydata.org/en/dev) and the CDN updated with the release candidate JS and CSS files. 
 
 2. Setup the environments using the the test_matrix.py located in the bokeh/script folder
 
-   Not working now... issue: 2486, please create the envs manually.
-
-   ~~First, check you have the bokeh channel in your `.condarc` file, then:~~
-
-   ~~python test_matrix.py -v <current_version> -p <previous_version> --keep~~
-
-   ~~Use `--keep` for now to keep the envs and test if the server start (automatically detection is not implemented yet) and also to test the examples in the py27_conda_clean or/and py34_conda_clean (in one or all the platforms).~~
-
-   You can also setup the envs manually and test the installation steps as follow:
-
-   * Installation in **OSX**, **Linux** and **Win**:
-     * **conda**: `conda install -c bokeh/channel/dev bokeh`
-     * **pip**: `pip install --pre -i https://pypi.anaconda.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
-     * **source**: go to https://anaconda.org/bokeh/bokeh/files, download the tar.gz archive, unpack it, cd into the distribution root directory and run `python setup.py install`. You can also try pip-based installation from the tar.gz file with `pip install bokeh-0.X.X.dev.xxxxxx.tar.gz`.
-
-   * Update in **OSX**, **Linux** and **Win**:
-     * **conda**: `conda install bokeh` and then `conda update -c bokeh/channel/dev bokeh` 
-     * **pip**: `pip install bokeh` and then `pip install --upgrade --pre -i https://pypi.anaconda.org/bokeh/channel/dev/simple bokeh --extra-index-url https://pypi.python.org/simple/`
-
-   Then, to run the test machinery, you will need to install some additional libraries.
-
-   In conda envs, tests needs: 
-
-   ```
-   conda install nose mock blaze abstract-rendering beautiful-soup ipython scipy websocket-client multiuserblazeserver pillow
-   ``` 
-
-   and examples need:
-
-   `conda install ggplot seaborn icalendar sympy`
-
-   In pip envs, test needs:
-
-   ```
-   pip install nose mock blaze abstract-rendering beautifulsoup4 ipython scipy websocket-client multiuserblazeserver pillow
-   ```
-
-   >**Note**: additionally, you will need `h5py` and `pytables` (which are not easy installable with pip, you can use conda instead to get it)
-
-   and examples need:
-
-   `pip install ggplot seaborn icalendar sympy`
+   Alternative you can use [this gist](https://gist.github.com/damianavila/39a590228c276f542b85) containing all the commands to quick test the installation.
 
 3. Test examples on **Chromium**, **Firefox** and **Safari**:
 
