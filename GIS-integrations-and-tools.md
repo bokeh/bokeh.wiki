@@ -8,4 +8,5 @@ GIS and mapping is a hugely important aspect of visualization.  There already ex
 * [PySAL](http://pysal.readthedocs.org/en/v1.7/) - Python Spatial Analysis library
 * [GeoJS](https://github.com/OpenGeoscience/geojs) - Kitware open-source Geospatial Javascript Analysis lib; integrates with OSM and Tilemill, and can use D3Renderer
 * [TurfJS](https://github.com/Turfjs/turf) - Turf is a JavaScript library for spatial analysis. It includes traditional spatial operations, helper functions for creating GeoJSON data, and data classification and statistics tools.
+* [Folium](https://github.com/python-visualization/folium) - Folium is a Python library which makes creating Leaflet.js maps directly from Python a breeze. It already supports Pandas and Jupyter notebook well, so it shouldn't be hard to make it work with Bokeh
 
