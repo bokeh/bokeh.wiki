@@ -68,7 +68,7 @@ Steps:
 
    You can easily build the site with `make clean all` and see it with `make serve` 
 
-   After the successful achievement of all these steps, you can follow with the second stage in this process, the Release itself.
+After the successful achievement of all these steps, you can follow with the second stage in this process, the Release itself.
 
 ## Release check list
 
