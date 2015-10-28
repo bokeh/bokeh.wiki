@@ -77,6 +77,8 @@ What does this mean? If you're writing `foo.py` for `bokeh serve foo.py`, all yo
 
 The same script can be output as a standalone html file using `bokeh html foo.py`, though standalone HTML doesn't support `on_change` callbacks.
 
+If you want to support a new syntax or convention for specifying (or modifying) a Bokeh document, you'd just add a new `SpellingHandler` subtype.
+
 ### Python Client API
 
 Code: https://github.com/bokeh/bokeh/blob/tornado/bokeh/client/session.py
