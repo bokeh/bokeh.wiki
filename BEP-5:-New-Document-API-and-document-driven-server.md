@@ -15,6 +15,7 @@ This BEP accomplishes several things at once.
  * The Document API was complicated by the old bokeh-server architecture, so it has been simplified.
  * A new `bokeh` command allows scripts to be "output agnostic"; if a script just fills in curdoc() and does not call `output_server`, `output_file`, `save`, or `push`, then it can be run with `bokeh serve` or `bokeh html` to get a server app or a standalone html file, respectively.
  * A new concept of *spellings* allows experimentation with new syntaxes and file formats for specifying Bokeh models and apps.
+ * More web framework agnosticism; new server only uses Tornado, and can also be run in its own process (embedding plots in another web app)
 
 ## Drawbacks
 
@@ -30,7 +31,7 @@ The PR is extremely large, which was unavoidable because `Document`, io.py, stat
 Here's a discussion of some of the design points and changes.
 
 The regular GitHub diff view cannot display the large diff, but you can see a plain text diff here:
-https://github.com/bokeh/bokeh/compare/master...tornado.patch
+https://github.com/bokeh/bokeh/compare/master...tornado.diff
 
 ### Document
 
@@ -54,6 +55,56 @@ After merging this BEP, we would like to rename `PlotObject` to `Model` to refle
  * Serialization now always happens in the context of an entire `Document`, objects cannot be serialized standalone. As a result, the `load_json`, `dump`, `finalize` methods have been removed.
  * `on_change` now expects a plain function for callbacks, rather than objects plus a callback name.
  * `setup_events` should not be needed and has been removed.
+
+### Application and SpellingHandler
+
+These are new concepts, see https://github.com/bokeh/bokeh/blob/tornado/bokeh/application/application.py and https://github.com/bokeh/bokeh/blob/tornado/bokeh/application/spellings/handler.py
+
+Most apps won't use these APIs directly. Instead, the new `bokeh` command constructs an `Application` using the spelling handlers appropriate for the files or directories you provide to the command.
+For example, `bokeh serve foo.py` would construct an `Application` with one `ScriptHandler` to handle `foo.py`.
+
+An `Application` is a Document factory. It has a method `create_document()`.
+
+A `SpellingHandler` is a Document modifier. It has a method `modify_document()`.
+
+`Application` keeps a list of spelling handlers. To create a document, it creates an empty document, and then allows each handler to `modify_document()`.
+
+So a Bokeh server application is a script that modifies a document, and that's it. The server calls `create_document()` once per browser session - each time someone opens up a browser tab, they get a new fresh document.
+
+The created document can have callbacks (using `Document.on_change` or `PlotObject.on_change`). When changes are made to the document on the client side (in JavaScript), they are synced to the server, potentially triggering your callbacks. If your callbacks in turn modify the document, those changes are synced to the client side.
+
+What does this mean? If you're writing `foo.py` for `bokeh serve foo.py`, all you do is put the stuff you want in `curdoc()` and set up any `on_change` callbacks you want to have.
+
+The same script can be output as a standalone html file using `bokeh html foo.py`, though standalone HTML doesn't support `on_change` callbacks.
+
+### Python Client API
+
+Code: https://github.com/bokeh/bokeh/blob/tornado/bokeh/client/session.py
+
+The new client-server protocol is entirely websocket-based. One consequence is that you can open a session, and have `session.document` continuously synced with the server; your changes to the doc go to the server, and the server's changes go to your copy of the doc.
+
+This somewhat obsoletes the old `output_server` concept. For compatibility, `output_server` still works similarly to the old way, but rather than making changes then doing a big `push()`, the new best practice would be to simply leave the websocket open and continuously syncing.
+
+### JavaScript API
+
+ * https://github.com/bokeh/bokeh/blob/tornado/bokehjs/src/coffee/common/client.coffee
+   The client API in JS is very similar to the Python one.
+ * https://github.com/bokeh/bokeh/blob/tornado/bokehjs/src/coffee/server/embed.coffee
+   The embed API has been simplified and adapted to the new server.
+ * https://github.com/bokeh/bokeh/blob/tornado/bokehjs/src/coffee/common/document.coffee
+   There's now a Document (not the DOM one, this is a Bokeh document) on the client side.
+
+### Server
+
+ * A server hosts one or more `Application` (remember that an `Application` is a thing which can `create_document`) https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/server.py
+ * For each application we have sessions https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/application_context.py
+ * A ServerSession is a live instance of a document usually associated with a single browser tab 
+   https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/session.py
+ * Sessions are kept in sync with a client-side document over a websocket
+   https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/views/ws.py
+ * There's an HTML page that displays a document https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/views/doc_handler.py#L68 and this is the main link for your application
+ * The server also provides an autoload embed script, like the old server did, for embedding from another process https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/views/autoload_js_handler.py
+
 
 
 ... Still writing this page, stay tuned ...
