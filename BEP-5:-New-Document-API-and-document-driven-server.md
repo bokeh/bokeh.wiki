@@ -22,6 +22,8 @@ The new server is significantly incompatible with the old `bokeh-server` command
 
 There are some minor API changes to `Document` and `PlotObject` that (as far as we know) should be easy to adapt to, because most of the changed API was only there to support the old `bokeh-server`.
 
+For those who wish to write a traditional web app using a framework such as Flask, it should be possible to embed the new server in another web app. However, now it would be equally easy to use Bokeh's embedded server with any framework, or at least any framework that can integrate with Tornado. It should also now be possible to run the Bokeh server in its own process, and embed plots from that process in your own app.
+
 ## Tour of the new code
 
 The PR is extremely large, which was unavoidable because `Document`, io.py, state.py, and the server are highly entangled. The best way to review the PR is probably to read the new files in their entirety.
@@ -53,3 +55,5 @@ After merging this BEP, we would like to rename `PlotObject` to `Model` to refle
  * `on_change` now expects a plain function for callbacks, rather than objects plus a callback name.
  * `setup_events` should not be needed and has been removed.
 
+
+... Still writing this page, stay tuned ...
