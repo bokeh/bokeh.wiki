@@ -27,5 +27,29 @@ There are some minor API changes to `Document` and `PlotObject` that (as far as 
 The PR is extremely large, which was unavoidable because `Document`, io.py, state.py, and the server are highly entangled. The best way to review the PR is probably to read the new files in their entirety.
 Here's a discussion of some of the design points and changes.
 
-... more text is coming here ...
+The regular GitHub diff view cannot display the large diff, but you can see a plain text diff here:
+https://github.com/bokeh/bokeh/compare/master...tornado.patch
+
+### Document
+
+The new document.py: https://github.com/bokeh/bokeh/blob/tornado/bokeh/document.py
+
+ * there's no longer a concept of "server document"
+ * there's no longer a PlotContext; instead the Document has "roots" which are those objects you want in the Document even if no other object refers to them
+ * `autostore` and `autoadd` are now part of State, rather than Document
+ * Documents no longer have their own ID string
+ * `Document.load` and `Document.merge` no longer exist; they were needed by old `bokeh-server` to manage partial updates. There are a number of new serialization methods that were simpler to implement, including `from_json`, `replace_with_json`, `create_json_patch_string` and `apply_json_patch_string`
+ * A new `on_change` method lets you monitor change events for the entire document (all included models) at once
+ * there's no longer a `prune()` method because the model graph is automatically tracked without manual pruning.
+
+### PlotObject
+
+The new plot_object.py: https://github.com/bokeh/bokeh/blob/tornado/bokeh/plot_object.py
+
+After merging this BEP, we would like to rename `PlotObject` to `Model` to reflect that not all models are necessarily related to plots. (They could be a slider or a layout or something.)
+
+ * Each object is attached to a single `Document`.
+ * Serialization now always happens in the context of an entire `Document`, objects cannot be serialized standalone. As a result, the `load_json`, `dump`, `finalize` methods have been removed.
+ * `on_change` now expects a plain function for callbacks, rather than objects plus a callback name.
+ * `setup_events` should not be needed and has been removed.
 
