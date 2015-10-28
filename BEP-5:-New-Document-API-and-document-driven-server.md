@@ -25,6 +25,8 @@ There are some minor API changes to `Document` and `PlotObject` that (as far as 
 
 For those who wish to write a traditional web app using a framework such as Flask, it should be possible to embed the new server in another web app. However, now it would be equally easy to use Bokeh's embedded server with any framework, or at least any framework that can integrate with Tornado. It should also now be possible to run the Bokeh server in its own process, and embed plots from that process in your own app.
 
+The new server no longer tries to handle document persistence and publication. Instead, this is a separate concern; there's a new `SpellingHandler` concept which is an abstraction of "where documents come from." In principle (though not in this PR) one could have a spelling handler that loaded documents from Redis or any other kind of storage. More on `SpellingHandler` below.
+
 ## Tour of the new code
 
 The PR is extremely large, which was unavoidable because `Document`, io.py, state.py, and the server are highly entangled. The best way to review the PR is probably to read the new files in their entirety.
