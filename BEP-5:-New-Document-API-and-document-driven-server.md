@@ -107,6 +107,12 @@ This somewhat obsoletes the old `output_server` concept. For compatibility, `out
  * There's an HTML page that displays a document https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/views/doc_handler.py#L68 and this is the main link for your application
  * The server also provides an autoload embed script, like the old server did, for embedding from another process https://github.com/bokeh/bokeh/blob/tornado/bokeh/server/views/autoload_js_handler.py
 
+### Bokeh command
 
+There's a new bin/bokeh which is implemented here: https://github.com/bokeh/bokeh/blob/tornado/bokeh/command/__init__.py
 
-... Still writing this page, stay tuned ...
+You pass in to the command your files that spell a Bokeh Document, right now this will always be script that modify `curdoc()`. The command can use these to create an `Application` which powers a server (`bokeh serve`) or emits standalone HTML (`bokeh html`).
+
+Currently unimplemented is `bokeh serve --develop`, which will be the "develop mode" demonstrated a couple months ago. In develop mode, for example, we might automatically reload the application as you edit it. Our intent right now is to merge the PR without develop mode and then add it in an incremental PR.
+
+The `bokeh-server` command no longer exists.
