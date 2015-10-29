@@ -21,6 +21,22 @@ This BEP accomplishes several things at once.
 
 This PR does not change the actual plot or widget APIs (bokeh.plotting, bokeh.models, etc.), it only changes the "container" outside of those APIs (Document, PlotContext, bokeh-server, bokeh.embed, bokeh.io).
 
+## A concrete example of a new `bokeh serve` script
+
+In this commit, you can see how the sliders_app example ports from the old server to the new:
+https://github.com/bokeh/bokeh/commit/0fc0974cf545ae69b6663450dd234f9abb776e65
+
+The following concepts and APIs are no longer in the new version:
+ * bokeh.properties and `Instance`
+ * subtyping of HBox
+ * `extra_generated_classes`
+ * `setup_events`
+ * specifying `on_change` with a string name instead of a regular function
+ * `object_page`
+ * `bokeh_app` and `bokeh_app.route`
+
+The new `sliders_app.py` adds models to `curdoc()` and sets up `on_change` callbacks triggered when said stuff changes. That's it. No hoops to jump through.
+
 ## Drawbacks
 
 The new server is significantly incompatible with the old `bokeh-server` command, because server apps are no longer Flask apps, they are simply Bokeh scripts that build up `curdoc()`.
