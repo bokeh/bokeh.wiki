@@ -9,13 +9,17 @@
 
 This BEP accomplishes several things at once.
 
- * Simplify the Bokeh server so that it only renders a set of Bokeh models. The generic web framework (Flask) has been removed, and the server no longer has multiuser concerns - it's only the Bokeh renderer.
  * Developing a Bokeh server app should use only the Bokeh API, rather than requiring knowledge of "web technology" (JavaScript, http, Flask, etc.). Dropping down to web tech is still possible for those who wish to do so.
+ * A new concept of *spellings* allows experimentation with new syntaxes and file formats for specifying Bokeh models and apps.
+ * Simplify the Bokeh server so that it only renders a set of Bokeh models. The generic web framework (Flask) has been removed, and the server no longer has multiuser concerns - it's only the Bokeh renderer.
  * Bokeh server should have reasonable scalability and production-readiness.
  * The Document API was complicated by the old bokeh-server architecture, so it has been simplified.
  * A new `bokeh` command allows scripts to be "output agnostic"; if a script just fills in curdoc() and does not call `output_server`, `output_file`, `save`, or `push`, then it can be run with `bokeh serve` or `bokeh html` to get a server app or a standalone html file, respectively.
- * A new concept of *spellings* allows experimentation with new syntaxes and file formats for specifying Bokeh models and apps.
  * More web framework agnosticism; new server only uses Tornado, and can also be run in its own process (embedding plots in another web app)
+
+## What did NOT change
+
+This PR does not change the actual plot or widget APIs (bokeh.plotting, bokeh.models, etc.), it only changes the "container" outside of those APIs (Document, PlotContext, bokeh-server, bokeh.embed, bokeh.io).
 
 ## Drawbacks
 
