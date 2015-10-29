@@ -51,6 +51,12 @@ The new document.py: https://github.com/bokeh/bokeh/blob/tornado/bokeh/document.
  * A new `on_change` method lets you monitor change events for the entire document (all included models) at once
  * there's no longer a `prune()` method because the model graph is automatically tracked without manual pruning.
 
+### `figure` vs. `Figure`
+
+The `figure()` function creates a `Figure` and also adds the Figure to the document.
+Before this patch, it was OK to then go on and add the figure to a layout container such as a box.
+After this patch, that will put the figure in two places (it will be a document root, and also in the box). You should get a warning about this. To fix the warning, change from lowercase `figure()` to uppercase `Figure()` so that your figure is only in the box and not also a document root. There is no reason to use lowercase `figure()` if you're going to use a layout box.
+
 ### PlotObject
 
 The new plot_object.py: https://github.com/bokeh/bokeh/blob/tornado/bokeh/plot_object.py
