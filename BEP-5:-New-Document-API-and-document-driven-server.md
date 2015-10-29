@@ -35,7 +35,7 @@ The following concepts and APIs are no longer in the new version:
  * `object_page`
  * `bokeh_app` and `bokeh_app.route`
 
-The new `sliders_app.py` adds models to `curdoc()` and sets up `on_change` callbacks triggered when said stuff changes. That's it. No hoops to jump through.
+The new `sliders_app.py` adds models to `curdoc()` and sets up `on_change` callbacks triggered when those models change. That's it. No hoops to jump through.
 
 ## Drawbacks
 
