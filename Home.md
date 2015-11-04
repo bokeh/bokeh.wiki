@@ -12,7 +12,6 @@ Working documents:
 * [Remote Data Interface](https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface)
 * [Selection Architecture](https://github.com/ContinuumIO/bokeh/wiki/Selection-Architecture)
 * [Notes ggplot](https://github.com/ContinuumIO/bokeh/wiki/Notes-ggplot)
-* [Command line tool](https://github.com/ContinuumIO/bokeh/wiki/Command-Line-Tool)
 * [GIS integration](https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools)
 * [Object selection](https://github.com/ContinuumIO/bokeh/wiki/Object-Selection)
 * [Plotting.py interface refactor design](https://github.com/ContinuumIO/bokeh/wiki/Plotting.py-interface-refactor-design)
