@@ -2,8 +2,7 @@ The [new server and document API](https://github.com/bokeh/bokeh/wiki/BEP-5:-New
 
 This page has specific "recipes" for porting your application and how certain APIs have been replaced.
 
-The new, simpler way to write an app
-===
+## The new, simpler way to write an app
 
 If you write a script that adds stuff to `bokeh.io.curdoc()` and _nothing else_ (does not call `output_file`, `output_server`, `push`,`show`, or `cursession`), then you can run the script with `bokeh serve myscript.py` or `bokeh html myscript.py` to either host `curdoc()` in a live HTTP server or output it as standalone HTML.
 
@@ -13,8 +12,7 @@ Some models also have a `callback` property; these properties are for client-sid
 
 You can use both kinds of callbacks at once if you like.
 
-Porting an `output_server` script
-===
+## Porting an `output_server` script
 
 If your script previously did `output_server`, there's a fundamental change to know about: when you output to the server, you aren't persistently publishing anything. You're pushing to a transient session. As a result, this kind of script isn't useful for a production application on the Internet, it's more something you would do for a transient local notebook perhaps.
 
@@ -31,27 +29,23 @@ If your previous script continuously updated the server using the `bokeh.session
  * the document `your_document_here` will now be kept in sync with the server (changes propagate both ways) until you call `close()` on the session or the server exits; where you used `store_objects` previously, now you can simply modify objects from your document
  * use `session.loop_until_closed()` to keep your script running until the session closes, if desired
 
-Porting an `output_file` script
-===
+## Porting an `output_file` script
 
 If your previous script used `output_file` or `file_html`, it should still work as it did before, but note that you could probably delete the `output_file()` and `save()` or `show()` calls and use `bokeh html` and `bokeh html --show` instead if you like. Then your script should also work with the server.
 
 You may need to add `curdoc.add_root(layout)` in place of `save(layout)`
 
-Porting an `output_notebook` script
-===
+## Porting an `output_notebook` script
 
 If you used only `output_notebook` without `output_server`, not much has changed. If you used `output_notebook` together with `output_server`, then the changes described above for `output_server` will apply.
 
-Using `figure` vs. `Figure` and `vplot` vs. `VBox`
-===
+## Using `figure` vs. `Figure` and `vplot` vs. `VBox`
 
 There are several lowercase functions such as `figure()` and `vplot()` that construct a `Figure` or `VBox` and then auto-add it to `curdoc()`. You don't want to add to both `curdoc()` and to a layout, so for example don't use lowercase `figure` to create your plot, and then also add it to a `VBox`. If you're adding to a `VBox` anyway, you should use uppercase `Figure`.
 
 Bokeh should complain if you get this wrong and the fix is usually to switch to uppercase `Figure` or `VBox` or `HBox` instead of the lowercase functions that auto-add.
 
-Porting a Flask `bokeh-server` app
-===
+## Porting a Flask `bokeh-server` app
 
 If you used `object_page` and created a custom model, including a `SimpleApp`, you could port it to `bokeh serve` something like how this example was ported: https://github.com/bokeh/bokeh/commit/0fc0974cf545ae69b6663450dd234f9abb776e65
 
