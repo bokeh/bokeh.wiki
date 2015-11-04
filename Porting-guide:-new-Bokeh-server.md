@@ -17,6 +17,8 @@ Bottom line: for many simple Bokeh scripts
  * put `curdoc().add_root(myplot)` at the end in place of `push`/`show`/`save`, or use lowercase `figure` or `vplot` to auto-add to `curdoc()`
  * then run the script with `bokeh html` or `bokeh serve`
 
+Here is an example: https://github.com/bokeh/bokeh/blob/master/examples/app/sliders_applet/sliders_app.py
+
 ## Porting an `output_server` script
 
 If your script previously did `output_server`, there's a fundamental change to know about: when you output to the server, you aren't persistently publishing anything. You're pushing to a transient session. As a result, this kind of script isn't useful for a production application on the Internet, it's more something you would do for a transient local notebook perhaps.
@@ -32,6 +34,9 @@ If your previous script continuously updated the server using the `bokeh.session
  * use `bokeh.client.push_session(your_document_here)` to push your plot or layout to the server and obtain a `ClientSession` instance
  * the document `your_document_here` will now be kept in sync with the server (changes propagate both ways) until you call `close()` on the session or the server exits; where you used `store_objects` previously, now you can simply modify objects from your document
  * use `session.loop_until_closed()` to keep your script running until the session closes, if desired
+
+Here is an example:
+https://github.com/bokeh/bokeh/blob/master/examples/plotting/server/animated.py
 
 ## Porting an `output_file` script
 
