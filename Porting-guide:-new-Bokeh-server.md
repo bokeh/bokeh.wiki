@@ -12,6 +12,11 @@ Some models also have a `callback` property; these properties are for client-sid
 
 You can use both kinds of callbacks at once if you like.
 
+Bottom line: for many simple Bokeh scripts
+ * delete all `output_something`, `push`, `save`, and `show` calls
+ * put `curdoc().add_root(myplot)` at the end in place of `push`/`show`/`save`, or use lowercase `figure` or `vplot` to auto-add to `curdoc()`
+ * then run the script with `bokeh html` or `bokeh serve`
+
 ## Porting an `output_server` script
 
 If your script previously did `output_server`, there's a fundamental change to know about: when you output to the server, you aren't persistently publishing anything. You're pushing to a transient session. As a result, this kind of script isn't useful for a production application on the Internet, it's more something you would do for a transient local notebook perhaps.
