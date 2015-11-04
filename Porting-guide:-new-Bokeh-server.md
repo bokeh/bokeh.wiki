@@ -20,8 +20,7 @@ The `bokeh-server` command no longer exists. If you run the command `bokeh serve
 
 Using `bokeh.io.output_server()` and `bokeh.io.push()` or `bokeh.io.show()`, you can push something into a session and optionally open it in a browser.
 
-Replacing `cursession` and `bokeh.session`
-===
+## Replacing `cursession` and `bokeh.session`
 
 If your previous script continuously updated the server using the `bokeh.session` API, you would now do that as follows:
  * remove output_server()
