@@ -35,6 +35,42 @@ If your previous script continuously updated the server using the `bokeh.session
  * the document `your_document_here` will now be kept in sync with the server (changes propagate both ways) until you call `close()` on the session or the server exits; where you used `store_objects` previously, now you can simply modify objects from your document
  * use `session.loop_until_closed()` to keep your script running until the session closes, if desired
 
+Here's an example of how `Session` used to be used:
+
+```python
+from bokeh.session import Session
+
+document = Document()
+session = Session()
+session.use_doc('mydocname')
+session.load_document(document)
+
+# do your stuff...
+
+# call poll document in case you had event handler functions
+session.poll_document(document)
+```
+
+and how it'd look like with the new server:
+
+
+```python
+from bokeh.client import push_session
+
+# do your stuff...
+
+document = Document()
+# at the layout object you've created previously to the document.
+# It can be a plot, VBox, HBox or whatever other object that holds your
+# application layout
+document.add(your_layout_object)
+session = push_session(document)
+session.show()
+
+# tell the session to stay alive..
+session.loop_until_closed()
+```
+
 Here is an example:
 https://github.com/bokeh/bokeh/blob/master/examples/plotting/server/animated.py
 
@@ -48,11 +84,15 @@ You may need to add `curdoc.add_root(layout)` in place of `save(layout)`
 
 If you used only `output_notebook` without `output_server`, not much has changed. If you used `output_notebook` together with `output_server`, then the changes described above for `output_server` will apply.
 
+Here is an example: https://github.com/bokeh/bokeh/blob/master/examples/plotting/notebook/animated.ipynb
+
 ## Using `figure` vs. `Figure` and `vplot` vs. `VBox`
 
 There are several lowercase functions such as `figure()` and `vplot()` that construct a `Figure` or `VBox` and then auto-add it to `curdoc()`. You don't want to add to both `curdoc()` and to a layout, so for example don't use lowercase `figure` to create your plot, and then also add it to a `VBox`. If you're adding to a `VBox` anyway, you should use uppercase `Figure`.
 
 Bokeh should complain if you get this wrong and the fix is usually to switch to uppercase `Figure` or `VBox` or `HBox` instead of the lowercase functions that auto-add.
+
+**NOTE:** If you used vplot and hplot from the `glyphs` interface you may find issues due to the existence of 2 Documents (one explicitly created from you and the `curdoc()` one that is being created by `vplot` and `hplot`. In this case you should either use `VBox` or `HBox` instead of the lowercase functions or use `bokeh.io.curdoc()' instead of your own Document.
 
 ## Porting a Flask `bokeh-server` app
 
