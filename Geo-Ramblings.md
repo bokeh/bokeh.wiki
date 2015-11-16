@@ -59,5 +59,9 @@ We could make this transparent like we do with `selection_glyphs` and `nonselect
 
 ## Next steps
 
-- My first thought was that building a GeoJSONColumnDataSource gives us a quick win into existing machinery, and lets us focus on building out other things to make geo usable.
-- The GeoJSONGlyphRenderer could be implemented using the GeoJSONColumnDataSource or under the new GlyphRenderer regime I started to outline above. The implementation would be different depending on which got done, and it would be a lot more efficient as you would need copies of the data.
+- build a GeoJSONColumnDataSource gives us a quick win into existing machinery, and lets us focus on building out other things to make geo usable
+- re-factor glyph renderer as described above
+- coordinating data sources
+
+- mappers - done through Spec.
+- expose 2d mapping you want on python side
