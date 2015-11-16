@@ -13,7 +13,7 @@ Slightly less important:
 - topojson (ok to deprioritize - but it's a pretty useful thing and I don't think that hard to support)
 
 Less important:
-- axes in eastings/northings
+- axes in Degrees/Minutes/Seconds 
 - Handle MultiPoint now or later
 
 ## Renderers & Non-columnar data sources
