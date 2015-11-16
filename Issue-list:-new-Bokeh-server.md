@@ -1,6 +1,6 @@
 ## May be important for 0.11 and why
 
-* Clean up locking and async for server session
+* [ ] Clean up locking and async for server session
 
   Why: it's kind of broken right now
 
