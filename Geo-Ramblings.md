@@ -64,4 +64,4 @@ We could make this transparent like we do with `selection_glyphs` and `nonselect
 - coordinating data sources
 
 - mappers - done through Spec.
-- expose 2d mapping you want on python side
+- expose 2d mapping you want on python side (complicated becasue ranges are on mappers)
