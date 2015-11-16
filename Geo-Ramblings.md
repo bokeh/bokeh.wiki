@@ -18,6 +18,10 @@ Less important:
 
 ## Renderers & Non-columnar data sources
 
+### Questions
+- Why do we `set_data` on a glyph?
+ - I may have very different opinions about everything if I understand the answer to this question? It seems to me to be the root of a bias towards column-structured data.
+
 ### Non-columnar GlyphRenderers
 
 Right now, there seem to be not clean breaks between Glyph and GlyphRenderer, and it accesses implicitly columnar data. e.g. Glyph "maps data" (by calling GlyphRenderer method) and every render method has `for i in indices`.
@@ -55,5 +59,5 @@ We could make this transparent like we do with `selection_glyphs` and `nonselect
 
 ## Next steps
 
-- Building a GeoJSONColumnDataSource gives us a quick win into existing machinery, and lets us focus on building out other things to make geo usable.
+- My first thought was that building a GeoJSONColumnDataSource gives us a quick win into existing machinery, and lets us focus on building out other things to make geo usable.
 - The GeoJSONGlyphRenderer could be implemented using the GeoJSONColumnDataSource or under the new GlyphRenderer regime I started to outline above. The implementation would be different depending on which got done, and it would be a lot more efficient as you would need copies of the data.
