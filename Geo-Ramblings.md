@@ -18,10 +18,6 @@ Less important:
 
 ## Renderers & Non-columnar data sources
 
-### Questions
-- Why do we `set_data` on a glyph?
- - I may have very different opinions about everything if I understand the answer to this question? It seems to me to be the root of a bias towards column-structured data.
-
 ### Non-columnar GlyphRenderers
 
 Right now, there seem to be not clean breaks between Glyph and GlyphRenderer, and it accesses implicitly columnar data. e.g. Glyph "maps data" (by calling GlyphRenderer method) and every render method has `for i in indices`.
