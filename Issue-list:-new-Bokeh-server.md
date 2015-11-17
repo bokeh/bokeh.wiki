@@ -139,7 +139,7 @@
 
   Why: custom models shouldn't randomly break in server mode
 
-* [ ] add --show option to bokeh server also, not just html
+* [x] add --show option to bokeh server also, not just html
 
   Why: trivial to do and useful
 
