@@ -119,6 +119,13 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3132
 
+* [ ] Implement Multiple-Dispatching to handle document changed events
+
+  Why: current implementation is cumbersome and MD is most likely *the* right solution
+
+  Issue: https://github.com/bokeh/bokeh/issues/3147
+
+
 ## May be important for 1.0 and why
 
 * [ ] Figure out how to configure the server (is there a config file,
