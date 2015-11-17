@@ -6,14 +6,14 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3133
 
-* dump all defaults from the python models and compare to the
+* [ ] dump all defaults from the python models and compare to the
   coffee models
 
   Why: proactively find all the mistakes in this area
 
   Issue: https://github.com/bokeh/bokeh/pull/3099
 
-* disabling cross-origin on the websocket as we do now allows any
+* [ ] disabling cross-origin on the websocket as we do now allows any
   phishing site to publish their own custom app to a Bokeh server
   session, and then redirect a user to it.
 
@@ -21,7 +21,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3102
 
-* We have both Document.add vs. Document.add_root, pick one,
+* [ ] We have both Document.add vs. Document.add_root, pick one,
   or at least deprecate one.
 
   Why: kind of pointless to have duplicate methods, trivial to
@@ -31,24 +31,24 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3103
 
-* Review the protocol versioning system and how it will work if we
+* [ ] Review the protocol versioning system and how it will work if we
   change protocol.
 
   Why: we should do this before we release a version.
 
-* Include Bokeh version in Document.to_json per Peter suggestion
+* [ ] Include Bokeh version in Document.to_json per Peter suggestion
 
   Why: trivial to do and may help us in future
 
   Issue: https://github.com/bokeh/bokeh/issues/3104
 
-* revisit naming of SpellingHandler per Peter suggestion
+* [ ] revisit naming of SpellingHandler per Peter suggestion
 
   Why: annoying to do this later once people are using the APIs
 
   Issue: https://github.com/bokeh/bokeh/issues/3105
 
-* rename PlotObject to Model
+* [ ] rename PlotObject to Model
   - is there a way to do a back compat alias here? we could
     make Model extend PlotObject or vice versa, but it could
     cause trouble anytime people do `isinstance` since some
@@ -59,7 +59,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3106
 
-* remove the global set_websocket_url in embed.coffee
+* [ ] remove the global set_websocket_url in embed.coffee
 
   Why: this prevents embedding from multiple servers at once,
   because it's a bogus global variable. It breaks the
@@ -67,7 +67,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3107
 
-* Inside an on_change callback, curdoc() is likely to be wrong
+* [ ] Inside an on_change callback, curdoc() is likely to be wrong
 
   Why: you would have to do a thing like "saved_doc = curdoc()"
   then use saved_doc in your callback, or use mymodel.document
@@ -77,14 +77,14 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3108
 
-* add a "keep alive" ping to the websocket with
+* [ ] add a "keep alive" ping to the websocket with
   settings-configurable frequency
 
   Why: needed to host on Heroku and maybe other hosts as well.
 
   Issue: https://github.com/bokeh/bokeh/issues/3113
 
-* CallbackManager.on_change takes an attribute name and then
+* [ ] CallbackManager.on_change takes an attribute name and then
   the callback also receives an attribute name - pointless?
   The callback will always get the same attribute name.
 
@@ -92,14 +92,14 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3114
 
-* Write a simple load/save-from-Redis example?
+* [ ] Write a simple load/save-from-Redis example?
 
   Why: fairly directly what the old server did, for people who
   were doing that
 
   Issue: https://github.com/bokeh/bokeh/issues/3116
 
-* Test that we can add a non-component root to the Document.
+* [ ] Test that we can add a non-component root to the Document.
   Be sure embed.coffee doesn't try to render these.
 
   Why: this could be useful for example when we have named data
@@ -107,13 +107,13 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3117
 
-* Add a way to set the IP address the server listens on
+* [ ] Add a way to set the IP address the server listens on
 
   Why: often needed for real deployments
 
   Issue: https://github.com/bokeh/bokeh/issues/3129
 
-* Chart(server=True)
+* [ ] Chart(server=True)
 
   Why: regression / disabled functionality, easy to fix
 
@@ -121,43 +121,43 @@
 
 ## May be important for 1.0 and why
 
-* Figure out how to configure the server (is there a config file,
+* [ ] Figure out how to configure the server (is there a config file,
   etc.). There are some "config helpers" in Tornado, useful?
   http://www.tornadoweb.org/en/stable/options.html
 
   Why: need a way to configure the server including the basic
   http-type settings supported by Tornado.
 
-* Figure out how to integrate Bokeh server into a larger web app
+* [ ] Figure out how to integrate Bokeh server into a larger web app
   per Sarah's suggestion
 
   Why: write a Flask or Django or whatever app that has Bokeh
   server as part of it.
 
-* make custom models work for server, not only standalone html.
+* [ ] make custom models work for server, not only standalone html.
   (did this work pre-tornado? I'm not sure)
 
   Why: custom models shouldn't randomly break in server mode
 
-* add --show option to bokeh server also, not just html
+* [ ] add --show option to bokeh server also, not just html
 
   Why: trivial to do and useful
 
   Issue: https://github.com/bokeh/bokeh/pull/3118
 
-* output_server needs to have an app_path parameter
+* [ ] output_server needs to have an app_path parameter
 
   Why: otherwise you can only output to a server that hosts
   a single app at /
 
-* implement bokeh serve --develop (add file watching and auto-reload)
+* [ ] implement bokeh serve --develop (add file watching and auto-reload)
 
   Why: this was one of the original purposes of server overhaul,
   and is a nice UX. Also it will shake out how to do change
   notification from a SpellingHandler, which is also useful
   for a Redis backend or something.
 
-* fix up JS client reconnect logic
+* [ ] fix up JS client reconnect logic
   - reconnect should have exponential backoff
   - on reconnect, document has to be PULL'd again in case it's stale
   - add snapshot ID to Document and use it to optimize PULL
@@ -171,7 +171,7 @@
   Why: otherwise if the websocket disconnects the app mysteriously
   stops working. (Right now reconnect is disabled.)
 
-* adjust change notification to avoid computing "old" in most
+* [ ] adjust change notification to avoid computing "old" in most
   cases: don't pass it to Document in ModelChangedEvent, and
   allow PlotObject.on_change to take callbacks that don't want
   "old" and then avoid computing "old" if nobody wants it.
@@ -180,11 +180,11 @@
   mutable data structures, and in most cases people don't
   even want the old value.
 
-* run test coverage analysis and add some more tests
+* [ ] run test coverage analysis and add some more tests
 
   Why: May be some untested code that's pretty easy to cover.
 
-* Focus the examples on "works with bokeh html and bokeh serve"
+* [ ] Focus the examples on "works with bokeh html and bokeh serve"
   setups
 
   Why: output_file, output_server, push_session setups should have
@@ -194,32 +194,32 @@
   to show output_file, output_server, push_session, use simple
   plots and focus the example on the output code.
 
-* audit for missing docs on API
+* [ ] audit for missing docs on API
 
   Why: all the APIs should have docs
 
-* add `bokeh/__main__.py` per Almar suggestion
+* [ ] add `bokeh/__main__.py` per Almar suggestion
 
   Why: I should have asked Almar why, I don't know when this is
   used, though it's easy to implement.
 
-* add programmatic equivalent of "bokeh serve" per Almar
+* [ ] add programmatic equivalent of "bokeh serve" per Almar
   suggestion
 
   Why: people can embed "bokeh serve" in a script of their own
   design
 
-* add 'log level' command line option and/or setting to bokeh
+* [ ] add 'log level' command line option and/or setting to bokeh
   command and server
 
   Why: important for production use
 
-* add "app directory" spelling
+* [ ] add "app directory" spelling
 
   Why: this enables an app that's in multiple Python files,
   contains assets, etc.
 
-* get data arrays out-of-band rather than putting them in the
+* [ ] get data arrays out-of-band rather than putting them in the
   models
 
   Why: data arrays are too large to handle efficiently in the
@@ -227,7 +227,7 @@
   which is then served incrementally via ajax, blaze, or other
   smart protocol.
 
-* the bokeh command doesn't handle the 'failed' flag on spelling
+* [ ] the bokeh command doesn't handle the 'failed' flag on spelling
   handlers that nicely, and the `error` and `error_failed`
   properties have poorly-defined semantics. Change to
   `error_message` and `traceback` properties perhaps? And be sure
@@ -235,51 +235,51 @@
 
   Why: we show errors now but in a pretty ugly way.
 
-* Fix client-side _all_models to handle cycles without leaking,
+* [ ] Fix client-side _all_models to handle cycles without leaking,
   in the same way the server side has been fixed.
 
   Why: at present we probably have memory leaks on the client, and
   we can fix it by mechanically porting the Python _all_models
   tracking to coffeescript.
 
-* drop Collections stuff in JS (we don't need a global registry of
+* [ ] drop Collections stuff in JS (we don't need a global registry of
   each model type's instances)
 
   Why: this is a code cleanup, but the API involved is somewhat
   public so we may not want to break it later
 
-* get rid of HasProperties.resolve_ref on client side
+* [ ] get rid of HasProperties.resolve_ref on client side
 
   Why: this is already supposed to be dead code; if it's still
   used somewhere it's likely a latent bug.
 
-* remove all the TODO comments that are left over if we decide
+* [ ] remove all the TODO comments that are left over if we decide
   they are done or aren't important enough to do
 
   Why: leftover TODO comments are a bad habit, do or do not there
   is no try.
 
-* use /static/ not /bokehjs/static in the
+* [ ] use /static/ not /bokehjs/static in the
   server. Alternatively/also, make this path name a setting.
 
   Why: might break someone to change this later, and it's ugly
 
-* add "prefix" feature to server (prepend a prefix to all URLs)
+* [ ] add "prefix" feature to server (prepend a prefix to all URLs)
 
   Why: old server had this, may be needed for some production
   setups
 
-* remove Server.ws_url
+* [ ] remove Server.ws_url
 
   Why: it's broken (doesn't know the hostname) and only used by
   tests
 
-* warn about on_change or periodic callbacks when generating
+* [ ] warn about on_change or periodic callbacks when generating
   standalone html
 
   Why: we shouldn't quietly generate broken HTML
 
-* can we replace all 'callback' properties with on_change?
+* [ ] can we replace all 'callback' properties with on_change?
   Or rename callback to 'client_callback' ? Or otherwise think
   about the `callback` API and how we explain it?
 
@@ -289,7 +289,7 @@
   can't do without writing JS, and we don't want to force use of
   JS.
 
-* CallbackManager isn't really generic, it only applies to one
+* [ ] CallbackManager isn't really generic, it only applies to one
   callback type, for example it isn't used for callbacks on
   Document
 
@@ -299,7 +299,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3115
 
-* Both python-side and JS-side have a _should_suppress_on_change
+* [ ] Both python-side and JS-side have a _should_suppress_on_change
   method to avoid boomeranging change notifications over the
   websocket. This is implemented as an isinstance if/then chain,
   fix it to be implemented through virtual methods on event
@@ -308,7 +308,7 @@
   Why: if/then chain is a gross code smell and it's easy to clean
   up.
 
-* remove the "working" message, not used
+* [ ] remove the "working" message, not used
 
   Why: easy, should clean up dead code
 
