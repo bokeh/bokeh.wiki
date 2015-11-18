@@ -1,6 +1,6 @@
 ## May be important for 0.11 and why
 
-* [ ] Clean up locking and async for server session
+* [x] Clean up locking and async for server session
 
   Why: it's kind of broken right now
 
@@ -36,7 +36,7 @@
 
   Why: we should do this before we release a version.
 
-* [ ] Include Bokeh version in Document.to_json per Peter suggestion
+* [x] Include Bokeh version in Document.to_json per Peter suggestion
 
   Why: trivial to do and may help us in future
 
@@ -59,7 +59,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3106
 
-* [ ] remove the global set_websocket_url in embed.coffee
+* [x] remove the global set_websocket_url in embed.coffee
 
   Why: this prevents embedding from multiple servers at once,
   because it's a bogus global variable. It breaks the
@@ -67,7 +67,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3107
 
-* [ ] Inside an on_change callback, curdoc() is likely to be wrong
+* [x] Inside an on_change callback, curdoc() is likely to be wrong
 
   Why: you would have to do a thing like "saved_doc = curdoc()"
   then use saved_doc in your callback, or use mymodel.document
@@ -107,7 +107,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3117
 
-* [ ] Add a way to set the IP address the server listens on
+* [x] Add a way to set the IP address the server listens on
 
   Why: often needed for real deployments
 
