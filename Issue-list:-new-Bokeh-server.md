@@ -125,6 +125,11 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3147
 
+* [ ] fix `ColumnDataSource.push_notebook`
+
+  Why: regression, breaks notebook examples that update a model via interactive widgets
+  
+  Issue: https://github.com/bokeh/bokeh/issues/3149
 
 ## May be important for 1.0 and why
 
