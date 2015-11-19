@@ -131,6 +131,12 @@
   
   Issue: https://github.com/bokeh/bokeh/issues/3149
 
+* [ ] fix use of Host header
+
+  Why: security issue
+
+  Issue: https://github.com/bokeh/bokeh/issues/3165
+
 ## May be important for 1.0 and why
 
 * [ ] Figure out how to configure the server (is there a config file,
