@@ -48,7 +48,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3105
 
-* [ ] rename PlotObject to Model
+* [x] rename PlotObject to Model
   - is there a way to do a back compat alias here? we could
     make Model extend PlotObject or vice versa, but it could
     cause trouble anytime people do `isinstance` since some
