@@ -75,7 +75,6 @@ After this patch, that will put the figure in two places (it will be a document 
 
 ### Model, the class formerly known as PlotObject
 
-plot_object.py on tornado branch: https://github.com/bokeh/bokeh/blob/tornado/bokeh/plot_object.py
 The new model.py: https://github.com/bokeh/bokeh/blob/master/bokeh/model.py
 
 We renamed `PlotObject` to `Model` to reflect that not all models are necessarily related to plots. (They could be a slider or a layout or something.)
