@@ -137,6 +137,18 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3165
 
+* [ ] autoload_server is broken
+
+  Why: autoload_server doesn't work at all
+
+  Issue: https://github.com/bokeh/bokeh/issues/3172
+
+* [ ] pull_session wants websocket url 
+
+  Why: it's hard to know where to get this url, allow providing app_path/server_url instead
+
+  Issue: https://github.com/bokeh/bokeh/issues/3171
+
 ## May be important for 1.0 and why
 
 * [ ] Figure out how to configure the server (is there a config file,
