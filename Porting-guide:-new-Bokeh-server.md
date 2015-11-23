@@ -94,6 +94,10 @@ Bokeh should complain if you get this wrong and the fix is usually to switch to 
 
 **NOTE:** If you used vplot and hplot from the `glyphs` interface you may find issues due to the existence of 2 Documents (one explicitly created from you and the `curdoc()` one that is being created by `vplot` and `hplot`. In this case you should either use `VBox` or `HBox` instead of the lowercase functions or use `bokeh.io.curdoc()' instead of your own Document.
 
+## `PlotObject` renamed to `Model`
+
+You most likely never typed `PlotObject` in a script, but if you did it has to be renamed to `Model`.
+
 ## Porting a Flask `bokeh-server` app
 
 If you used `object_page` and created a custom model, including a `SimpleApp`, you could port it to `bokeh serve` something like how this example was ported: https://github.com/bokeh/bokeh/commit/0fc0974cf545ae69b6663450dd234f9abb776e65
