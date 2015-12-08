@@ -21,7 +21,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3102
 
-* [ ] We have both Document.add vs. Document.add_root, pick one,
+* [X] We have both Document.add vs. Document.add_root, pick one,
   or at least deprecate one.
 
   Why: kind of pointless to have duplicate methods, trivial to
@@ -42,7 +42,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3104
 
-* [ ] revisit naming of SpellingHandler per Peter suggestion
+* [X] revisit naming of SpellingHandler per Peter suggestion
 
   Why: annoying to do this later once people are using the APIs
 
@@ -119,7 +119,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3132
 
-* [ ] Implement Multiple-Dispatching to handle document changed events
+* [X] Implement Multiple-Dispatching to handle document changed events
 
   Why: current implementation is cumbersome and MD is most likely *the* right solution
 
