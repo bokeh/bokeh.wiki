@@ -22,3 +22,6 @@ We would load and execute this file as a module one time, extract the callbacks 
 Implementation-wise, we could add methods to `bokeh.application.handlers.Handler` and `bokeh.application.Application` corresponding to each hook, and then the `Server` would invoke those hooks as needed.
 
 We could either never call these outside of a server (`bokeh html` case), or we could make the `bokeh html` case look like we are creating one application and one session... adding callbacks to application_context_object in the `bokeh html` case would do nothing... 
+
+An issue is that an application-wide callback might want to access session documents. This would require taking a lock on the session docs, so we would need to add some sort of API for that. Possibly `application_context_object.with_document_lock(doc, func)` or `application_context_object.acquire_lock(doc)` (returning a future)?
+
