@@ -61,6 +61,7 @@ The last classification is `tag`. These are optional, *NON-mutually exclusive* c
 * `tag: docs`
 * `tag: examples`
 * `tag: labels`
+* `tag: models`
 * `tag: py3`
 * `tag: regression`
 * `tag: server`
