@@ -45,6 +45,18 @@ def on_application_load(app_context):
   app_context.add_callback(lambda: listen_for_changes(app_context))
 ```
 
+An alternative way to handle document locking would be to add a callback to the document, since document callbacks are always invoked with the document lock:
+```python
+def apply_changes(doc, new_data):
+  doc.data['foo'].append(new_data)
+
+@gen.coroutine
+def listen_for_changes(app_context):
+  new_data = yield fetch_data_from_remote_source()
+  for session_context in app_context.sessions:
+    session.document.add_callback(lambda: apply_changes(session.document, new_data))
+```
+
 ## In `on_session_created` tell your custom load balancer which node the session is on
 
 ```python
