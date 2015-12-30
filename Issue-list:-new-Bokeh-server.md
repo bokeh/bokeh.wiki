@@ -6,14 +6,14 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3133
 
-* [ ] dump all defaults from the python models and compare to the
+* [x] dump all defaults from the python models and compare to the
   coffee models
 
   Why: proactively find all the mistakes in this area
 
   Issue: https://github.com/bokeh/bokeh/pull/3099
 
-* [ ] disabling cross-origin on the websocket as we do now allows any
+* [x] disabling cross-origin on the websocket as we do now allows any
   phishing site to publish their own custom app to a Bokeh server
   session, and then redirect a user to it.
 
@@ -77,7 +77,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3108
 
-* [ ] add a "keep alive" ping to the websocket with
+* [x] add a "keep alive" ping to the websocket with
   settings-configurable frequency
 
   Why: needed to host on Heroku and maybe other hosts as well.
@@ -113,7 +113,7 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3129
 
-* [ ] Chart(server=True)
+* [x] Chart(server=True)
 
   Why: regression / disabled functionality, easy to fix
 
@@ -125,25 +125,25 @@
 
   Issue: https://github.com/bokeh/bokeh/issues/3147
 
-* [ ] fix `ColumnDataSource.push_notebook`
+* [x] fix `ColumnDataSource.push_notebook`
 
   Why: regression, breaks notebook examples that update a model via interactive widgets
   
   Issue: https://github.com/bokeh/bokeh/issues/3149
 
-* [ ] fix use of Host header
+* [x] fix use of Host header
 
   Why: security issue
 
   Issue: https://github.com/bokeh/bokeh/issues/3165
 
-* [ ] autoload_server is broken
+* [x] autoload_server is broken
 
   Why: autoload_server doesn't work at all
 
   Issue: https://github.com/bokeh/bokeh/issues/3172
 
-* [ ] pull_session wants websocket url 
+* [x] pull_session wants websocket url 
 
   Why: it's hard to know where to get this url, allow providing app_path/server_url instead
 
@@ -158,7 +158,7 @@
   Why: need a way to configure the server including the basic
   http-type settings supported by Tornado.
 
-* [ ] Figure out how to integrate Bokeh server into a larger web app
+* [x] Figure out how to integrate Bokeh server into a larger web app
   per Sarah's suggestion
 
   Why: write a Flask or Django or whatever app that has Bokeh
@@ -175,7 +175,7 @@
 
   Issue: https://github.com/bokeh/bokeh/pull/3118
 
-* [ ] output_server needs to have an app_path parameter
+* [x] output_server needs to have an app_path parameter
 
   Why: otherwise you can only output to a server that hosts
   a single app at /
@@ -244,7 +244,7 @@
 
   Why: important for production use
 
-* [ ] add "app directory" spelling
+* [x] add "app directory" spelling
 
   Why: this enables an app that's in multiple Python files,
   contains assets, etc.
@@ -294,12 +294,12 @@
 
   Why: might break someone to change this later, and it's ugly
 
-* [ ] add "prefix" feature to server (prepend a prefix to all URLs)
+* [x] add "prefix" feature to server (prepend a prefix to all URLs)
 
   Why: old server had this, may be needed for some production
   setups
 
-* [ ] remove Server.ws_url
+* [x] remove Server.ws_url
 
   Why: it's broken (doesn't know the hostname) and only used by
   tests
