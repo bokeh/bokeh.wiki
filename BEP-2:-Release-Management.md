@@ -26,7 +26,7 @@ Steps:
 
 2. Setup the environments using the the test_matrix.py located in the bokeh/script folder
 
-   Alternatively, you can use [this gist](https://gist.github.com/damianavila/39a590228c276f542b85) containing all the commands to test the installation and examples.
+   Use [this gist](https://gist.github.com/damianavila/39a590228c276f542b85) containing all the commands to test the installation phase of the matrix (and to setup the envs to use in the next testing phase: the examples).
 
 3. Test examples on **Chrome/ium**, **Firefox**, **Safari** and **IE**:
 
