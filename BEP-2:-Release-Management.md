@@ -45,9 +45,9 @@ Steps:
    ```javascript 
    "using strict";
 
-   require(["base/js/events"], function (events) {
+   define(["base/js/namespace" ,"base/js/events"], function (Jupyter, events) {
      events.on("kernel_ready.Kernel", function () {
-       IPython.notebook.execute_all_cells();
+       Jupyter.notebook.execute_all_cells();
      });
    });
    ```
