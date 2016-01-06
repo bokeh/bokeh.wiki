@@ -76,7 +76,7 @@ You need to follow all the step described in the check-list to make a successful
 
 Steps:
 
-1. Write the release highlights in `sphinx/source/docs/releases/<release tag>.rst` (according the the format already shown in previous releases) and update `sphinx/source/docs/release_notes.rst` with the new release file.
+1. Write the release highlights in `sphinx/source/docs/releases/<release tag>.rst` (according the the format already shown in previous releases) and update `sphinx/source/index.rst` with the new release file.
 
 2. Validate the CHANGELOG, checking BEP-1 compliance with:
 
