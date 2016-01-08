@@ -14,6 +14,5 @@ Working documents:
 * [Notes ggplot](https://github.com/ContinuumIO/bokeh/wiki/Notes-ggplot)
 * [GIS integration](https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools)
 * [Object selection](https://github.com/ContinuumIO/bokeh/wiki/Object-Selection)
-* [Plotting.py interface refactor design](https://github.com/ContinuumIO/bokeh/wiki/Plotting.py-interface-refactor-design)
 * [Code template](https://github.com/bokeh/bokeh/wiki/bokeh_template.py)
 * [Notes on Charts update](https://github.com/bokeh/bokeh/wiki/Bokeh-Days-Working-Document)
