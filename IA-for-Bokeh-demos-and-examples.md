@@ -51,6 +51,6 @@ Questions / Misc Comments
 
 Where do examples like the AJAX data source once go? It is currently in `interactions` but that's not a very good description for it. Make a separate `streaming` or `animated` subdirectory? Rename `interactions` to something more general?
 
-All script examples should get a standard docstring that is appropriate for it so that additional information can go in the gallery page for the example. Is something similar possible for the notebooks?
+All script examples should get a standard docstring (or possibly comment block) that is appropriate for it so that additional information can go in the gallery page for the example. Is something similar possible for the notebooks? What does this standard block look like, roughly?
 
 All script examples should be indexed for functions they use as well as any human curated tags (perhaps in a special comment or the docstring), so that links to examples for specific topics or API functions can be generated automatically. What is the format of the custom topic tagging? Is something similar possible for the notebooks?
