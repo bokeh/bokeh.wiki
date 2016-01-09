@@ -9,7 +9,7 @@ My proposal is as follows:
     bokeh
        |
        +---tests
-       |      +---models         # very dull, used for strict image diff tests and ref guide
+       |      +---models         # very dull, used for strict image diff tests / refguide
        |      +---notebooks      # strict tests when/where feasible
        |
        +---examples
@@ -17,7 +17,7 @@ My proposal is as follows:
               +---charts       
               +---compat         # combine all examples into one dir
               +---embed
-              +---interactions   # all demo notebooks in main repo go here or "output"
+              +---interactions   # all demo notebooks in main repo go here
               +---models         # replaces glyphs for docs consistency
               +---plotting
 
