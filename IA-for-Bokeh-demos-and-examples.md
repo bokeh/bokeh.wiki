@@ -35,6 +35,7 @@ My proposal is as follows:
 
   - Bokeh in Jupyter notebooks at all
   - Widgets examples that are not apps
+  - Server examples that are not apps
   - Linked behaviors (explanatory notebook)
   - Hover tools (explanatory notebook)
   - Jupyter notebook comms / interactors
