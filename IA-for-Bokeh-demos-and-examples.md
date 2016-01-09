@@ -40,6 +40,7 @@ My proposal is as follows:
   - Hover tools (explanatory notebook)
   - Jupyter notebook comms / interactors
   - JS callbacks (explanatory notebook)
+  - Others as appropriate
 
   Might make sense to have subdirectories here. 
 
