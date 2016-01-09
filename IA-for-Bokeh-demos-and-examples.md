@@ -9,7 +9,7 @@ My proposal is as follows:
     bokeh
        |
        +---tests
-       |      +---models         # dull, used for strict image diff tests / refguide
+       |      +---models         # dull, for strict image diff tests / refguide
        |      +---notebooks      # strict tests when/where feasible
        |
        +---examples
