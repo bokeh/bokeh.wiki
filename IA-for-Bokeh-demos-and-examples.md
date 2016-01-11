@@ -31,7 +31,7 @@ My proposal is as follows:
 
 * The `embed` contains examples of using `bokeh.embed` (what it is now, essentially)
 
-* The `interactions` directory contains examples that involve or highlight user interactions in some way:
+* The `interactions` directory will be renamed `interactive` and contains examples that involve or highlight user interactions in some way:
 
   - Bokeh in Jupyter notebooks at all
   - Widgets examples that are not apps
