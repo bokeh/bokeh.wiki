@@ -6,7 +6,7 @@ Procedures and methods:
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
 * [BEP 3: Charts Interface](https://github.com/bokeh/bokeh/wiki/BEP-3:-Charts-interface)
 * [BEP 4: Test Framework](https://github.com/bokeh/bokeh/wiki/BEP-4:-Test-Framework)
-* [BEP 5: Bokeh Server](https://github.com/bokeh/bokeh/wiki/BEP-5:-New-Document-API-and-document-driven-server)
+* [BEP 5: Bokeh Server](https://github.com/bokeh/bokeh/wiki/BEP-5:-Document-API-and-Bokeh-Server)
 * [BEP 6: Governance](https://github.com/bokeh/bokeh/wiki/BEP-6:-Project-Governance)
 
 Working documents:
