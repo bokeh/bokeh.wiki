@@ -1,0 +1,1 @@
+Some potential project ideas for GSOC 2016 applicants.
