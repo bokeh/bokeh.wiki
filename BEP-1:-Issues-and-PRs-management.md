@@ -36,7 +36,7 @@ The next classification is `reso`, which is one of five *mutually exclusive* res
 
 New `reso` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
-**All issues must be tagged with a resolution when they are closed. If issues are reopened the `resolution` tag should be removed until they are closed again.** 
+**All issues must be tagged with a resolution when they are closed. If issues are reopened the `reso` tag should be removed until they are closed again.** 
 
 ### Issue platform
 
