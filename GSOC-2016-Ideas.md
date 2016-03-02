@@ -57,6 +57,6 @@ Given such a `Transition` Model, BokehJS would smoothly interpolate the starting
 
 Bokeh currently uses [Hammer.js](http://hammerjs.github.io) to provide a basic level of support for tools and interactions on touch platforms. However there are still interaction on touch platforms that are missing or lacking in comparison to what is available on non-touch platforms. Identifying areas for improvement, implementing feature parity on touch platforms, and developing ways to automatically test for mobile/touch platforms are all valuable possible contributions.  *[Hard, CoffeeScript]*
 
-#### Additional Language Bindings
+#### Additional Language Bindings 
 
-Bokeh's architecture makes it possible to develop and and create Bokeh visualizations from any language that can create the appropriate JSON to drive BokehJS. The project itself maintains a Python language binding, and other community members have developed bindings for R, Scala, and Julia. If you would you like to extend this list to include other languages, we can help direct that effort. *[Hard, CoffeeScript + others]*
+*[Hard, CoffeeScript + others]* Bokeh's architecture makes it possible to develop and and create Bokeh visualizations from any language that can create the appropriate JSON to drive BokehJS. The project itself maintains a Python language binding, and other community members have developed bindings for R, Scala, and Julia. If you would you like to extend this list to include other languages, we can help direct that effort. 
