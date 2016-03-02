@@ -22,9 +22,9 @@ There are many potential areas of development briefly outlined in the [Bokeh Roa
 
 Built-in support for graph and tree visualizations is a long-standing feature request. There are two potential avenues (either or both of which could be pursued):
 
-* Adapt/Integrate with existing Python libraries, to make it easy for Bokeh to draw graph visualizations using existing Bokeh glyphs and capabilities. 
+* Adapt/Integrate with existing Python libraries, to make it easy for Bokeh to draw graph visualizations using existing Bokeh glyphs and capabilities.  *[Easy, Python]*
 
-* Develop graph/tree data structures that can be used and understood by BokehJS directly. This approach would be useful for all Bokeh language bindings. 
+* Develop graph/tree data structures that can be used and understood by BokehJS directly. This approach would be useful for all Bokeh language bindings.  *[Intermediate, Coffeescript, Python]*
 
 #### New High Level Chart Types
 
@@ -37,11 +37,11 @@ The high-level `bokeh.charts` API is intended to make it extremely easy to creat
 * Polar Plots
 * Treemaps
 
-There are many other possibilities. Implementing any particular new chart type is a fairly isolated, contained, and high level chunk of work. 
+There are many other possibilities. Implementing any particular new chart type is a fairly isolated, contained, and high level chunk of work. *[Easy to Intermediate, Python]*
 
 #### BokehJS API / Integrate with Common JS Frameworks
 
-Bokeh currently has "bindings" (at various levels of development) for Python, R, Scala, and Julia. All of these language bindings interact with BokehJS by creating the appropriate JSON to describe a visualization. While this could be done "by hand" in JavaScript, it would be tedious and difficult. To encourage teh use and adoption of BokehJS as a first-class library in its own right that would appeal to JavaScript developers directly, it would be beneficial to create a proper JavaScript API fro BokehJS. Additionally, if there are ways to ease integration with common JavaScript frameworks (React, Semantic UI, Ember, Angular, etc.) these could be explored. 
+Bokeh currently has "bindings" (at various levels of development) for Python, R, Scala, and Julia. All of these language bindings interact with BokehJS by creating the appropriate JSON to describe a visualization. While this could be done "by hand" in JavaScript, it would be tedious and difficult. To encourage teh use and adoption of BokehJS as a first-class library in its own right that would appeal to JavaScript developers directly, it would be beneficial to create a proper JavaScript API fro BokehJS. Additionally, if there are ways to ease integration with common JavaScript frameworks (React, Semantic UI, Ember, Angular, etc.) these could be explored. *[Intermediate, CoffeeScript, JavaScript]*
 
 #### Client-side Animations and Transitions
 
@@ -51,12 +51,12 @@ It would be useful to create a Bokeh model that could represent and drive animat
 * A final set of Bokeh property values
 * A transfer function and transition time interval
 
-Given such a `Transition` Model, BokehJS would smoothly interpolate the starting set of property values to the ending set, according to the transfer function and time interval. Implemented in such a way, animations and transitions could be specified from any Bokeh language binding. 
+Given such a `Transition` Model, BokehJS would smoothly interpolate the starting set of property values to the ending set, according to the transfer function and time interval. Implemented in such a way, animations and transitions could be specified from any Bokeh language binding. *[Intermediate, CoffeeScript, Python]*
 
 #### Improvements for Mobile / Touch Platforms
 
-Bokeh currently uses [Hammer.js](http://hammerjs.github.io) to provide a basic level of support for tools and interactions on touch platforms. However there are still interaction on touch platforms that are missing or lacking in comparison to what is available on non-touch platforms. Identifying areas for improvement, implementing feature parity on touch platforms, and developing ways to automatically test for mobile/touch platforms are all valuable possible contributions.  
+Bokeh currently uses [Hammer.js](http://hammerjs.github.io) to provide a basic level of support for tools and interactions on touch platforms. However there are still interaction on touch platforms that are missing or lacking in comparison to what is available on non-touch platforms. Identifying areas for improvement, implementing feature parity on touch platforms, and developing ways to automatically test for mobile/touch platforms are all valuable possible contributions.  *[Hard, CoffeeScript]*
 
 #### Additional Language Bindings
 
-Bokeh's architecture makes it possible to develop and and create Bokeh visualizations from any language that can create the appropriate JSON to drive BokehJS. The project itself maintains a Python language binding, and other community members have developed bindings for R, Scala, and Julia. If you would you like to extend this list to include other languages, we can help direct that effort. 
+Bokeh's architecture makes it possible to develop and and create Bokeh visualizations from any language that can create the appropriate JSON to drive BokehJS. The project itself maintains a Python language binding, and other community members have developed bindings for R, Scala, and Julia. If you would you like to extend this list to include other languages, we can help direct that effort. *[Hard, CoffeeScript + others]*
