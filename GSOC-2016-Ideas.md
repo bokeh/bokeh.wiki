@@ -19,7 +19,7 @@ The high-level `bokeh.charts` API is intended to make it extremely easy to creat
 * Polar Plots
 * Treemaps
 
-There are many other possibilities. Implementing each new chart is a fairly isolated and high level chunk of work. 
+There are many other possibilities. Implementing any particular new chart type is a fairly isolated, contained, and high level chunk of work. 
 
 #### BokehJS API / Integrate with Common JS Frameworks
 
