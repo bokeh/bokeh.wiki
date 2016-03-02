@@ -12,8 +12,7 @@ The best way to contact us is probably the [public mailing list](https://groups.
 ## Getting Started
 
 * Bokeh uses GitHub, and our issue and PR processes are outlined in [BEP 1](https://github.com/bokeh/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
-* The [main documentation site(http://bokeh.pydata.org/en/latest/) includes a [Developer Guide](http://bokeh.pydata.org/en/latest/docs/dev_guide.html) for helping to get started with working on Bokeh.
-
+* The [main documentation site](http://bokeh.pydata.org/en/latest/) includes a [Developer Guide](http://bokeh.pydata.org/en/latest/docs/dev_guide.html) for helping to get started with working on Bokeh.
 
 ## Project Ideas
 
