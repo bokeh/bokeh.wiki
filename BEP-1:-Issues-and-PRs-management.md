@@ -33,6 +33,7 @@ The next classification is `reso`, which is one of five *mutually exclusive* res
 * `reso: upstream`: resolution depends on actions of other 3rd projects
 * `reso: duplicate`: the issue has already been reported. (Link to original issue should be included)
 * `reso: completed`: successful and complete resolution
+* `reso: referred`: a general support question was referred to another forum for support
 
 New `reso` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
 
