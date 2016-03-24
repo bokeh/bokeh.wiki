@@ -28,7 +28,7 @@ Built-in support for graph and tree visualizations is a long-standing feature re
 
 #### New High Level Chart Types
 
-The high-level `bokeh.charts` API is intended to make it extremely easy to create standard chart types in just a line or two of code. It currently has a small variety of statistical charts such as `Histogram`, `HeatMap`, `Area`, 'Horizon', 'Bar', etc. We would like to increase the number of standard chart types supported. Ideas include:
+The high-level `bokeh.charts` API is intended to make it extremely easy to create standard chart types in just a line or two of code. It currently has a small variety of statistical charts such as `Histogram`, `HeatMap`, `Area`, `Horizon`, `Bar`, etc. We would like to increase the number of standard chart types supported. Ideas include:
 
 * Contour Plots
 * Quiver / Streamline Plots
