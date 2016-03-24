@@ -39,9 +39,9 @@ The high-level `bokeh.charts` API is intended to make it extremely easy to creat
 
 There are many other possibilities. Implementing any particular new chart type is a fairly isolated, contained, and high level chunk of work. *[Easy to Intermediate, Python]*
 
-#### BokehJS API / Integrate with Common JS Frameworks
+#### Integrate with Common JS Frameworks
 
-Bokeh currently has "bindings" (at various levels of development) for Python, R, Scala, and Julia. All of these language bindings interact with BokehJS by creating the appropriate JSON to describe a visualization. While this could be done "by hand" in JavaScript, it would be tedious and difficult. To encourage teh use and adoption of BokehJS as a first-class library in its own right that would appeal to JavaScript developers directly, it would be beneficial to create a proper JavaScript API fro BokehJS. Additionally, if there are ways to ease integration with common JavaScript frameworks (React, Semantic UI, Ember, Angular, etc.) these could be explored. *[Intermediate, CoffeeScript, JavaScript]*
+ To encourage the use and adoption of BokehJS as a first-class library in its own right that would appeal to JavaScript developers directly, it would be beneficial to create and demonstrate closer integrations (e.g. plugins, extensions, etc.) with common JavaScript frameworks (React, Semantic UI, Ember, Angular, etc.) so that BokehJS can be utilized more easily by JavaScript developers *[Intermediate, CoffeeScript, JavaScript]*
 
 #### Client-side Animations and Transitions
 
