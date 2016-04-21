@@ -22,7 +22,7 @@ Implementation is not very difficult. E.g. for webgl:
 
 * **Overriding WebGL usage**: WebGL is in principal enabled/disabled by the author of a visualization. However, a user may want to turn it on in case there are a lot of data points, or off, e.g. when the GL driver is causing a wrong visualization. (It is also a great feature to use during development of the webgl stuff, but that's hardly an argument to have this as a public feature.)
 * **Overriding level of detail**: following the same arguments (the person *writing* the visualization does not know on what hardware the plot will be visualized), the person viewing a plot may have legitimate reasons to control parameters related to level of detail.
-* **Provide an alternative initial view**: If parameters like axis ranges could be controlled this way, users could create links to plots that show a specific region of the data.
+* [SB] **Provide an alternative initial view**: If parameters like axis ranges could be controlled this way, users could create links to plots that show a specific region of the data.
 * **Enable additional tools**: a user could use this to enable additional tools. Though you can also argue that the person who writes the visualization should determine what tools are available to interact with the data in the best way.
 
 ### Issues
