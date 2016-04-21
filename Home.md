@@ -17,3 +17,4 @@ Working documents:
 * [Object selection](https://github.com/ContinuumIO/bokeh/wiki/Object-Selection)
 * [Code template](https://github.com/bokeh/bokeh/wiki/bokeh_template.py)
 * [Notes on Charts update](https://github.com/bokeh/bokeh/wiki/Bokeh-Days-Working-Document)
+* [Use of query string in url](https://github.com/bokeh/bokeh/wiki/Use-of-the-query-string-in-url-to-control-plot-properties)
