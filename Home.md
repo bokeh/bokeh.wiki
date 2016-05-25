@@ -1,9 +1,11 @@
 Welcome to the Bokeh wiki!
 
-Procedures and methods:
+Accepted Procedures and methods:
 * [BEP 0: Bokeh Enhancement Proposals](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals)
 * [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
+
+Proposed Procedures and methods:
 * [BEP 3: Charts Interface](https://github.com/bokeh/bokeh/wiki/BEP-3:-Charts-interface)
 * [BEP 4: Test Framework](https://github.com/bokeh/bokeh/wiki/BEP-4:-Test-Framework)
 * [BEP 5: Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/BEP-5:-Document-API-and-Bokeh-Server)
