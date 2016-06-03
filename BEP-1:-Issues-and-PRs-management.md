@@ -26,7 +26,7 @@ New `type` values will only be considered after discussion in a new BEP, and mus
 
 ### Issue resolutions
 
-The next classification is `reso`, which is one of five *mutually exclusive* resolution status values:
+The next classification is `reso`, which is one of several *mutually exclusive* resolution status values:
 
 * `reso: invalid`: the reported problem cannot be reproduced, or the requested feature or task is not appropriate 
 * `reso: wontfix`: determined to be a real issue, but for strong reasons the behaviour will not be changed
