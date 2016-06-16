@@ -134,6 +134,10 @@ There are some guidelines for assigning **Issues** with respect to milestones:
 
 We generally do not assign **PR**'s for review because everyone collaboratively participates in the review of all **PR**'s available at any given time. If a **PR** submitter would like to have input from particular team members, they should "ping" those individuals by referencing their GitHub username in the discussion, e.g `@janedoe`.
 
+Additionally, when merging `status: accepted` PRs, the following plain-label annotations may be added to the PR as appropriate, to help classify and make PRs searchable according to specific criteria:
+
+* `MIGRATION`: Changes or updates in this PR should be considered for inclusion in the Migration Guide of the next Release Notes.
+
 # Management
 
 ## Individual
@@ -142,4 +146,4 @@ Team members can label, assign, or change **Issue** milestones at any time. We b
 
 ## Group
 
-Real time interaction/discussion is the most efficient way to achieve concensus. Accordingly, we have weekly meetings, with recorded minutes, for discussing assignments and milestones or anything that benefits from group discussion. 
+Real time interaction/discussion is the most efficient way to achieve consensus. Accordingly, we have weekly meetings, with recorded minutes, for discussing assignments and milestones or anything that benefits from group discussion. 
