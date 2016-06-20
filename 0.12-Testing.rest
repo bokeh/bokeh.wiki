@@ -4,6 +4,7 @@
 * `examples/charts/server`_
 * `examples/compat`_
 * `examples/embed`_
+* `examples/howto`_
 * `examples/plotting/file`_
 * `examples/plotting/notebook`_
 * `examples/plotting/server`_
@@ -220,6 +221,41 @@ Fails
    WIP PR
 
 .. [#] sliders covered up, needs widget box?
+
+examples/howto
+==============
+
+* Hover callback.ipynb
+* Linked panning.ipynb
+* Range update callback.ipynb
+* ajax_source.py
+* charts/
+* layouts/ [#]_
+* notebook_comms/ [#]
+* prevent_user_zooming_or_panning_too_far.py
+* us_marriages_divorces/ [#]_
+
+
+Fails
+-----
+
+* interactive_bubble/ [*]_
+
+.. [#] layouts
+
+    title deprecations
+
+.. [#] notebook_comms
+
+    title deprecations (continuous updating)
+
+.. [#] us_marriages_divorces
+
+    title deprecations 
+
+.. [#] interactive/gapminder
+
+   JS errors
 
 examples/plotting/file
 ======================
