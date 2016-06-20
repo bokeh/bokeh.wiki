@@ -29,13 +29,13 @@ Works
 * simple_hdf5 [#]_
 * stocks [#]_
 * sliders.py 
+* surface3d [#]_
 * timeout.py [#]_
 
 Fails
 -----
 
 * crossfilter 
-* surface3d
 * weather [#]_
 
 .. [#] fourier_animated
@@ -66,6 +66,10 @@ Fails
     
     * `<pre>` box styling / scrollbars
     * title deprecation
+
+.. [#] surface3d
+
+    open PR to add
 
 .. [#] timeout
 
