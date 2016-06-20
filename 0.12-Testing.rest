@@ -223,27 +223,27 @@ Works
 * iris.py
 * jitter.py
 * legend.py [#]_
-* les_mis.py
+* les_mis.py [#]_
 * line_missing_data.py
 * line_select.py
-* linked_brushing.py
-* linked_panning.py
+* linked_brushing.py [#]_
+* linked_panning.py [#]_
 * logplot.py
 * lorenz.py
 * markers.py
 * periodic.py
 * properties_alpha.py
-* python_callback.py
-* rect.py
-* scatter_selection.py
-* slider.py
+* python_callback.py [#]_
+* rect.py [#]_
+* scatter_selection.py [#]_
+* slider.py [#]_
 * slider_callback_policy.py
-* stocks.py
+* stocks.py [#]_
 * tap.py
 * texas.py
 * twin_axis.py
 * unemployment.py
-* vector.py
+* vector.py [#]_
 
 .. [#] bollinger.py
 
@@ -304,6 +304,43 @@ Works
 .. [#] legend.py
 
     vplot deprecations 
+
+.. [#] les_mis
+
+    resize tool broken
+
+.. [#] linked_brushing
+
+    Layout has no children: ToolbarBox
+
+.. [#] linked_panning
+
+    Layout has no children: ToolbarBox
+
+.. [#] python_callback.py
+
+    vboxform, vbox deprecations
+
+.. [#] rect.py
+
+    vbox deprecations
+
+.. [#] scatter_selection.py
+
+    * Layout has no children: ToolbarBox
+    * make selection tool default active
+
+.. [#] slider.py
+
+    vboxform, box deprecations
+
+.. [#] stocks.py
+
+    vplot, titles deprecations
+
+.. [#] vector.py
+
+    vplot deprecations
 
 examples/plotting/notebook
 ==========================
