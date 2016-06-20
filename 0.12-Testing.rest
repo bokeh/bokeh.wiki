@@ -1,8 +1,16 @@
 
 * `examples/app`_
 * `examples/charts/file`_
-* `examples/charts/notebook`_
+* `examples/charts/server`_
 * `examples/compat`_
+* `examples/plotting/file`_
+* `examples/plotting/notebook`_
+* `examples/plotting/server`_
+* `examples/webgl`_
+
+General notes:
+
+* toolbar user-select annoying thing
 
 examples/app
 ============
@@ -88,6 +96,8 @@ Fails
 examples/charts/file
 ====================
 
+ALL examples work sufficiently. It would be good to move legends outside plot areas now.  Notes below
+
 Works
 -----
 * area.py [#]_
@@ -168,6 +178,11 @@ Works
 
     "bokeh.io.vplot was deprecated"
 
+examples/charts/server
+======================
+
+has to be tested on windows
+
 examples/compat
 ===============
 
@@ -175,3 +190,118 @@ ALL examples work sufficiently, but notes:
 
 * title deprecations
 * saying very ugly (dark grid lines especially)
+
+examples/plotting/file
+======================
+
+Works
+-----
+
+* airports_map.py
+* bollinger.py
+* box_annotation.py
+* boxplot.py
+* brewer.py
+* burtin.py
+* candlestick.py
+* categorical.py
+* choropleth.py
+* color_scatter.py
+* color_sliders.py*
+* custom_datetime_axis.py
+* dynamic_map.py
+* elements.py
+* geojson_points.py
+* glyphs.py
+* graphs.py
+* grid.py
+* histogram.py
+* hover.py
+* hover_glyph.py
+* image.py
+* image_rgba.py
+* iris.py
+* jitter.py
+* legend.py
+* les_mis.py
+* line_missing_data.py
+* line_select.py
+* linked_brushing.py
+* linked_panning.py
+* logplot.py
+* lorenz.py
+* markers.py
+* periodic.py
+* properties_alpha.py
+* python_callback.py
+* rect.py
+* scatter_selection.py
+* slider.py
+* slider_callback_policy.py
+* stocks.py
+* tap.py
+* texas.py
+* twin_axis.py
+* unemployment.py
+* vector.py
+
+
+examples/plotting/notebook
+==========================
+
+Works
+-----
+
+* color_scatterplot.ipynb
+* glyphs.ipynb
+
+
+examples/plotting/server
+========================
+
+Works
+-----
+
+* animated.py
+* fourier_animated.py [#]_
+* geojson_points.py [#]_
+* hover.py
+* line_animate.py
+* line_animate_widget.py [#]_
+* selection_histogram.py [#]_
+* timeout.py
+
+.. [#] fourier_animated.py
+
+    "bokeh.io.vplot was deprecated"
+
+.. [#] geojson_points.py
+
+    hideously ugly, flashing ranges
+
+.. [#] line_animate_widget.py
+
+    * buttons slightly extend under top of plot
+    * "bokeh.io.vplot was deprecated"
+
+.. [#] selection_histogram 
+
+    * vertical histogram on right extends too far down
+    * "bokeh.io.vplot was deprecated"
+
+examples/webgl
+==============
+
+Works
+-----
+
+* clustering.py [#]_
+* iris_blend.py
+* line10k
+* line_compare.py
+* marker_compare.py
+* scatter10k.py
+
+.. [#] clustering.py 
+
+    "bokeh.io.vplot was deprecated"
