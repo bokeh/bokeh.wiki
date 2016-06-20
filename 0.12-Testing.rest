@@ -3,6 +3,7 @@
 * `examples/charts/file`_
 * `examples/charts/server`_
 * `examples/compat`_
+* `examples/embed`_
 * `examples/plotting/file`_
 * `examples/plotting/notebook`_
 * `examples/plotting/server`_
@@ -190,6 +191,35 @@ ALL examples work sufficiently, but notes:
 
 * title deprecations
 * saying very ugly (dark grid lines especially)
+
+examples/embed
+==============
+
+Works
+-----
+
+* custom_server/
+* embed_multiple.py
+* embed_multiple_responsive.py
+* embed_responsive_width_height.py
+* simple/
+
+Fails
+-----
+
+* animated.py [#]_
+* spectrogram [#]_
+* widget.py [#]
+
+.. [#] animated.py 
+
+    model not found in session
+
+.. [#] spectrogram
+
+   WIP PR
+
+.. [#] sliders covered up, needs widget box?
 
 examples/plotting/file
 ======================
