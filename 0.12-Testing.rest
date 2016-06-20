@@ -198,31 +198,31 @@ Works
 -----
 
 * airports_map.py
-* bollinger.py
-* box_annotation.py
+* bollinger.py [#]_
+* box_annotation.py [#]_
 * boxplot.py
 * brewer.py
 * burtin.py
-* candlestick.py
-* categorical.py
+* candlestick.py [#]_
+* categorical.py [#]_
 * choropleth.py
 * color_scatter.py
-* color_sliders.py*
-* custom_datetime_axis.py
-* dynamic_map.py
-* elements.py
-* geojson_points.py
-* glyphs.py
-* graphs.py
-* grid.py
-* histogram.py
+* color_sliders.py [#]_
+* custom_datetime_axis.py [#]_
+* dynamic_map.py [#]_
+* elements.py [#]_
+* geojson_points.py [#]_
+* glyphs.py [#]_
+* graphs.py [#]_
+* grid.py [#]_
+* histogram.py [#]_
 * hover.py
 * hover_glyph.py
 * image.py
 * image_rgba.py
 * iris.py
 * jitter.py
-* legend.py
+* legend.py [#]_
 * les_mis.py
 * line_missing_data.py
 * line_select.py
@@ -245,6 +245,65 @@ Works
 * unemployment.py
 * vector.py
 
+.. [#] bollinger.py
+
+    titles deprecations
+
+.. [#] box_annotation.py
+
+    titles deprecations
+
+.. [#] candlestick.py
+
+    titles deprecations
+
+.. [#] categorical.py
+
+    * vplot deprecations
+    * resize tool is just broken
+
+.. [#] color_sliders.py
+
+    vform, vboxform deprecations
+
+.. [#] custom_datetime_axis.py
+
+    titles deprecations
+
+.. [#] dynamic_map.py
+
+    * title deprecations
+    * resize tool is just broken
+
+.. [#] elements.py
+
+    * title deprecations
+    * resize tool is just broken
+
+.. [#] geojson_points.py
+
+    "Glyph refers to nonexistent column name: x, y"
+
+.. [#] glyphs.py
+
+    * really ugly, make plots smaller, in grid
+    * vplot deprecations 
+
+.. [#] graphs.py
+
+    vplot deprecations 
+
+.. [#] grip.py
+
+    "Layout has no children: ToolbarBox"
+
+.. [#] histogram.py
+
+    vplot deprecations 
+
+.. [#] legend.py
+
+    vplot deprecations 
 
 examples/plotting/notebook
 ==========================
