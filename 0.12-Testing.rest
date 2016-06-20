@@ -104,12 +104,16 @@ Works
 * histogram_single.py
 * horizon.py
 * horizon_folds.py
-* hover_span.py
+* hover_span.py [#]_
 * iris_blend.py
 * iris_simple.py
 * line_multi.py [#]_
 * line_single.py
 * palettes.py [#]_
+* scatter_multi.py [#]_
+* stacked_bar.py
+* steps.py
+* timeseries.py [#]_
 
 .. [#] area.py
 
@@ -154,6 +158,15 @@ Works
 
     * "Layout has no children: ToolbarBox"
     * slightly slow to load
+
+.. [#] scatter_multi.py
+
+    * "'title_text_font_size' was deprecated "
+    * "bokeh.io.hplot was deprecated"
+
+.. [#] timeseries.py
+
+    "bokeh.io.vplot was deprecated"
 
 examples/compat
 ===============
