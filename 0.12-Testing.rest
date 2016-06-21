@@ -106,6 +106,8 @@ examples/charts/file
 
 ALL examples work sufficiently. It would be good to move legends outside plot areas now.  Notes below
 
+Bird: Why do only some dot charts have a line on them?
+
 Works
 -----
 * area.py [#]_
