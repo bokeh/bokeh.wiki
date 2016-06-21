@@ -250,6 +250,7 @@ Fails
 .. [#] layouts
 
     title deprecations
+    switch all text to lorem_ipsum  in words_and_plots
 
 .. [#] notebook_comms
 
