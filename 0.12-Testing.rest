@@ -13,6 +13,7 @@
 General notes:
 
 * toolbar user-select annoying thing
+* would be cool if crossfilter got an updating off canvas legend....
 
 examples/app
 ============
@@ -48,6 +49,7 @@ Fails
 
     title deprecation
     "Glyph refers to nonexistent column name: alpha"
+    title update broken - set title.text
 
 .. [#] ohlc 
 
