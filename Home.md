@@ -10,6 +10,7 @@ Proposed Procedures and methods:
 * [BEP 4: Test Framework](https://github.com/bokeh/bokeh/wiki/BEP-4:-Test-Framework)
 * [BEP 5: Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/BEP-5:-Document-API-and-Bokeh-Server)
 * [BEP 6: Project Governance](https://github.com/bokeh/bokeh/wiki/BEP-6:-Project-Governance)
+* [Bep 7: Code of Conduct](https://github.com/bokeh/bokeh/wiki/BEP-7:-Code-of-Conduct)
 
 Working documents:
 * [Remote Data Interface](https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface)
