@@ -20,9 +20,9 @@ Steps:
 
    Go to the script folder and run:
 
-   `./deploy.sh -d x.x.x[dev/rc][number]`
+   `./deploy.sh -d x.x.x[dev/rc][number] -p y.y.y[dev/rc][number]`
 
-   where `x.x.x` is the next version to release. The process is completely automated on TravisCI, so after 25 min. you will see the packages on [anaconda.org/bokeh](https://anaconda.org/bokeh/bokeh), the [rc docs](http://bokeh.pydata.org/en/dev) and the CDN updated with the release candidate JS and CSS files (for instance: http://cdn.pydata.org/bokeh/dev/bokeh-0.10.0rc1.min.js). 
+   where `x.x.x` is the next version to release and `y.y.y` is the previous released version. The process is completely automated on TravisCI, so after 25 min. you will see the packages on [anaconda.org/bokeh](https://anaconda.org/bokeh/bokeh), the [rc docs](http://bokeh.pydata.org/en/dev) and the CDN updated with the release candidate JS and CSS files (for instance: http://cdn.pydata.org/bokeh/dev/bokeh-0.10.0rc1.min.js). 
 
 2. Setup the environments using the the test_matrix.py located in the bokeh/script folder or use [this gist](https://gist.github.com/damianavila/39a590228c276f542b85) containing all the commands to test the installation phase of the matrix (and to setup the envs to use in the next testing phase: the examples).
 
