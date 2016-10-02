@@ -65,7 +65,7 @@ The last classification is `tag`. These are optional, *NON-mutually exclusive* c
 * `tag: models`
 * `tag: py3`
 * `tag: regression`
-* `tag: memory`
+* `tag: memory` - indicates a memory leak or excessive usage; preferably should be accompanied with a profiler report 
 * `tag: server`
 * `tag: starter`
 * `tag: tests`
