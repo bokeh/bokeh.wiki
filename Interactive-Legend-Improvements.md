@@ -16,7 +16,7 @@ If a glyph has a hover policy defined then a legend glyph should highlight anyti
 
 It should be possible to click a row in a legend and that row "de-emphasized", for instance changed to some kind of light "washed out" appearance. When this happens, the glyphs in the plot area could either be similarly de-emphasized, or made completely invisible, according to user preference. The visual policy for "de-emphasis" should be specified by another glyph policy (in the same manner as `selection_glyph`, `hover_glyph`, etc.) In case a "de-emphasis" glyph policy is not provided, it should default to be the same as the `nonselection_glyph`)
 
-This should be configurable, in case a user does not want glyphs to be able to be de-emphasized or hidden. 
+This should be configurable, in case a user does not want glyphs to be able to be de-emphasized or hidden. It should also be configurable as to which rows start out de-emphasized, if any. 
 
 **Question:** What is a better name than `deemphasis_glyph`? 
 
