@@ -13,6 +13,7 @@ Proposed Procedures and methods:
 * [BEP 7: Code of Conduct](https://github.com/bokeh/bokeh/wiki/BEP-7:-Code-of-Conduct)
 
 Working documents:
+* [Interactive Legend Improvements](https://github.com/ContinuumIO/bokeh/wiki/Interactive-Legend-Improvements)
 * [Remote Data Interface](https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface)
 * [Selection Architecture](https://github.com/ContinuumIO/bokeh/wiki/Selection-Architecture)
 * [Notes ggplot](https://github.com/ContinuumIO/bokeh/wiki/Notes-ggplot)
