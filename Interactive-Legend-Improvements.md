@@ -31,3 +31,7 @@ Right now specifying a `GlyphRenderer` in a `LegendItem` results in a faithful v
 ## Representative Point Control
 
 Right now the "representative point" is not exposed to users. It could be useful to allow users to specify this, either explicitly, or by providing a JS function to compute it. 
+
+## Callbacks
+
+Several of the above interactions might be appropriate places to allow `CustomJS` callbacks. 
