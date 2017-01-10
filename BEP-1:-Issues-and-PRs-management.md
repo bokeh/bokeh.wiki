@@ -39,6 +39,12 @@ New `reso` values will only be considered after discussion in a new BEP, and mus
 
 **All issues must be tagged with a resolution when they are closed. If issues are reopened the `reso` tag should be removed until they are closed again.** 
 
+### Issue priority
+
+All issues are assumed normal priority and don't have to be labeled explicitly. If there is a necessity to bring more attention to an issue, use one of the following:
+
+* `priority: critical`: action on an issue must be taken as soon as possible by the assignee. There must be at least one developer assigned to such issue at the time of setting this level of priority.
+
 ### Issue platform
 
 Another classification is `plat`. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to note a platform or browser specific dependency. These are the current `plat` values:
