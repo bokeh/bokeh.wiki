@@ -28,7 +28,7 @@ Here is a list of the events that may be of interest to users. The following sug
 | keypress    | char pressed                                                       |
 | drag motion | start pos (x,y), end pos (x,y), start data coords, end data coords |
 
-## Tool events
+### Tool events
 
 |   Tool Event | Possible payload                         |
 |-------------:|------------------------------------------|
@@ -39,6 +39,7 @@ Here is a list of the events that may be of interest to users. The following sug
 | pan          | (dx,dy), delta in data coords.           |
 | reset        | [no payload]                             |
 | crosshair    | (x,y), (data x, data y)                  |
+
 
 ## Relevant links:
 
