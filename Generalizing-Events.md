@@ -37,7 +37,7 @@ Here is a list of the events that may be of interest to users. The following sug
 | x_range      | (data x-start, data x-end)               |
 | y_range      | (data y-start, data y-end)               |
 | pan          | (dx,dy), delta in data coords.           |
-| reset        | (no payload)                             |
+| reset        | [no payload]                             |
 | crosshair    | (x,y), (data x, data y)                  |
 
 ## Relevant links:
