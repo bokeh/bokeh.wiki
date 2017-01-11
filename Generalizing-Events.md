@@ -19,6 +19,27 @@ This page discuss proposed improvements to how bokeh handles various types of ev
 
 Here is a list of the events that may be of interest to users. The following suggestions are (roughly) ordered by how useful they might be to users.
 
+### UI events
+
+|    UI Event | Possible payload                                                   |
+|------------:|--------------------------------------------------------------------|
+| click/tap   | xpos, ypos, data coordinates                                       |
+| doubleclick | xpos, ypos, data coordinates                                       |
+| keypress    | char pressed                                                       |
+| drag motion | start pos (x,y), end pos (x,y), start data coords, end data coords |
+
+## Tool events
+
+|   Tool Event | Possible payload                         |
+|-------------:|------------------------------------------|
+| boxselect    | (x1,y1,x2,y2), selection indices         |
+| lasso select | [(x1,y1),(x2,y2),...], selection indices |
+| x_range      | (data x-start, data x-end)               |
+| y_range      | (data y-start, data y-end)               |
+| pan          | (dx,dy), delta in data coords.           |
+| reset        | (no payload)                             |
+| crosshair    | (x,y), (data x, data y)                  |
+
 ## Relevant links:
 
 [PR 5276](https://github.com/bokeh/bokeh/pull/5276) (closed) - Offers similar functionality but is not unified in the same way as the current proposal. 
