@@ -17,7 +17,7 @@ This page discuss proposed improvements to how bokeh handles various types of ev
 
 ## Proposed events:
 
-Here is a list of the events that may be of interest to users. [To be completed]
+Here is a list of the events that may be of interest to users. The following suggestions are (roughly) ordered by how useful they might be to users.
 
 ## Relevant links:
 
