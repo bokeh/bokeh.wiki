@@ -40,6 +40,12 @@ Here is a list of the events that may be of interest to users. The following sug
 | reset        | [no payload]                             |
 | crosshair    | (x,y), (data x, data y)                  |
 
+### Low level events
+
+| Low level events | Possible payload                         |
+|-----------------:|------------------------------------------|
+| mouse down       | xpos, ypos, data coordinates             |
+| mouse up         | [(x1,y1),(x2,y2),...], selection indices |
 
 ## Relevant links:
 
