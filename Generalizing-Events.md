@@ -26,7 +26,10 @@ Here is a list of the events that may be of interest to users. The following sug
 | click/tap   | xpos, ypos, data coordinates                                       |
 | doubleclick | xpos, ypos, data coordinates                                       |
 | keypress    | char pressed                                                       |
+| key up      | char pressed                                                       |
+| key down    | char pressed                                                       |
 | drag motion | start pos (x,y), end pos (x,y), start data coords, end data coords |
+| mousewheel  | wheel delta, wheel delta x, wheel delta y                          |
 
 ### Tool events
 
