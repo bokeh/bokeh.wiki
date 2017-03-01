@@ -12,7 +12,7 @@ This page discuss proposed improvements to how bokeh handles various types of ev
 ## Open questions:
 
 1. What types of events should be available? Some examples of interest - click, double click, mouse position, selection events. You can imagine low level events such as mouse down or more sophisticated events such as drag & drop events.
-2. What payloads should be associated with these events? For instance, the mouse position can have an x,y position but also a position in data space. This maybe have more than 2 coordinates e.g when using twin axes.
+2. What payloads should be associated with these events? For instance, the mouse position can have an x,y position but also a position in data space. This could have more than 2 coordinates e.g. when using twin axes.
 3. Where does this layer belong? At the level of the Document or something more granular?
 
 ## Proposed events:
@@ -52,4 +52,4 @@ Here is a list of the events that may be of interest to users. The following sug
 
 ## Relevant links:
 
-[PR 5276](https://github.com/bokeh/bokeh/pull/5276) (closed) - Offers similar functionality but is not unified in the same way as the current proposal. 
+[PR 5276](https://github.com/bokeh/bokeh/pull/5276) (closed) - Offers similar functionality but is not unified in the same way as the current proposal [PR 5491](https://github.com/bokeh/bokeh/pull/5941). 
