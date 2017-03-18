@@ -12,7 +12,7 @@ Proposed Procedures and methods:
 * [BEP 7: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-7:-Community-Code)
 
 Working documents:
-* [Charts Interface](https://github.com/bokeh/bokeh/wiki/BEP-3:-Charts-interface)
+* [Charts Interface](https://github.com/bokeh/bokeh/wiki/Working-Document:-Charts-interface)
 * [Interactive Legend Improvements](https://github.com/ContinuumIO/bokeh/wiki/Interactive-Legend-Improvements)
 * [Remote Data Interface](https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface)
 * [Selection Architecture](https://github.com/ContinuumIO/bokeh/wiki/Selection-Architecture)
