@@ -20,7 +20,7 @@ your back.
 The Bokeh community has been fantastic since the project's start. A one-line summary 
 of this CoC is simply a reflection of the community values already evident in practice:
 
-    Please be always kind and courteous. There's never a need to be mean or rude or disrespectful. 
+> Please be always kind and courteous. There's never a need to be mean or rude or disrespectful. 
 
 ## The Longer Version
 
