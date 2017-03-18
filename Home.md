@@ -7,7 +7,6 @@ Accepted Procedures and methods:
 
 Proposed Procedures and methods:
 * [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
-* [BEP 6: Project Governance](https://github.com/bokeh/bokeh/wiki/BEP-6:-Project-Governance)
 
 Working documents:
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
