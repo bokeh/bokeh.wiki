@@ -6,7 +6,7 @@ the respectful environment that has already afforded [so many valuable  contribu
 or a newcomer, we care about making this community a safe place for you and we've got 
 your back.
 
-|BEP 7 | Code of Conduct |
+|BEP 3 | Code of Conduct |
 |------|---------------------------|
 |Authors| Maggie Mari|
 |Status| WIP |
