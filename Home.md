@@ -6,8 +6,8 @@ Accepted Procedures and methods:
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
 
 Proposed Procedures and methods:
+* [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
 * [BEP 6: Project Governance](https://github.com/bokeh/bokeh/wiki/BEP-6:-Project-Governance)
-* [BEP 7: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-7:-Community-Code)
 
 Working documents:
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
