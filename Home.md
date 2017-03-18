@@ -6,11 +6,11 @@ Accepted Procedures and methods:
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
 
 Proposed Procedures and methods:
-* [BEP 5: Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/BEP-5:-Document-API-and-Bokeh-Server)
 * [BEP 6: Project Governance](https://github.com/bokeh/bokeh/wiki/BEP-6:-Project-Governance)
 * [BEP 7: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-7:-Community-Code)
 
 Working documents:
+* [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
 * [Charts Interface](https://github.com/bokeh/bokeh/wiki/Working-Document:-Charts-interface)
 * [Interactive Legend Improvements](https://github.com/ContinuumIO/bokeh/wiki/Interactive-Legend-Improvements)
 * [Remote Data Interface](https://github.com/ContinuumIO/bokeh/wiki/Remote-Data-Interface)
