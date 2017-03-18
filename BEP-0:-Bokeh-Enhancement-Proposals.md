@@ -11,7 +11,6 @@ BEPs live on the GitHub wiki for the Bokeh project (i.e., right here). All BEPs 
 |Authors| Bryan Van de Ven|
 |Status| Implemented |
 |Discussion| https://github.com/bokeh/bokeh/issues/1498 |
-|Implementation| |
 
 Pronunciation
 -------------
