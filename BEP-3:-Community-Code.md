@@ -90,7 +90,7 @@ further defined and clarified by project maintainers.
 ### Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by contacting the project team at (*email address TBD*). All
+reported by contacting the project team at bokeh-conduct@numfocus.org. All
 complaints will be reviewed and investigated and any appropriate measures
 will be taken. The project team commits to maintaining confidentiality 
 with regard to the reporter of an incident. Further details of specific 
