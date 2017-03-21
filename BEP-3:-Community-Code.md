@@ -28,7 +28,9 @@ here.
 
 ### Our Pledge
 
-In the interest of fostering an open and welcoming environment, we as
+We pledge to take responsibility for our own actions. If someone has been harmed 
+or offended, we will listen carefully and respectfully, and work to right the 
+wrong. In the interest of fostering an open and welcoming environment, we as
 contributors and maintainers pledge to making participation in our project and
 our community a harassment-free experience for everyone, regardless of age, body
 size, disability, ethnicity, gender identity and expression, level of experience,
@@ -63,9 +65,12 @@ advances
 
 ### Our Responsibilities
 
-Project maintainers are responsible for clarifying the standards of acceptable
-behavior and are expected to take appropriate and fair corrective action in
-response to any instances of unacceptable behavior.
+Project maintainers are responsible for clarifying the standards of acceptable 
+behavior and are expected to take appropriate and fair corrective action in 
+response to any instances of unacceptable behavior. Maintainers will seek input 
+from all parties following any reports in order to make final determinations, 
+and will encourage relevant individuals to right any harms committed to the 
+extent possible.
 
 Project maintainers have the right and responsibility to remove, edit, or
 reject comments, commits, code, wiki edits, issues, and other contributions
