@@ -4,9 +4,9 @@ Accepted Procedures and methods:
 * [BEP 0: Bokeh Enhancement Proposals](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals)
 * [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
+* [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
 
 Proposed Procedures and methods:
-* [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
 
 Working documents:
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
