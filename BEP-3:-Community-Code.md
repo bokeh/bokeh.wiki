@@ -9,7 +9,7 @@ your back.
 |BEP 3 | Code of Conduct |
 |------|---------------------------|
 |Authors| Maggie Mari, Bryan Van de Ven, Sarah Bird|
-|Status| WIP |
+|Status| Implemented |
 |Discussion| https://github.com/bokeh/bokeh/issues/4854 |
 
 # Contributor Code of Conduct
