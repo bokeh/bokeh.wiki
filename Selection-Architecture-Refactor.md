@@ -1,0 +1,1 @@
+The current selection architecture is based on a "plain dict" to represent selections. This has a number of drawbacks and complications. 
