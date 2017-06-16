@@ -1,3 +1,5 @@
+### Outline
+
 Proposed is a ``GraphRenderer`` class which, similarly to ``TileRenderer`` would be a graph-specific renderer that
 reconcile a graph-specific GraphDataSource (containing two sub-CDS) and some Glyphs in order to render the network. The below is a potential class structure of a GraphRenderer:
 
@@ -38,7 +40,7 @@ GraphDataSource
 
 Potential add_renderer implementation:
 
-# I'm not 100% convinced about this function signature:
+I'm not 100% convinced about this function signature:
 
 def Plot.add_graph(self, GraphDataSource, LayoutProvider):
   renderer = GraphRenderer(source = GraphDataSource,
@@ -48,7 +50,7 @@ def Plot.add_graph(self, GraphDataSource, LayoutProvider):
   self.renderers.append(renderer)
   return renderer
 
-Usage:
+### Usage:
 
 graph_source = GraphDataSource.from_networkx(G) # fills graph/edge index/start/end columns with graph data
 graph_renderer = plot.add_graph(graph_source)
