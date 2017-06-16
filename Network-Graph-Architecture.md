@@ -1,14 +1,15 @@
 Proposed is a ``GraphRenderer`` class which, similarly to ``TileRenderer`` would be a graph-specific renderer that
-reconcile a graph-specific DataSource (two sources, in this case) and some Glyphs in order to render the network. The below is a potential class structure of a GraphRenderer:
+reconcile a graph-specific GraphDataSource (containing two sub-CDS) and some Glyphs in order to render the network. The below is a potential class structure of a GraphRenderer:
 
 GraphRenderer (Renderer)
-  - NodeSource (ColumnDataSource):
-    * index (explicit index for graph nodes): []
-    * user-defined columnar meta-data for marker drawing, hovering, etc: []
-  - EdgeSource (ColumnDataSource):
-    * start (index of source node): []
-    * end (index of end node): []
-    * user-defined columnar meta-data for line drawing, hovering, etc: []
+  - GraphDataSource
+    - NodeSource (ColumnDataSource):
+      * index (explicit index for graph nodes): []
+      * user-defined columnar meta-data for marker drawing, hovering, etc: []
+    - EdgeSource (ColumnDataSource):
+      * start (index of source node): []
+      * end (index of end node): []
+      * user-defined columnar meta-data for line drawing, hovering, etc: []
   - LayoutProvider (Model):
     * Base class to generate graph layouts
     * BokehJS model must implement `get_node_locations` and `get_edge_locations` methods (or similar standard interface to layout the graphs/edges in cartesian space)
