@@ -52,8 +52,8 @@ def Plot.add_graph(self, GraphDataSource, LayoutProvider):
 
 ### Usage:
 
-graph_source = GraphDataSource.from_networkx(G) # fills graph/edge index/start/end columns with graph data
-graph_renderer = plot.add_graph(graph_source)
-graph_renderer.source.nodes.data["fill_color_a"] = ['red', 'green', 'blue']
-graph_renderer.nodes.fill_color = "fill_color_a"
-graph_renderer.edges.line_width = 5
+    graph_source = GraphDataSource.from_networkx(G) # fills graph/edge index/start/end columns with graph data
+    graph_renderer = plot.add_graph(graph_source)
+    graph_renderer.source.nodes.data["fill_color_a"] = ['red', 'green', 'blue']
+    graph_renderer.nodes.fill_color = "fill_color_a"
+    graph_renderer.edges.line_width = 5
