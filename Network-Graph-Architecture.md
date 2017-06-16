@@ -11,7 +11,7 @@ GraphRenderer (Renderer)
     * user-defined columnar meta-data for line drawing, hovering, etc: []
   - LayoutProvider (Model):
     * Base class to generate graph layouts
-    * BokehJS model must implement `get_node_locations` and `get_edge_locations` methods (or similar)
+    * BokehJS model must implement `get_node_locations` and `get_edge_locations` methods (or similar standard interface to layout the graphs/edges in cartesian space)
   - Marker (Glyph):
     * attrs will be matched against NodeSource data
   - MulitLine (Glyph):
