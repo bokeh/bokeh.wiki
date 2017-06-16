@@ -27,3 +27,31 @@ StaticLayoutProvider (LayoutProvider):
   * potentially implement ``from_networkx`` classmethod
 
 One benefit of having the coordinates stored on this model is that it'd be possible to modify the layout without changing the network structure, in order to render only part of the network or relayout the coordinates.
+
+GraphDataSource:
+
+Composed of two sub-ColumnDataSources with some default columns (but initially empty).
+
+GraphDataSource
+  - node_source = ColumnDataSource(data=dict(index=[]))
+  - edge_source = ColumnDataSource(data=dict(start=[], end=[]))
+
+Potential add_renderer implementation:
+
+# I'm not 100% convinced about this function signature:
+
+def Plot.add_graph(self, GraphDataSource, LayoutProvider):
+  renderer = GraphRenderer(source = GraphDataSource,
+                           layout_provider = LayoutProvider, # could make default
+                           nodes = Marker(x='node_start', y='node_end') # default x/y
+                           edges = MultiLine(xs='edge_start', ys='edge_end')) # default xs/ys
+  self.renderers.append(renderer)
+  return renderer
+
+Usage:
+
+graph_source = GraphDataSource.from_networkx(G) # fills graph/edge index/start/end columns with graph data
+graph_renderer = plot.add_graph(graph_source)
+graph_renderer.source.nodes.data["fill_color_a"] = ['red', 'green', 'blue']
+graph_renderer.nodes.fill_color = "fill_color_a"
+graph_renderer.edges.line_width = 5
