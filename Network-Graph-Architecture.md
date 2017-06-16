@@ -57,3 +57,8 @@ I'm not 100% convinced about this function signature:
     graph_renderer.source.nodes.data["fill_color_a"] = ['red', 'green', 'blue']
     graph_renderer.nodes.fill_color = "fill_color_a"
     graph_renderer.edges.line_width = 5
+
+Alternatively, a user could swap the entire ``node`` or ``edge`` glyph with another, but would have to make sure that the coordinate properties align with the data source. i.e.:
+
+    marker = Marker(fill_color="red", size=10, x="edge_start", y="edge_end")
+    graph_renderer.nodes = marker
