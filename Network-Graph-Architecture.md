@@ -1,7 +1,7 @@
-### Outline
+### Organization
 
 Proposed is a ``GraphRenderer`` class which, similarly to ``TileRenderer`` would be a graph-specific renderer that
-reconcile a graph-specific GraphDataSource (containing two sub-CDS) and some Glyphs in order to render the network. The below is a potential class structure of a GraphRenderer:
+reconciles a graph-specific GraphDataSource (containing two sub-CDS) and some Glyphs in order to render the network. The below is a potential class structure of a GraphRenderer:
 
 GraphRenderer (Renderer)
   - GraphDataSource
@@ -42,13 +42,13 @@ Potential add_renderer implementation:
 
 I'm not 100% convinced about this function signature:
 
-def Plot.add_graph(self, GraphDataSource, LayoutProvider):
-  renderer = GraphRenderer(source = GraphDataSource,
-                           layout_provider = LayoutProvider, # could make default
-                           nodes = Marker(x='node_start', y='node_end') # default x/y
-                           edges = MultiLine(xs='edge_start', ys='edge_end')) # default xs/ys
-  self.renderers.append(renderer)
-  return renderer
+    def Plot.add_graph(self, GraphDataSource, LayoutProvider):    
+      renderer = GraphRenderer(source = GraphDataSource,
+                               layout_provider = LayoutProvider, # could make default
+                               nodes = Marker(x='node_start', y='node_end') # default x/y
+                               edges = MultiLine(xs='edge_start', ys='edge_end')) # default xs/ys
+      self.renderers.append(renderer)
+      return renderer
 
 ### Usage:
 
