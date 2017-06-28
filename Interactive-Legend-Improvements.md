@@ -4,6 +4,10 @@ This document tries to capture many potential legend improvements that we might 
 
 The ability to drag the legend to a new position. Presumably this would only apply to legends inside the central "plot area" and not to legends in layouts around the perimeter. 
 
+## Scale-able
+
+The ability to scale or format a legend via multiple rows/ columns or a scrollable legend area similair to that of a long multiselect widget would be more capable of handling large amounts of legend glyphs (#3880)
+
 ## Inspectable
 
 A user might want to move a legend by dragging for the purpose of placing it in a visually optimal location. But to make this persistent, the actual code that generates the legend needs to be configured with that new location. A legend should have some way to report its current location in a way that could be fed back into the code so that that location is reproduced exactly. 
