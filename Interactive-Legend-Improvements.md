@@ -19,6 +19,8 @@ It should be possible to click a row in a legend and that row "de-emphasized", f
 This should be configurable, in case a user does not want glyphs to be able to be de-emphasized or hidden. It should also be configurable as to which rows of the legend start out initially de-emphasized, if any. 
 
 **Question:** What is a better name than `deemphasis_glyph`? 
+    belittle_glyph?
+    demote_glyph/ promote_glyph as a way of providing emphasis and de-emphasis
 
 **Question:** What is the right thing to do with respect to selections and inspections when glyphs are invisible or de-emphasized? Should they be turned off unconditionally?
 
