@@ -73,3 +73,5 @@ JupyterLab users to install the custom labextension
 The above should work for standalone static documents. There'll have to be
 some follow-on work to support server documents (related to opening and
 maintaining websocket connections and etc.)
+
+Here's a link to the parent GitHub issue: https://github.com/bokeh/bokeh/issues/6700
