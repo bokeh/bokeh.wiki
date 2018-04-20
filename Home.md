@@ -16,4 +16,3 @@ Working documents:
 * [GIS integration](https://github.com/ContinuumIO/bokeh/wiki/GIS-integrations-and-tools)
 * [Object selection](https://github.com/ContinuumIO/bokeh/wiki/Object-Selection)
 * [Use of query string in url](https://github.com/bokeh/bokeh/wiki/Use-of-the-query-string-in-url-to-control-plot-properties)
-* [Network Graph Architecture](https://github.com/bokeh/bokeh/wiki/Network-Graph-Architecture)
