@@ -1,4 +1,4 @@
-```
+```js
 require("./ts-node").register({project: "./gulp/tsconfig.json"});
 
 const paths = require("./gulp/paths");
