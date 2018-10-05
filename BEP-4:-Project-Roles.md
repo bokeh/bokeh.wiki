@@ -43,7 +43,7 @@ The Development Team is represented in the GitHub team **@bokeh/dev**. Due to th
 
 The minimum criteria for joining **@bokeh/dev** is acceptance of two non-trival pull requests to a Bokeh project. Anyone meeting this threshold who also agrees to join, may be added to **@bokeh/dev**  by any member of the core team, without discussion. Generally a core team members will try to extend an invitations when new contributors first become active, however users may also self-nominate themselves to any core team member. 
 
-Any member of **@bokeh/dev** may request that they be removed, at any time, at which point they will be removed by a core team member at the first opportunity. Additionally, if a user is inactive (defined as no submitted PRs) for more than one year, they may be removed by any member of the core team, without discussion. 
+Any member of **@bokeh/dev** may request that they be removed, at any time, at which point they will be removed by a core team member at the first opportunity. Additionally, if a user is inactive (defined as no submitted PRs or discussion participation) for more than one year, they may be removed by any member of the core team, without discussion. 
 
 ## Maintainers
 
