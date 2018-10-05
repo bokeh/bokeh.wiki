@@ -1,4 +1,4 @@
-|BEP 2| Issues and PRs management.|
+|BEP 2| Issues and PRs management|
 |------|---------------------------|
 |Authors| Damián Avila, Bryan Van de Ven |
 |Status| Implemented |
