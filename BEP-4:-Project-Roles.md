@@ -53,7 +53,7 @@ Membership is decided by agreement of the core team.
 
 If a Maintainer leaves the Development Team, the will also be removed from the `MAINTAINERS` file. A Maintainer may also request to step down at any time. 
 
-Any changes to the MAINTAINERS file should occur in a dedicated Pull Request that includes any relevant discussion or information. 
+Any changes to the `MAINTAINERS` file should occur in a dedicated Pull Request that includes any relevant discussion or information. 
 
 # Revisions
 
