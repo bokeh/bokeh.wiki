@@ -2,7 +2,7 @@
 |------|---------------------------|
 |Authors| Bryan Van de Ven |
 |Status| Draft |
-|Discussion|  |
+|Discussion| https://github.com/bokeh/bokeh/issues/8308 |
 
 This document serves to define various roles within the Bokeh project.
 
