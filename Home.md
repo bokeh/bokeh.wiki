@@ -8,6 +8,8 @@ Accepted Procedures and methods:
 
 Proposed Procedures and methods:
 
+* [BEP 4: Project Roles](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles)
+
 Working documents:
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
 * [Interactive Legend Improvements](https://github.com/ContinuumIO/bokeh/wiki/Interactive-Legend-Improvements)
