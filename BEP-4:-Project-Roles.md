@@ -1,4 +1,4 @@
-|BEP 4| Project Roles.|
+|BEP 4| Project Roles|
 |------|---------------------------|
 |Authors| Bryan Van de Ven |
 |Status| Draft |
