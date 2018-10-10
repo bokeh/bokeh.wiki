@@ -1,7 +1,7 @@
 |BEP 4| Project Roles|
 |------|---------------------------|
 |Authors| Bryan Van de Ven |
-|Status| Draft |
+|Status| Implemented |
 |Discussion| https://github.com/bokeh/bokeh/issues/8308 |
 
 This document serves to define various roles within the Bokeh project.
