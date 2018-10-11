@@ -5,10 +5,9 @@ Accepted Procedures and methods:
 * [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
 * [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
+* [BEP 4: Project Roles](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles)
 
 Proposed Procedures and methods:
-
-* [BEP 4: Project Roles](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles)
 
 Working documents:
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
