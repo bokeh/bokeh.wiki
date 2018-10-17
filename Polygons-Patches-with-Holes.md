@@ -292,6 +292,8 @@ In geoJSON each array of holes is relative to a `Polygon` *not a `MultiPolygon`*
 
 <img width="400" alt="screen shot 2018-10-16 at 1 20 16 pm" src="https://user-images.githubusercontent.com/4806877/47034777-462bed80-d146-11e8-98df-8254c1ba4e9b.png">
 
+
+### Column of Holes
 So the first thought is that we could allow the passing a list of holes for each row:
 
 | xs | ys | hole_x | hole_y | color |
@@ -321,6 +323,7 @@ var patchData = plot.patches(
 Bokeh.Plotting.show(plot,document.currentScript.parentElement);
 ```
 
+### Indexed Holes
 Another option would be to have a ColumnData for `hole_xs`, and `hole_ys` indexed by the row of `Patches`. This has the benefit of being less sparse, but the downside of being less tightly tied to the data, so that if the `Patches` get sorted or filtered, the hole_xs and hole_ys may no longer align.
 
 | xs | ys | color |
@@ -370,7 +373,7 @@ hole_xs = [[1.5, 1.5, 2]]
 hole_ys = [[1.5, 2, 1.5]]
 ```
 
-## New Glyph 
+### New Glyph 
 The new glyph would implement nesting in the same manner as geoJSON does, with the holes on each polygon part. Notice that this is more annoying the write the data sources like this, but the user interface is cleaner. So this mechanism expects users to be loading data rather than writing their own. 
 
 ```javascript
