@@ -26,7 +26,7 @@ This new minor version will be the final Bokeh version that supports Python 2. *
 
 ### New Major Version
 
-Shortly after the release for "LTS for Python 2", the next release will be a new major version that removes all code specific to Python 2 (e.g. use of the `six` compatibility library), and sets Python>=3.4 as the minimum supported Python version. For example, if the LTS for Python 2 is version 1.8, then Bokeh version 2.0 will be made at this time.  
+Shortly after the release for "LTS for Python 2", the next release will be a new major version that removes all code specific to Python 2 (e.g. use of the `six` compatibility library), and sets Python>=3.5 as the minimum supported Python version. For example, if the LTS for Python 2 is version 1.8, then Bokeh version 2.0 will be made at this time.  
 
 As appropriate, other large or incompatible changes may also be made coincident with this release, to take advantage of the bump in major number. 
 
