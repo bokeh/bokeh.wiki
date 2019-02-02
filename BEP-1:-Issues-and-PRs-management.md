@@ -30,7 +30,7 @@ The next classification is `reso`, which is one of several *mutually exclusive* 
 
 * `reso: invalid`: the reported problem cannot be reproduced, or the requested feature or task is not appropriate 
 * `reso: wontfix`: determined to be a real issue, but for strong reasons the behaviour will not be changed
-* `reso: upstream`: resolution depends on actions of other 3rd projects
+* `reso: upstream`: resolution depends on actions of other 3rd party projects
 * `reso: duplicate`: the issue has already been reported. (Link to original issue should be included)
 * `reso: completed`: successful and complete resolution
 * `reso: referred`: a general support question was referred to another forum for support
