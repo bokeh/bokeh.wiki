@@ -30,7 +30,7 @@ Steps:
 
    `BOKEH_BROWSER=firefox python interactive_tester.py -l plotting-file`
 
-   In this case we test, with firefox, the `examoples/plotting/file` directory. 
+   In this case we test, with firefox, the `examples/plotting/file` directory. 
 
    You can also pass the browser option, for instance:`--notebook-options="--browser=firefox"`.
   
