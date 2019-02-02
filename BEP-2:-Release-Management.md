@@ -12,7 +12,7 @@ We have a two-stage release process, the first one is a full-testing check-list:
 
 This is mainly a testing check-list where we test the generation, upload, download, installation and function of a dev build which would be essentially our base to generated the tagged release point. 
 
-We cannot add new enhancement after this dev build is uploaded but we can add documentation and tests, and obviously, we also have to fix the bugs raised in this testing period of time. 
+We cannot add new enhancements after this dev build is uploaded but we can add documentation and tests, and obviously, we also have to fix the bugs raised in this testing period of time. 
 
 Steps:
 
