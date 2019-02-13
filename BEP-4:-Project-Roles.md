@@ -25,13 +25,14 @@ The current Core Team comprises:
 * [Sarah Bird](https://github.com/orgs/bokeh/people/birdsarah)
 * [Luke Canavan](https://github.com/orgs/bokeh/people/canavandl)
 * [Mateusz Paprocki](https://github.com/orgs/bokeh/people/mattpap)
+* [Philipp Rudiger](https://github.com/philippjfr)
 * [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
 
 Additionally, the service account `bokeh-integrations` which is used to allow external services to integrate with the Bokeh GitHub organization, is a permanent member of **@bokeh/core**. 
 
 Any member of **@bokeh/core** may request that they be removed, at any time, at which point they will be removed without discussion. All other changes to Core Team membership are decided by agreement of the current members. 
 
-Changes to Core Team membership should be recorded in a dedicated pull request that updates this page, including adding a link to the pull request under the *Revisions* section at the bottom of this document. 
+Changes to Core Team membership should be recorded under the *Revisions* section at the bottom of this document. 
 
 ## Development Team
 
@@ -57,4 +58,6 @@ Any changes to the `MAINTAINERS` file should occur in a dedicated Pull Request t
 
 # Revisions
 
-Changes to this document, including updates to the Core Team membership, should occur in dedicated pull requests that document the change. Links to all such pull requests shall be linked below:
+Changes to this document, including updates to the Core Team membership, shall be recorded below:
+
+* *2019-02-12* Philipp Rudiger added to the Core Team
