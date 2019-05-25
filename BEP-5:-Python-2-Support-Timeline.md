@@ -16,7 +16,7 @@ The Bokeh project will sign the [Python 3 Statement](https://python3statement.or
 
 ### Outreach
 
-Release announcements will include a prominent reminder that Bokeh Python 2 support will be ending on or before the Python 2 EOL date. Periodic reminders will also be made on other channels, e.g. Twitter, Gitter, and the Mailing List. 
+Release announcements will include a prominent reminder that Bokeh Python 2 support will be ending on or before the Python 2 EOL date. Periodic reminders will also be made on other channels, e.g. Twitter, Gitter, and Discourse. 
 
 ### LTS for Python 2 
 
@@ -33,3 +33,9 @@ As appropriate, other large or incompatible changes may also be made coincident 
 ## Outcomes
 
 *(Once the above timeline is complete, this document will be updated to record the final versions here.)*
+
+## Revisions
+
+|Date| Change|
+|------|---------------------------|
+|2019-05-24| Replace reference to mailing list with Discourse|
