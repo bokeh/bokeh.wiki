@@ -67,7 +67,7 @@ Steps:
      * anaconda@continuum.io
      * python-announce-list@python.org
      * pydata@googlegroups.com
-     * bokeh@continuum.io
+   * Post topic on Discourse Announcements category
    * [Update blog](https://github.com/bokeh/bokeh.github.io) 
    * Tweet out link to blog
 
