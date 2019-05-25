@@ -4,7 +4,7 @@
 
 Right now, Bokeh (version 0.12.4) requires glyphs to use full columns of data from a ColumnDataSource (CDS). This makes it difficult to link plots using row-wise subsets of data. 
 
-For example, consider the following use-case taken from a [question on the mailing list](https://groups.google.com/a/continuum.io/forum/#!searchin/bokeh/successacademies/bokeh/_DIOQGlC6ds/EbZL0KRfBwAJ):
+For example, consider the following use-case taken from a [question on the Dicourse](https://discourse.bokeh.org/t/trigger-selection-across-different-data-sources/949):
 > I have a case where I show a full set of records on a plot, and then list a subset of those records, with additional details, in a datatable. I want users to be able to select a row of the datatable, and have the corresponding data point show as selected in the plot.
 
 ![example subset selection](http://i.imgur.com/Rf9Bwz3.gif)
