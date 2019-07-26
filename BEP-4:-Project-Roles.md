@@ -24,6 +24,7 @@ The current Core Team comprises:
 
 * [Sarah Bird](https://github.com/orgs/bokeh/people/birdsarah)
 * [Luke Canavan](https://github.com/orgs/bokeh/people/canavandl)
+* [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
 * [Mateusz Paprocki](https://github.com/orgs/bokeh/people/mattpap)
 * [Philipp Rudiger](https://github.com/philippjfr)
 * [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
@@ -61,3 +62,4 @@ Any changes to the `MAINTAINERS` file should occur in a dedicated Pull Request t
 Changes to this document, including updates to the Core Team membership, shall be recorded below:
 
 * *2019-02-12* Philipp Rudiger added to the Core Team
+* *2019-07-26* Carolyn Hulsey added to the Core Team
