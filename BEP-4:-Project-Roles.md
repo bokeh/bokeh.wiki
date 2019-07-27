@@ -61,5 +61,8 @@ Any changes to the `MAINTAINERS` file should occur in a dedicated Pull Request t
 
 Changes to this document, including updates to the Core Team membership, shall be recorded below:
 
-* *2019-02-12* Philipp Rudiger added to the Core Team
-* *2019-07-26* Carolyn Hulsey added to the Core Team
+|Date| Change|
+|------|---------------------------|
+|2019-02-12| Philipp Rudiger added to the Core Team|
+|2019-07-26| Carolyn Hulsey added to the Core Team|
+|2019-07-26| Changed *Revisions* formatting to use a table|
