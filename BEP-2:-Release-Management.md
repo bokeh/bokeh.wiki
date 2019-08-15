@@ -1,8 +1,14 @@
 |BEP 2| Issues and PRs management|
 |------|---------------------------|
 |Authors| Damián Avila, Bryan Van de Ven |
-|Status| Implemented |
+|Status| Retired |
 |Discussion| https://github.com/ContinuumIO/bokeh/issues/1107 |
+
+*The narrow technical information contained here is out of date and not consistent with how BEPs have evolved: to be repositories of policies and statements about overall project governance, operation, and community interface.*
+
+*By agreement of the Core Team, BEP-2 is **RETIRED***
+
+---
 
 The aim of this BEP is to make our release process better not only specifying all the steps included but also, and more importantly, discussing about all of them to minimize the *bugs surface* after each release point. 
 
