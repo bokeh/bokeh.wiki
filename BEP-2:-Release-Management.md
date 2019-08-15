@@ -4,7 +4,7 @@
 |Status| Retired |
 |Discussion| https://github.com/ContinuumIO/bokeh/issues/1107 |
 
-*The narrow technical information contained here is out of date and not consistent with how BEPs have evolved: to be repositories of policies and statements about overall project governance, operation, and community interface.*
+*The narrow technical information contained here is out of date and not consistent with how BEPs have evolved in practice: to be repositories of policies and statements about overall project governance, operation, and community interface.*
 
 *By agreement of the Core Team, BEP-2 is **RETIRED***
 
@@ -110,3 +110,9 @@ Thanks,
 ```
 
 And you are done! The Release process is complete!
+
+## Revisions
+
+|Date| Change|
+|------|---------------------------|
+|2019-09-15| Retire BEP-2 |
