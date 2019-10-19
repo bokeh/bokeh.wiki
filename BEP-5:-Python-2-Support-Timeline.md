@@ -3,6 +3,7 @@
 |Authors| Bryan Van de Ven |
 |Status| Implemented |
 |Discussion| https://github.com/bokeh/bokeh/issues/8463|
+|          | https://github.com/bokeh/bokeh/issues/9295|
 
 In order to reduce the ongoing maintenance burden on the [Core Team](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles#core-team), the Bokeh Project will drop support for Python 2 on or before January 1, 2020 (the End-of-Life date for Python 2). 
 
