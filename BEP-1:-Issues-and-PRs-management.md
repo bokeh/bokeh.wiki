@@ -94,7 +94,7 @@ This milestone is always open and it gets populated from the either the `long-te
 
 * `long-term`: collects issues that need to be resolved on a medium-to-long time frame. 
 
-Such issues may require extensive work, or possibly archictecutual changes. This milestone is always open and is populated from new `(unmilestoned)` issues.
+Such issues may require extensive work, or possibly architectural changes. This milestone is always open and is populated from new `(unmilestoned)` issues.
 
 * `(unmilestoned)`: Newly created **Issues** that do not yet have an associated milestone. 
 
