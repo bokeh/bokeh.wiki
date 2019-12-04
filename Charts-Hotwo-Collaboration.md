@@ -1,7 +1,7 @@
 
 | Chart Type    | Description  |   |
 | ------------- |:-------------:| -----:|
-| [Bar Graph] {##bar-graph}|  | |
+| [Bar Graph] {#bar-graph}|  | |
 
 
 
