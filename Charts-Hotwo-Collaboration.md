@@ -1,6 +1,9 @@
 
 | Chart Type    | Description  |   |
 | ------------- |:-------------:| -----:|
-| [Bar Graph](#bar-graph)|  | |
+| [Bar Plot](#bar-plot)|  | |
+|Scatter Plot (#scatter-plot)||
+|Line Plot (#line-plot)||
 
-# <a name="bar-graph"></a> Bar Graph
+# <a name="scatter-plot"></a> Scatter Plot
+# <a name="line-plot"></a> Line Plot
