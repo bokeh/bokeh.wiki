@@ -1,6 +1,7 @@
 
 | Chart Type    | Description  |   |
 | ------------- |:-------------:| -----:|
-| <a name="bar-graph"></a> Bar Graph|  | |
+| [Bar Graph](#bar-graph)|  | |
 
-# [Bar Graph](#bar-graph)
+# <a name="bar-graph"></a> Bar Graph
+[Bar Graph](#bar-graph)
