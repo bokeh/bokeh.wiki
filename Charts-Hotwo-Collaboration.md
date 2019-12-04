@@ -1,8 +1,7 @@
 
-| Chart Type    | Common Ways to Render |Description|
-|:-------------:|:-------------:|:-----:
-|\ [Bar Plot](#bar-plot) |hbar<br/> vbar| add description |
-|vbar| add description|
+| Chart Type    | Subtypes | Common Ways to Render | Description|
+|:-------------:|:-------------:|:-------------:|:-----:|
+|[Bar Plot](#bar-plot)|Horizontal Bar Plot <br/> Vertical Bar Plot</br>| hbar<br/>vbar| add description |
 |[Scatter Plot](#scatter-plot)||
 |[Line Plot](#line-plot)||
 
