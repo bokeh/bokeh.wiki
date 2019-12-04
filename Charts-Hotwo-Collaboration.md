@@ -17,12 +17,12 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=2>[Bar Plot](#bar-plot)</td>
-            <td rowspan=2>hbar</td>
+            <td>[Bar Plot](#bar-plot)</td>
+            <td rowspan="2">hbar</td>
             <td>description</td>
         </tr>
         <tr>
-            <td rowspan=2> vbar</td>
+            <td rowspan="2"> vbar</td>
             
             <td>description</td>
         </tr>
