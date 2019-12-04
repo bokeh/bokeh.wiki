@@ -19,11 +19,11 @@
         <tr>
             <td rowspan=4>[Bar Plot](#bar-plot)</td>
             <td rowspan=2>hbar</td>
-   <td rowspan=2>vbar</td>
             <td>description</td>
         </tr>
         <tr>
-            <td rowspan=2>vbar</td>
+            <td rowspan=2> vbar</td>
+            
             <td>description</td>
         </tr>
     </tbody>
