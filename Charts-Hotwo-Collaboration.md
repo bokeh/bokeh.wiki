@@ -5,4 +5,4 @@
 
 
 
-##[Bar Graph] (#Bar-Graph)
+## [Bar Graph] (#Bar-Graph)
