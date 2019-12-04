@@ -1,6 +1,16 @@
 
 | Chart Type    | Description  |   |
 | ------------- |:-------------:| -----:|
+| <a id="bar-graph"></a> Bar Graph|  | |
+
+
+# <a id="bar-graph"></a> Title 
+
+
+
+
+| Chart Type    | Description  |   |
+| ------------- |:-------------:| -----:|
 | [Bar Graph] (#bar-graph)|  | |
 
 
