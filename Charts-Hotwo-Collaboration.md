@@ -1,7 +1,7 @@
 
 | Chart Type    | Subtypes | Common Ways to Render | Description|
 |:-------------:|:-------------:|:-------------:|:-----:|
-|[Bar Plot](#bar-plot)|Horizontal Bar Plot <br/> Vertical Bar Plot</br>| hbar<br/>vbar| add description |
+|[Bar Plot](#bar-plot)|[Horizontal Bar Plot](#hbar) <br/> [Vertical Bar Plot](#vbar) </br>| hbar<br/>vbar| add description |
 |[Scatter Plot](#scatter-plot)||
 |[Line Plot](#line-plot)||
 
@@ -26,7 +26,12 @@
         </tr>
     </tbody>
 </table>
+
+
 # <a name="bar-plot"></a> Bar Plot
+fill description in 
+## 1. <a name="hbar"></a> Horizontal Bar Plot
+## 2. <a name="vbar"></a> Vertical Bar Plot
 
 # <a name="scatter-plot"></a> Scatter Plot
 
