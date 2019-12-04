@@ -4,7 +4,7 @@
 | <a id="bar-graph"></a> Bar Graph|  | |
 
 
-# <a id="bar-graph"></a> Title 
+# <a id="bar-graph"></a> Bar Graph
 
 
 
