@@ -2,7 +2,7 @@
 | Chart Type    | Common Ways to Render |Description
 |:-------------:|:-------------:|:-----:
 [Bar Plot](#bar-plot) |hbar| add description |
- '^^'| vbar | add description |
+ [^^]| vbar | add description |
 |[Scatter Plot](#scatter-plot)||
 |[Line Plot](#line-plot)||
 
