@@ -22,7 +22,7 @@
             <td>description</td>
         </tr>
         <tr>
-            <td rowspan=3>vbar</td>
+            <td rowspan=2>vbar</td>
             <td>description</td>
         </tr>
     </tbody>
