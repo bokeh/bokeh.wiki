@@ -17,7 +17,7 @@
     </thead>
     <tbody>
         <tr>
-            <td rowspan=4>[Bar Plot](#bar-plot)</td>
+            <td>[Bar Plot](#bar-plot)</td>
             <td rowspan=2>hbar</td>
             <td>description</td>
         </tr>
