@@ -1,8 +1,8 @@
 
 | Chart Type    | Description  |   |
 | ------------- |:-------------:| -----:|
-| [Bar Graph] {##Bar-Graph}|  | |
+| [Bar Graph] {##bar-graph}|  | |
 
 
 
-## <a name="Bar-Graph">Bar Graph</a>
+## <a name="bar-graph">Bar Graph</a>
