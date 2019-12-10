@@ -2,7 +2,7 @@
 | Chart Type    | Subtypes | Common Ways to Render | Description|
 |:-------------:|:-------------:|:-------------:|:-----:|
 |[Bar Plot](#bar-plot)|[Horizontal Bar Plot](#hbar) <br/> [Vertical Bar Plot](#vbar) </br>| hbar<br/>vbar| add description |
-|[Scatter Plot](#scatter-plot)||
+|[Scatter Plot](#scatter-plot)|circle|
 |[Line Plot](#line-plot)||
 |[Timeseries](#timeseries-plot)||
 |[Heatmap](#heatmap-plot)||
