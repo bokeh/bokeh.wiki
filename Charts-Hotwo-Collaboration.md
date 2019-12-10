@@ -1,7 +1,7 @@
 
 | Chart Type    | Subtypes | Common Ways to Render | Description|
 |:-------------:|:-------------:|:-------------:|:-----:|
-|[Bar Plot](#bar-plot)|[Horizontal Bar Plot](#hbar) <br/> [Vertical Bar Plot](#vbar) </br> | hbar<br/>vbar| add description |
+|[Bar Plot](#bar-plot)|[Horizontal Bar Plot](#hbar) <br/> [Vertical Bar Plot](#vbar) </br> | hbar<br/>vbar| The Bars Element uses bars to show discrete, numerical comparisons across categories. One axis of the chart shows the specific categories being compared and the other axis represents a continuous value. Bars may also be grouped or stacked by supplying a second key dimension representing sub-categories. Therefore the Bars Element expects a tabular data format with one or two key dimensions (kdims) and one or more value dimensions (vdims). See the Tabular Datasets user guide for supported data formats, which include arrays, pandas dataframes and dictionaries of arrays.|
 |[Scatter Plot](#scatter-plot)||circle
 |[Line Plot](#line-plot)||
 |[Timeseries](#timeseries-plot)||
