@@ -5,7 +5,7 @@
 |[Scatter Plot](#scatter-plot)||circle| Displaying the effect of one variable on another. The relationship between two variables is their correlation. Relationships can have a positive or negative correlation. 
 |[Line Plot](#line-plot)||
 |[Timeseries](#timeseries-plot)||
-|[Heatmap](#heatmap-plot)|||HeatMap visualises tabular data indexed by two key dimensions as a grid of colored values. This allows spotting correlations in multivariate data and provides a high-level overview of how the two variables are plotted.
+|[Heatmap](#heatmap-plot)|||HeatMap visualises tabular data indexed by two key dimensions as a grid of colored values. This allows spotting correlations in multivariate data and provides a high-level overview of how the two variables are plotted.|
 
 The data for a HeatMap may be supplied as 2D tabular data with one or more associated value dimensions. The first value dimension will be colormapped, but further value dimensions may be revealed using the hover tool.|
 |[Histogram](#histogram-plot)|||Histograms partition the x axis into discrete (but not necessarily regular) bins, showing counts in each as a bar. A Histogram accepts the output of np.histogram as input, which consists of a tuple of the histogram values with a shape of N and bin edges with a shape of N+1. As a simple example we will generate a histogram of a normal distribution with 20 bins.|
