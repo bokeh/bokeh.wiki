@@ -6,7 +6,7 @@
 |[Line Plot](#line-plot)||
 |[Timeseries](#timeseries-plot)||
 |[Heatmap](#heatmap-plot)||
-|[Histogram](#histogram-plot)||Histograms partition the x axis into discrete (but not necessarily regular) bins, showing counts in each as a bar. A Histogram accepts the output of np.histogram as input, which consists of a tuple of the histogram values with a shape of N and bin edges with a shape of N+1. As a simple example we will generate a histogram of a normal distribution with 20 bins.|
+|[Histogram](#histogram-plot)|||Histograms partition the x axis into discrete (but not necessarily regular) bins, showing counts in each as a bar. A Histogram accepts the output of np.histogram as input, which consists of a tuple of the histogram values with a shape of N and bin edges with a shape of N+1. As a simple example we will generate a histogram of a normal distribution with 20 bins.|
 |[Pie Chart](#pie-chart)||
 |[Boxplot](#pie-chart)||
 |[Pie Chart](#pie-chart)||
