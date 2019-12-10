@@ -48,4 +48,4 @@ fill description in
 # <a name="heatmap-plot"></a> Heatmap
 # <a name="histogram-plot"></a> Histogram
 
-# <a name="pie-chart"></a> PieChart
+# <a name="pie-chart"></a> Pie Chart
