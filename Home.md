@@ -9,8 +9,6 @@ Welcome to the Bokeh wiki!
 
 ### Proposed Procedures and methods
 
-* [BEP 6: Python Version Schedule](https://github.com/bokeh/bokeh/wiki/BEP-6:-Python-Version-Schedule)
-
 ### Retired Procedures and methods
 
 * [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
