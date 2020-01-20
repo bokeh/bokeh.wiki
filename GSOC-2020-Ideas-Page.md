@@ -78,6 +78,6 @@ When a user interaction in a Bokeh server application triggers some long-running
 
 ### \<Your Idea Here>
 
-We are also open to consider ideas not on this list, but in that case the proposal should be fleshed out to a significant degree. 
+We are also open to consider ideas not on this list, but in that case your proposal should be fleshed out to a significant degree (enough to estimate a rough work plan).
 
 
