@@ -16,3 +16,4 @@ Welcome to the Bokeh wiki!
 ### Working documents
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
 * [Interactive Legend Improvements](https://github.com/ContinuumIO/bokeh/wiki/Interactive-Legend-Improvements)
+* [GSOC 2020 Ideas Page](https://github.com/bokeh/bokeh/wiki/GSOC-2020-Ideas-Page)
