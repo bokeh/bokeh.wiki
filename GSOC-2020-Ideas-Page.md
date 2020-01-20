@@ -45,7 +45,7 @@ Currently, to have "math text" (i.e. equations and mathematical symbols), it is 
 Bokeh offers a variety of interactive tools and events for panning/zooming, making selections, editing glyphs, etc. There are many useful additional ideas that have been suggested at various times that have not been implemented yet:
 
 * Measurement tools (e.g. distance between points) 
-* Ability to put a Bokeh plots inside Hover tooltips
+* Ability to put Bokeh plots inside Hover tooltips
 * Clickable categories on categorical axes
 * Hover tooltips for axes
 
