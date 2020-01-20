@@ -69,6 +69,13 @@ By default, Bokeh renders to an HTML Canvas. There is limited support for WebGL 
 
 
 
+### Busy / Done
+
+***level:** Intermediate*
+
+When a user interaction in a Bokeh server application triggers some long-running blocking operation (e.g. a complicated analysis or regression), there is not currently a built-in way to signal to the user that the application is "busy". User's have developed a variety of clever workarounds and hacks to display spinners or other indicators to users. The task is to improve Bokeh's UX by implementing events that signal `Busy` and `Done`. These events should trigger a reasonable default action on the front-end (e.g. displaying a busy spinner over the Bokeh content) as well as provide hooks for users to run their own `CustomJS` code to do whatever they want in these cases. 
+
+
 ### \<Your Idea Here>
 
 We are also open to consider ideas not on this list, but in that case the proposal should be fleshed out to a significant degree. 
