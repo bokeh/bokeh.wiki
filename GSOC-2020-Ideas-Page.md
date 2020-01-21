@@ -28,6 +28,7 @@ The Bokeh project can take on one GSOC student in 2020, and available co-mentors
 * Bryan Van de Ven (bryan@bokeh.org)
 * Carolyn Hulsey (carolyn@bokeh.org)
 * Mateusz Paprocki (mateusz@bokeh.org)
+* Philipp Rudiger (philipp@bokeh.org)
 
 ## Project Ideas
 
