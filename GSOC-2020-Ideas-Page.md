@@ -61,6 +61,12 @@ The task is to implement several new tools and events, including creating new ex
 This is the [oldest open issue](https://github.com/bokeh/bokeh/issues/128). The task is to afford a mechanism for users to specify some initial state (e.g. for positions of glyphs), and ending state (e.g. new positions), and a transfer function that can be used to smoothly, automatically move between the initial and ending states over some time interval. It should be straightforward to create a partial solution for Standalone HTML output. A more interesting challenge will be to ensure everything works reasonably and predictably in the case of Bokeh server applications. 
 
 
+### Rich Previews for Docs
+
+***level:** Intermediate*
+
+The Bokeh Documentation (and other properties) could benefit from the addition of metadata such a [OpenGraph](https://ogp.me/) and [Structured Data](https://developers.google.com/search/docs/guides/intro-structured-data). Adding these would afford rich previews on many common social media sites, forums, and Google search results. The task is to first add metadata manually to small sites such as [bokeh.org](https://bokeh.org) and then develop Sphinx extensions to automate adding relevant metadata throughout the entire docs site [docs.bokeh.org](https://docs.bokeh.org).
+
 
 ### WebGL Rendering
 
