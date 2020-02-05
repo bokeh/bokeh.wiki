@@ -8,7 +8,7 @@ New contributors should look over the [Bokeh Documentation](https://docs.bokeh.o
 
 Before tackling a bigger idea, it is advised to start with some "good first issues" which can be found [here](https://github.com/bokeh/bokeh/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
 
-You can reach out to the Bokeh core developers on the [Development Category of the Project Discourse](https://discourse.bokeh.org/c/development).
+You can reach out to the Bokeh core developers on the [Zulip stream for GSoC 2020](https://bokeh.zulipchat.com/#narrow/stream/GSoC-2020) or the [Development Category of the Project Discourse](https://discourse.bokeh.org/c/development).
 
 ## Expected benefits of working on Bokeh
 
