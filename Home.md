@@ -2,7 +2,7 @@ Welcome to the Bokeh wiki!
 
 ### Accepted Procedures and methods
 * [BEP 0: Bokeh Enhancement Proposals](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals)
-* [BEP 1: Issues and PRs management](https://github.com/ContinuumIO/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
+* [BEP 1: Issues and PRs management](https://github.com/bokeh/bokeh/wiki/BEP-1:-Issues-and-PRs-management)
 * [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
 * [BEP 4: Project Roles](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles)
 * [BEP 5: Python 2 Timeline](https://github.com/bokeh/bokeh/wiki/BEP-5:-Python-2-Support-Timeline)
@@ -11,9 +11,9 @@ Welcome to the Bokeh wiki!
 
 ### Retired Procedures and methods
 
-* [BEP 2: Release Management](https://github.com/ContinuumIO/bokeh/wiki/BEP-2:-Release-Management)
+* [BEP 2: Release Management](https://github.com/bokeh/bokeh/wiki/BEP-2:-Release-Management)
 
 ### Working documents
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
-* [Interactive Legend Improvements](https://github.com/ContinuumIO/bokeh/wiki/Interactive-Legend-Improvements)
+* [Interactive Legend Improvements](https://github.com/bokeh/bokeh/wiki/Interactive-Legend-Improvements)
 * [GSOC 2020 Ideas Page](https://github.com/bokeh/bokeh/wiki/GSOC-2020-Ideas-Page)

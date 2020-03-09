@@ -2,7 +2,7 @@
 |------|---------------------------|
 |Authors| Damián Avila, Bryan Van de Ven |
 |Status| Retired |
-|Discussion| https://github.com/ContinuumIO/bokeh/issues/1107 |
+|Discussion| https://github.com/bokeh/bokeh/issues/1107 |
 
 *The narrow technical information contained here is out of date and not consistent with how BEPs have evolved in practice: to be repositories of policies and statements about overall project governance, operation, and community interface.*
 
