@@ -68,17 +68,6 @@ This is the [oldest open issue](https://github.com/bokeh/bokeh/issues/128). The 
 **Skills involved:** Intermediate-Advanced knowledge of Python and JavaScript
 
 
-### Rich Previews for Docs
-
-***level:** Intermediate*
-
-The Bokeh Documentation (and other properties) could benefit from the addition of metadata such a [OpenGraph](https://ogp.me/) and [Structured Data](https://developers.google.com/search/docs/guides/intro-structured-data). Adding these would afford rich previews on many common social media sites, forums, and Google search results. The task is to first add metadata manually to small sites such as [bokeh.org](https://bokeh.org) and then develop Sphinx extensions to automate adding relevant metadata throughout the entire docs site [docs.bokeh.org](https://docs.bokeh.org).
-
-**Skills involved:** Beginner-Intermediate knowledge of Python, JavaScript and HTML; A will to learn
-
-**Nice to have:** Experience working with Sphinx.
-
-
 ### WebGL Rendering
 
 ***level:** Advanced*
