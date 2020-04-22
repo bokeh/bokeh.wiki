@@ -35,7 +35,7 @@ Bokeh web properties have not been reviewed for accessibility. The task is to pe
 
 ### Expand and Organize the Gallery
 
-Bokeh publishes a [gallery of examples](https://docs.bokeh.org/en/latest/docs/gallery.html) to serve as a quick visual index into capabilities and to provide immediate access to sample code for users to get started. The Gallery would benefit from re-organization and expansion of content, and improvements to the layout and presentation.
+Bokeh publishes a [gallery of examples](https://docs.bokeh.org/en/latest/docs/gallery.html) to serve as a quick visual index into capabilities and to provide immediate access to sample code for users to get started. The Gallery would benefit from re-organization and expansion of content as well as improvements to the layout and presentation.
 
 ### Improve Cross-Referencing of Docs
 
@@ -47,7 +47,7 @@ Bokeh is comprised of many [Model objects](https://docs.bokeh.org/en/latest/docs
 
 ###  Review the Information Architecture of the documentation
 
-The [Bokeh documentation site](https://docs.bokeh.org/en/latest/index.html)) is large and has grown organically over time. The overall information architecture of the docs has never been reviewed. The task is to asses the IA, implement changes that can be done immediately and create issues with update plans for changes that may require deprecations/longer cycles.
+The [Bokeh documentation site](https://docs.bokeh.org/en/latest/index.html) is large and has grown organically over time. The overall information architecture of the docs has never been reviewed. The task is to asses the IA, implement changes that can be done immediately and create issues with update plans for changes that may require deprecations/longer cycles.
 
 ### Rich Previews for Docs
 
