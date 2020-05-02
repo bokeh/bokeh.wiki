@@ -70,6 +70,14 @@ The following ideas are flexible. The final project may be a combination of one 
 
 Bokeh is comprised of many [Model objects](https://docs.bokeh.org/en/latest/docs/dev_guide/models.html?highlight=model%20objects) which collectively define hundreds of typed property fields. Some properties have very good help strings, but many only have very brief or cursory descriptions. The task is to perform a full review and expand/improve the strings wherever necessary.
 
+### Expand and Organize the Gallery
+
+***level:** Beginner*
+
+***category:** Technical Writing*
+
+Bokeh publishes a [gallery of examples](https://docs.bokeh.org/en/latest/docs/gallery.html) to serve as a quick visual index into capabilities and to provide immediate access to sample code for users to get started. The Gallery would benefit from expansion of content and re-organization as well as improvements to the layout and presentation. The primary task is to implement content changes: add text, context and explanations to the examples. The additional task is to suggest a process for the structural changes.
+
 ### Audit for Accessibility
 
 ***level:** Intermediate*
@@ -93,14 +101,6 @@ The [Bokeh documentation site](https://docs.bokeh.org/en/latest/index.html) is l
 ***category:** UX Research*
 
 The [Bokeh documentation](https://docs.bokeh.org/en/latest/index.html) can be improved to have extensive cross-referencing to help link [gallery examples](https://docs.bokeh.org/en/latest/docs/gallery.html), [reference docs](https://docs.bokeh.org/en/latest/docs/reference.html), and the narrative [user guide](https://docs.bokeh.org/en/latest/docs/user_guide.html) together.
-
-### Expand and Organize the Gallery
-
-***level:** Beginner*
-
-***category:** Reorganizing documentation*
-
-Bokeh publishes a [gallery of examples](https://docs.bokeh.org/en/latest/docs/gallery.html) to serve as a quick visual index into capabilities and to provide immediate access to sample code for users to get started. The Gallery would benefit from re-organization and expansion of content as well as improvements to the layout and presentation. The task is to implement content changes and to suggest a process for the structural changes.
 
 ### Rich Previews for Docs
 
