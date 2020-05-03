@@ -20,6 +20,8 @@ The current NumFocus Committee comprises:
 * [Philipp Rudiger](https://github.com/philippjfr)
 * [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
 
+### Conduct Sub-committee
+
 Additionally a subset of the NumFocus Committee is responsible for the addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to `conduct@bokeh.org` are currently received by:
 
 * [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
