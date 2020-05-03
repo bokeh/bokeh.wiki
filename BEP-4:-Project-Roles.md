@@ -22,7 +22,7 @@ The current NumFocus Committee comprises:
 
 ### Conduct Sub-committee
 
-Additionally a subset of the NumFocus Committee is responsible for the addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to `conduct@bokeh.org` are currently received by:
+Additionally a subset of the NumFocus Committee is responsible for the addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to [conduct@bokeh.org](mailto:conduct@bokeh.org) are currently received by:
 
 * [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
 * [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
@@ -86,4 +86,5 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2019-02-12| Philipp Rudiger added to the Core Team|
 |2019-07-26| Carolyn Hulsey added to the Core Team|
 |2019-07-26| Changed *Revisions* formatting to use a table|
-|2020-05-03| Delineated NF Committee vs Core Team duties|
+|2020-05-03| Clarified NF Committee vs Core Team duties|
+|2020-05-03| Add section for conduct sub-committee|
