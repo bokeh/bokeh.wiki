@@ -8,15 +8,33 @@ This document serves to define various roles within the Bokeh project.
 
 # Roles
 
+## NumFocus Project Committee 
+
+The NumFocus committee is primarily responsible for administering use of funds in the Bokeh NumFocus account. 
+
+The current NumFocus Committee comprises:
+
+* [Sarah Bird](https://github.com/orgs/bokeh/people/birdsarah)
+* [Luke Canavan](https://github.com/orgs/bokeh/people/canavandl)
+* [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
+* [Philipp Rudiger](https://github.com/philippjfr)
+* [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
+
+Additionally a subset of the NumFocus Committee is responsible for the addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to `conduct@bokeh.org` are currently received by:
+
+* [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
+* [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
+
+In the event it is necessary to make a report involving someone on the NumFocus committee itself, please use the general [NumFocus CoC reporting form](https://numfocus.org/code-of-conduct).
+
 ## Core Team
 
-The Core Team is represented in the GitHub team **@bokeh/core**. The members of this team are responsible for the ongoing organizational maintenance and direction of the Bokeh project. Generally speaking, this includes:
+The Core Team is represented in the GitHub team **@bokeh/core**. The members of this team are responsible for the ongoing organizational maintenance and technical direction of the Bokeh project. Generally speaking, this includes:
 
 * Reviewing and merging Pull Requests from other contributors
-* Making and implementing decisions about project infrastrucure 
+* Making and implementing decisions about project infrastructure 
 * Protecting and managing confidential project information such as service passwords
-* Handling all project financial matters (through NumFOCUS or otherwise)
-* Addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md)
+
 
 It is desirable that at least one half of the NumFOCUS Bokeh project committee should be members of **@bokeh/core** at all times. 
 
@@ -66,3 +84,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2019-02-12| Philipp Rudiger added to the Core Team|
 |2019-07-26| Carolyn Hulsey added to the Core Team|
 |2019-07-26| Changed *Revisions* formatting to use a table|
+|2020-05-03| Delineated NF Committee vs Core Team duties|
