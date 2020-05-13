@@ -8,6 +8,8 @@
 
 Make sure to go through the [technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) and [check your eligibility](https://developers.google.com/season-of-docs/docs/tech-writer-guide#eligibility_to_participate_in) before proceeding.
 
+_**Note:** Season of Docs is different from [Google Summer of Code](https://summerofcode.withgoogle.com/). Season of Docs is **not** a training program and expects to pair experienced technical writers with OSS projects. If that's not you, but you'd still like to start contributing to Bokeh, we'd love to help you find [general issues from our tracker](https://github.com/bokeh/bokeh/issues) to get started on outside of Season of Docs._
+
 ## Getting Started
 
 New contributors should look over the [Bokeh Documentation site](https://docs.bokeh.org/en/latest/index.html). The [Documentation](https://docs.bokeh.org/en/latest/docs/dev_guide/documentation.html#devguide-documentation) section of the [Developers guide](https://docs.bokeh.org/en/latest/docs/dev_guide.html) includes the style guide, some best practices and instructions for building the Bokeh documentation. Contributors are also expected to be familiar with the basics of git and GitHub.
@@ -49,7 +51,7 @@ Documentation tasks are maintained in the project's [issue tracker](https://gith
 
 You can reach out to the Bokeh core developers on the [Slack channel for Season of Docs 2020](https://slack-invite.bokeh.org/) or [Development Category of the Project Discourse](https://discourse.bokeh.org/c/development).
 
-*Remember to always follow the [Code of Conduct](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). :)*
+***Note:** Remember to always follow the [Code of Conduct](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). :)*
 
 ### Admins and Mentors
 
