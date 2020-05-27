@@ -44,6 +44,7 @@ The current Core Team comprises:
 
 * [Sarah Bird](https://github.com/orgs/bokeh/people/birdsarah)
 * [Luke Canavan](https://github.com/orgs/bokeh/people/canavandl)
+* [Pavithra Eswaramoorthy](https://github.com/orgs/bokeh/people/pavithraes)
 * [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
 * [Mateusz Paprocki](https://github.com/orgs/bokeh/people/mattpap)
 * [Philipp Rudiger](https://github.com/philippjfr)
@@ -88,3 +89,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2019-07-26| Changed *Revisions* formatting to use a table|
 |2020-05-03| Clarified NF Committee vs Core Team duties|
 |2020-05-03| Add section for conduct sub-committee|
+|2020-05-26| Pavithra Eswaramoorthy added to Core Team|
