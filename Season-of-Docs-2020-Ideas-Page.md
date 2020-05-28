@@ -12,7 +12,7 @@ _**Note:** Season of Docs is different from [Google Summer of Code](https://summ
 
 ## Getting Started
 
-New contributors should look over the [Bokeh Documentation site](https://docs.bokeh.org/en/latest/index.html). The [Documentation](https://docs.bokeh.org/en/latest/docs/dev_guide/documentation.html#devguide-documentation) section of the [Developers guide](https://docs.bokeh.org/en/latest/docs/dev_guide.html) includes the style guide, some best practices and instructions for building the Bokeh documentation. Contributors are also expected to be familiar with the basics of git and GitHub.
+New contributors should look over the [Bokeh Documentation site](https://docs.bokeh.org/en/latest/index.html) and [contributing guidelines](https://github.com/bokeh/bokeh/blob/master/.github/CONTRIBUTING.md). The [Documentation](https://docs.bokeh.org/en/latest/docs/dev_guide/documentation.html#devguide-documentation) section of the [Developers guide](https://docs.bokeh.org/en/latest/docs/dev_guide.html) includes the style guide, some best practices and instructions for building the Bokeh documentation. Contributors are also expected to be familiar with the basics of git and GitHub.
 
 Before tackling a bigger idea, it is advised to start with some "good first issues" which can be found [here](https://github.com/bokeh/bokeh/issues?q=is%3Aopen+label%3A%22good+first+issue%22+label%3A%22tag%3A+component%3A+docs%22).
 
@@ -39,13 +39,31 @@ The Bokeh documentation comprises of the following:
 
 Documentation tasks are maintained in the project's [issue tracker](https://github.com/bokeh/bokeh/issues) using the ['docs' component tag](https://github.com/bokeh/bokeh/issues?q=is%3Aissue+is%3Aopen+label%3A%22tag%3A+component%3A+docs%22). Bokeh follows a **Issue -> PR** workflow and contributors are encouraged to create relevant issues and discuss the task before submitting a PR. Elaborate ideas and new features can also be discussed with the core team on the [support forums](#Contact).
 
-### Application Steps
+### Application Process
 
-1. Explore the [Bokeh documentation](https://docs.bokeh.org/en/latest/), work on [small issues](https://github.com/bokeh/bokeh/issues?q=is%3Aopen+label%3A%22good+first+issue%22+label%3A%22tag%3A+component%3A+docs%22) and discuss your [project ideas](#project-ideas) with the mentors.
-2. Read the [Season of Docs guide on creating an application](https://developers.google.com/season-of-docs/docs/tech-writer-application-hints).
-3. [Create an issue](https://github.com/bokeh/bokeh/issues/new/choose) on [bokeh/bokeh](https://github.com/bokeh/bokeh) repository with your proposal.
-4. Ask for and incorporate your mentors' feedback.
-5. Submit the application form on the [Season of Docs website](https://developers.google.com/season-of-docs/docs/tech-writer-guide#technical_writer_application_phase).
+#### Steps
+
+1. Explore the [Bokeh documentation](https://docs.bokeh.org/en/latest/) and go through the [technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide) thoroughly.
+2. Select a project (or a combination of projetcs) from the [ideas given below](#project-ideas) that best fits your interests and skillset.
+3. Discuss your project ideas with the [mentors](#admins-and-mentors). To do so, draft a proposal.
+    1. Read the [Season of Docs guide on creating an application](https://developers.google.com/season-of-docs/docs/tech-writer-application-hints) and [our thoughts on what you can include in it](#proposal).
+    2. [Create an issue](https://github.com/bokeh/bokeh/issues/new/choose) on [bokeh/bokeh](https://github.com/bokeh/bokeh) repository with your proposal.
+4. Share your proposal with the mentors.
+    1. You can contact them on [Bokeh's Slack workspace](https://slack-invite.bokeh.org/) or mention @bryevdv/@pavithraes on your Github issue (proposal).
+    2. Ask for and incorporate mentors' feedback.
+5. Submit the application form on the [Season of Docs website](https://developers.google.com/season-of-docs/docs/tech-writer-guide#technical_writer_application_phase) in time.
+
+#### Proposal
+
+You can think about the following while creating your proposal:
+
+* Introduce yourself and share your experience with documentation, open source and technology. You can include your work samples, past open source contributions and relevant personal projects.
+* Talk about your selected project, how you plan to implement it (timeline), what are the key elements, etc.
+* Tell us why you wish to participate and what are your personal learning objectives.
+
+***Note:***
+* *If you need more help or are stuck at any of the above [steps](#steps), please feel free to [contact](#contact) the mentors anytime.*
+* *You can also work on some [small issues](https://github.com/bokeh/bokeh/issues?q=is%3Aopen+label%3A%22good+first+issue%22+label%3A%22tag%3A+component%3A+docs%22) to understand Bokeh's contribution process.*
 
 ### Contact
 
@@ -115,3 +133,9 @@ The [Bokeh Documentation](https://docs.bokeh.org/en/latest/index.html) (and othe
 ### \<Your Idea Here>
 
 If you are already familiar with Bokeh, and have your own idea that you would like to pursue, we are also open to consider things outside this list. But in that case your proposal should be fleshed out to a significant degree (enough to estimate a rough work plan).
+
+## Resources
+
+* [Season of Docs technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide)
+* [Twitter thread by a Season of Docs organizer on how to apply](https://twitter.com/emckean/status/1263592108608258049?s=19)
+* [How to crack the Google Season of Docs application process for 2020](https://www.freecodecamp.org/news/cracking-google-season-of-docs-2020/)
