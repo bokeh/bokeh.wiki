@@ -48,8 +48,10 @@ Documentation tasks are maintained in the project's [issue tracker](https://gith
 3. Discuss your project ideas with the [mentors](#admins-and-mentors). To do so, draft a proposal.
     1. Read the [Season of Docs guide on creating an application](https://developers.google.com/season-of-docs/docs/tech-writer-application-hints) and [our thoughts on what you can include in it](#proposal).
     2. You can use [google docs](https://www.google.com/docs/about/) to create the proposal.
-4. Share a link to your proposal with the mentors on Bokeh's Discourse, here: [Season of Docs 2020 Proposals](https://discourse.bokeh.org/t/season-of-docs-2020-proposals/5769), and ask for and incorporate their feedback.
-5. Submit the application form on the [Season of Docs website](https://developers.google.com/season-of-docs/docs/tech-writer-guide#technical_writer_application_phase) in time.
+4. Share a link to your proposal with the mentors.
+    1. Post the link as a comment on this Discourse topic: [Season of Docs 2020 Proposals](https://discourse.bokeh.org/t/season-of-docs-2020-proposals/5769).
+    2. The above topic is to record all proposals in one place. Discussion about individual proposals will take place on the google doc itslef. 
+5. Submit the application form on the [Season of Docs website](https://developers.google.com/season-of-docs/docs/tech-writer-guide#technical_writer_application_phase) in time (before 9th July, 2020).
 
 #### Proposal
 
