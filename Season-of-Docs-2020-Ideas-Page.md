@@ -47,10 +47,8 @@ Documentation tasks are maintained in the project's [issue tracker](https://gith
 2. Select a project (or a combination of projetcs) from the [ideas given below](#project-ideas) that best fits your interests and skillset.
 3. Discuss your project ideas with the [mentors](#admins-and-mentors). To do so, draft a proposal.
     1. Read the [Season of Docs guide on creating an application](https://developers.google.com/season-of-docs/docs/tech-writer-application-hints) and [our thoughts on what you can include in it](#proposal).
-    2. [Create an issue](https://github.com/bokeh/bokeh/issues/new/choose) on [bokeh/bokeh](https://github.com/bokeh/bokeh) repository with your proposal.
-4. Share your proposal with the mentors.
-    1. You can contact them on [Bokeh's Slack workspace](https://slack-invite.bokeh.org/) or mention @bryevdv/@pavithraes on your Github issue (proposal).
-    2. Ask for and incorporate mentors' feedback.
+    2. You can use [google docs](https://www.google.com/docs/about/) to create the proposal.
+4. Share a link to your proposal with the mentors, ask for and incorporate their feedback. You can contact them on [Bokeh's Slack workspace](https://slack-invite.bokeh.org/). 
 5. Submit the application form on the [Season of Docs website](https://developers.google.com/season-of-docs/docs/tech-writer-guide#technical_writer_application_phase) in time.
 
 #### Proposal
