@@ -33,7 +33,7 @@ As appropriate, other large or incompatible changes may also be made coincident 
 
 ## Outcomes
 
-*(Once the above timeline is complete, this document will be updated to record the final versions here.)*
+Bokeh version 1.4.0 is the last version to support Python 2.
 
 ## Revisions
 
@@ -41,3 +41,4 @@ As appropriate, other large or incompatible changes may also be made coincident 
 |------|---------------------------|
 |2019-05-24| Replace reference to mailing list with Discourse|
 |2019-10-19| Update minimum Python version to 3.6 per [new consensus]( https://github.com/bokeh/bokeh/issues/9295) |
+|2020-06-17| Update outcomes section |
