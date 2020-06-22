@@ -9,6 +9,9 @@ Welcome to the Bokeh wiki!
 
 ### Proposed Procedures and methods
 
+* [BEP 6: Branching and Milestones](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-and-Milestones)
+* [BEP 7: Decision Making](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making)
+
 ### Retired Procedures and methods
 
 * [BEP 2: Release Management](https://github.com/bokeh/bokeh/wiki/BEP-2:-Release-Management)
