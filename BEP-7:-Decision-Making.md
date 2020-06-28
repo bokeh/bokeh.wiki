@@ -4,12 +4,36 @@
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/10214 |
 
-This document defines the process for how branches and milestones are used in Bokeh core development. 
+This proposal aims to make the high level decision making of the Bokeh Core Team and NumFOCUS Committee more transparent and accountable.
 
+#### What is the process
+
+> Official decision making follows a model of unanimous consent. Technical or financial proposals are put before the relevant team. Proposals may be put forth as Issues, PRs, topics on the Project Discourse, or as an email to all team members, as appropriate.  If there is no comment or objection within a stated timebox, then the proposal is deemed to pass. If there is comment or objection, then discussion may proceed for the duration of a second timebox. If any objections are resolved in that time, the proposal is deemed to pass. Otherwise, a vote will be taken among all the team members.
+>
+> The timebox durations may be stipulated by the proposer, however may not be shorter than three days. 
+
+#### When will this process apply
+
+* All new expenditure of project funds will always be a recorded decision by the NumFOCUS committee
+* Any "big" technical proposals will be decided by the Core Team 
+
+For purposes of this process, a "big" technical proposal is defined as any matter that a Core Team member asks for a recorded decision to be taken on. 
+
+This process is not meant to impede day-to-day development. Standard work for bug-fixes and small features will not normally come under this process, and only require discussion/approval on GitHub before merge. It is expected most recorded decisions will be financial matters. 
+
+#### Where are decisions recorded
+
+A public record of decisions is kept in a [Google Sheet in the Bokeh team drive](https://docs.google.com/spreadsheets/d/e/2PACX-1vR9qbIAO9tECJ-2zKCpl2MMbk-cHWG_lLXDRai6uqWluu2Pi0KPfTInYQ4DNX_hciFpGWidh4N5EXsC/pubhtml?gid=0&single=true). The sheet has a row for each decisions that provides:
+
+* The proposal date
+* The relevant team for the decision (Core or NumFOCUS)
+* A brief description of the proposal
+* Any relevant links or references
+* Resolution (agreed by consent, agreed by vote, denied by vote)
 
 # Revisions
 
-Changes to this document, including updates to the Core Team membership, shall be recorded below:
+Changes to this document shall be recorded below:
 
 |Date| Change|
 |------|---------------------------|
