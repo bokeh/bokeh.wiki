@@ -8,9 +8,11 @@ This proposal aims to make the high level decision making of the Bokeh [Core Tea
 
 #### What is the process
 
-> Official decision making follows a model of unanimous consent. Technical or financial proposals are put before the relevant team. Proposals may be put forth as Issues, PRs, topics on the Project Discourse, or as an email to all team members, as appropriate.  If there is no comment or objection within a stated timebox, then the proposal is deemed to pass. If there is comment or objection, then discussion may proceed for the duration of a second timebox. If any objections are resolved in that time, the proposal is deemed to pass. Otherwise, a vote will be taken among all the team members.
+> Official decision making starts from a model of unanimous consent. 
+> 
+> Technical or financial proposals are put before the relevant team. Proposals may be put forth as Issues, PRs, topics on the Project Discourse, or as an email to all team members, as appropriate.  If there is no comment or objection within a stated timebox, then the proposal is deemed to pass. If there is comment or objection, then discussion may proceed for the duration of a second timebox. If any objections are resolved in that time, the proposal is deemed to pass. Otherwise, a vote will be taken among all the team members.
 >
-> The timebox durations may be stipulated by the proposer, however may not be shorter than three days. 
+> The timebox durations may be stipulated by the proposer, however may not be shorter than three days. In the event a vote is taken, individual responses must be recorded in a public forum such as a GitHub issue or Discourse topic. 
 
 #### When will this process apply
 
@@ -19,7 +21,7 @@ This proposal aims to make the high level decision making of the Bokeh [Core Tea
 
 For purposes of this process, a "big" technical proposal is defined implicitly as any matter for which a Core Team member requests a recorded decision. 
 
-This process is not meant to impede day-to-day development. Standard work for bug-fixes and small features will not normally come under this process, and only require discussion/approval on GitHub before merge. It is expected most recorded decisions will be financial matters. 
+This process is not meant to impede day-to-day development. Standard work for bug-fixes and regular features will not normally come under this process, and only require typical discussion/approval on GitHub before merge. It is expected most recorded decisions will be financial matters. 
 
 #### Where are decisions recorded
 
