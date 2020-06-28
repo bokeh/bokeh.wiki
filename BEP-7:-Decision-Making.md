@@ -27,8 +27,8 @@ This process is not meant to impede day-to-day development. Standard work for bu
 
 A public record of decisions is kept in a [Google Sheet in the Bokeh team drive](https://docs.google.com/spreadsheets/d/e/2PACX-1vR9qbIAO9tECJ-2zKCpl2MMbk-cHWG_lLXDRai6uqWluu2Pi0KPfTInYQ4DNX_hciFpGWidh4N5EXsC/pubhtml?gid=0&single=true). The sheet has a row for each decision that provides:
 
+* Team for the decision (Core or NumFOCUS)
 * Proposal date
-* The relevant team for the decision (Core or NumFOCUS)
 * A brief description of the proposal
 * Any relevant links or references
 * Resolution (agreed by consent, agreed by vote, denied by vote)
