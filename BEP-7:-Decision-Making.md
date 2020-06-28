@@ -4,7 +4,7 @@
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/10214 |
 
-This proposal aims to make the high level decision making of the Bokeh Core Team and NumFOCUS Committee more transparent and accountable.
+This proposal aims to make the high level decision making of the Bokeh [Core Team](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles#core-team) and [NumFOCUS Project Committee](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles#numfocus-project-committee) more transparent and accountable.
 
 #### What is the process
 
