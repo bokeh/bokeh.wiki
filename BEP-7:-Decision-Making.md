@@ -17,7 +17,7 @@ This proposal aims to make the high level decision making of the Bokeh Core Team
 * All new expenditure of project funds will always be a recorded decision by the NumFOCUS committee
 * Any "big" technical proposals will be decided by the Core Team 
 
-For purposes of this process, a "big" technical proposal is defined as any matter that a Core Team member asks for a recorded decision to be taken on. 
+For purposes of this process, a "big" technical proposal is defined implicitly as any matter for which a Core Team member requests a recorded decision for. 
 
 This process is not meant to impede day-to-day development. Standard work for bug-fixes and small features will not normally come under this process, and only require discussion/approval on GitHub before merge. It is expected most recorded decisions will be financial matters. 
 
