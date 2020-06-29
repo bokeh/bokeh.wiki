@@ -14,18 +14,18 @@ The NumFocus committee is primarily responsible for administering use of funds i
 
 The current NumFocus Committee comprises:
 
-* [Sarah Bird](https://github.com/orgs/bokeh/people/birdsarah)
-* [Luke Canavan](https://github.com/orgs/bokeh/people/canavandl)
-* [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
-* [Philipp Rudiger](https://github.com/philippjfr)
-* [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
+* [Sarah Bird](https://github.com/birdsarah) (sarah@bokeh.org)
+* [Luke Canavan](https://github.com/canavandl) (luke@bokeh.org)
+* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
+* [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
+* [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
 
 ### Conduct Sub-committee
 
 Additionally a subset of the NumFocus Committee is responsible for the addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to [conduct@bokeh.org](mailto:conduct@bokeh.org) are currently received by:
 
-* [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
-* [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
+* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
+* [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
 
 In the event it is necessary to make a report involving someone on the NumFocus committee itself, please use the general [NumFocus CoC reporting form](https://numfocus.org/code-of-conduct).
 
@@ -42,13 +42,13 @@ It is desirable that at least one half of the NumFOCUS Bokeh project committee s
 
 The current Core Team comprises:
 
-* [Sarah Bird](https://github.com/orgs/bokeh/people/birdsarah)
-* [Luke Canavan](https://github.com/orgs/bokeh/people/canavandl)
-* [Pavithra Eswaramoorthy](https://github.com/orgs/bokeh/people/pavithraes)
-* [Carolyn Hulsey](https://github.com/orgs/bokeh/people/hyles-lineata)
-* [Mateusz Paprocki](https://github.com/orgs/bokeh/people/mattpap)
-* [Philipp Rudiger](https://github.com/philippjfr)
-* [Bryan Van de Ven](https://github.com/orgs/bokeh/people/bryevdv)
+* [Sarah Bird](https://github.com/birdsarah) (sarah@bokeh.org)
+* [Luke Canavan](https://github.com/canavandl) (luke@bokeh.org)
+* [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
+* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
+* [Mateusz Paprocki](https://github.com/mattpap) (mateusz@bokeh.org)
+* [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
+* [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
 
 Additionally, the service account `bokeh-integrations` which is used to allow external services to integrate with the Bokeh GitHub organization, is a permanent member of **@bokeh/core**. 
 
