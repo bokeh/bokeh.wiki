@@ -1,4 +1,4 @@
 
-| Glyph  | point | line  | rect  | poly  |
-|--------|-------|-------|-------|-------|
-| marker |   x   |   x   |   x   |   x   |
+| Glyph        | point | line  | rect  | poly  |
+|--------------|:-----:|:-----:|:-----:|:-----:|
+| markers      |   x   |   x   |   x   |   x   |
