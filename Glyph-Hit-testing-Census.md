@@ -1,4 +1,5 @@
 
-| Glyph        | point | line  | rect  | poly  |
-|--------------|:-----:|:-----:|:-----:|:-----:|
-| markers      |   x   |   x   |   x   |   x   |
+| Glyph         | point | line  | rect  | poly  |
+|---------------|:-----:|:-----:|:-----:|:-----:|
+| markers       |   x   |   x   |   x   |   x   |
+| annular_wedge |   x   |       |       |       |
