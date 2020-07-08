@@ -28,9 +28,18 @@ This document defines the process for how branches and milestones are used in Bo
   <dd><tt>x.y</tt> The version up to minor release, e.g. <tt>2.2</tt></dd>
 </dl>
 
-# Branches
+# Process
 
-# Milestones
+Active development towards the next minor release occurs on a `branch-x.y` base branch. For example, if the next minor release is for version 2.2, then normal development will be against the `branch-2.2` branch. The current base branch will be configured as the default branch for the repository, so that new Pull Requests automatically default to submitting against it. 
+
+Patch releases do not represent continued development. Patch releases generally only occur in the following situations:
+
+* When it an important bug fix cannot wait for the next minor release to occur. In this event, bug fix commits will be forward-merged into the current base branch as soon as possible. 
+* When some extenuating concern mandates that an older line of development receive some specific critical update. 
+
+The main branch records an archive of releases, with the HEAD of the main branch typically corresponding to the latest version released. No active development should occur on the main branch, and normally no commits should land directly on the main branch (exceptions may include things like CI or other infrastructure configuration).
+
+# Example Workflows
 
 # Revisions
 
