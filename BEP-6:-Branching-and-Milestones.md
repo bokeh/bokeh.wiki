@@ -4,7 +4,7 @@
 |Status| WIP |
 |Discussion| https://github.com/bokeh/bokeh/issues/10177 |
 
-This document defines the process for how branches and milestones are used in Bokeh core development. 
+This document defines the process for how branches and releases are handled. 
 
 # Definitions
 
