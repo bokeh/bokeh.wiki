@@ -1,4 +1,4 @@
-|BEP 6| Branching and Milestones|
+|BEP 6 | Branching and Releases    |
 |------|---------------------------|
 |Authors| Mateusz Paprocki, Bryan Van de Ven |
 |Status| WIP |
