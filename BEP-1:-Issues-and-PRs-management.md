@@ -8,19 +8,18 @@ These are some guidelines to deal with our **Issues** and **Pull Requests** (**P
 
 # Issues
 
-**Issues** are classified by a `type` label, a `reso` (resolution) label, zero or more `tag` labels, and a `time` which is reflected in an associated milestone.
+**Issues** are classified by having a `type` label and a `reso` (resolution) label. Issue may also optionally have any number of `tag` labels. Issues that are resolved as `reso: completed` will have a milestone associated. 
 
 ### Issue types
 
 The first classification is `type`, which is one of five *mutually exclusive* type values:
 
-* `type: bug`: a fix for a bug or unintended behaviour 
-* `type: feature`: a self-contained enhancement
-* `type: task`: something that needs to be done
+* `type: bug`: a fix for a confirmed bug or unintended behavior 
+* `type: feature`: a self-contained enhancement or new feature
+* `type: task`: something that needs to be done that is not a bug or feature
 * `type: discussion`: discussion of general questions, ideas, design, etc.
-* `type: tracker` used to track external Bokeh questions or comments from StackOverflow, Twitter, etc.
 
-New `type` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
+New `type` values will only be considered after discussion in an issues, and must have accompanying documentation updates. 
 
 **All issues must be tagged with a type as soon as possible, and before they are closed** 
 
@@ -28,114 +27,107 @@ New `type` values will only be considered after discussion in a new BEP, and mus
 
 The next classification is `reso`, which is one of several *mutually exclusive* resolution status values:
 
-* `reso: invalid`: the reported problem cannot be reproduced, or the requested feature or task is not appropriate 
-* `reso: wontfix`: determined to be a real issue, but for strong reasons the behaviour will not be changed
-* `reso: upstream`: resolution depends on actions of other 3rd party projects
+* `reso: completed`: successful and complete bugfix, feature, or task.
 * `reso: duplicate`: the issue has already been reported. (Link to original issue should be included)
-* `reso: completed`: successful and complete resolution
+* `reso: invalid`: the reported problem cannot be reproduced, or the requested feature or task is not appropriate 
+* `reso: noaction`: a suggested feature or task that has been decided not to prusue
+* `reso: norepro`: a reported problem that cannot be reproduced (can be re-ropened with new information)
 * `reso: referred`: a general support question was referred to another forum for support
+* `reso: upstream`: resolution depends on actions of other 3rd party projects
+* `reso: wontfix`: determined to be a real issue, but for strong reasons the behavior will not be changed
 
-New `reso` values will only be considered after discussion in a new BEP, and must have accompanying documentation updates. 
+New `reso` values will only be considered after discussion in an issue, and must have accompanying documentation updates. 
 
 **All issues must be tagged with a resolution when they are closed. If issues are reopened the `reso` tag should be removed until they are closed again.** 
 
 ### Issue priority
 
-All issues are assumed normal priority and don't have to be labeled explicitly. If there is a necessity to bring more attention to an issue, use one of the following:
+All issues are assumed normal priority and don't have to be labeled explicitly. If there is a necessity to bring more attention to an issue, use:
 
-* `priority: critical`: action on an issue must be taken as soon as possible by the assignee. There must be at least one developer assigned to such issue at the time of setting this level of priority.
+* `CRITICAL`: action on an issue must be taken before the next release (or may require a patch release).
 
 ### Issue platform
 
 Another classification is `plat`. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to note a platform or browser specific dependency. These are the current `plat` values:
 
-* `plat: windows`
-* `plat: osx`
-* `plat: linux`
-* `plat: firefox`
 * `plat: chrome`
+* `plat: firefox`
 * `plat: ie`
+* `plat: linux`
+* `plat: mobile`
+* `plat: osx`
 * `plat: safari`
+* `plat: windows`
 
 ### Issue tags
 
-The last classification is `tag`. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. These are the current `tag` values:
+Issues may be labeled with informative tags. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to provide more query resolution and cross-type grouping. Some examples of `tag` values are:
 
 * `tag: BEP`
-* `tag: bokehjs`
-* `tag: build`
-* `tag: charts`
-* `tag: docs`
-* `tag: examples`
-* `tag: labels`
-* `tag: models`
-* `tag: py3`
+* `tag: API: models`
+* `tag: API: plotting`
+* `tag: component: bokehjs`
+* `tag: component: docs`
+* `tag: component: test`
 * `tag: regression`
-* `tag: memory` - indicates a memory leak or excessive usage; preferably should be accompanied with a profiler report 
 * `tag: server`
-* `tag: starter`
-* `tag: tests`
 
-New `tag` values can be added more liberally, at the discretion of team members, but must have a corresponding issue (`type: discussion`, `tag: labels`) to document the change. 
+New `tag` values can be added more liberally, at the discretion of team members.
 
-### Issue times
+### Other Labels
 
-We use Github milestones to represent a relative time-scale classification for **Issues**.
+A few special labels exist to denote special specific situations:
+
+* `GOOD FIRST ISSUE`: This issues represents self-contained work that would make a good introduction to project development for a new contributor. 
+
+* `NEEDS MORE INFO`: The issue does not contain enough information to evaluate or act. Issues with this label applied may be closed after one week if additional information is not supplied (but may be re-opened later in case it is provided at a later date). 
+
+### Milestones
+
+We use Github milestones to proactively describe expected time-scales for **Issues**.
 
 These are the current **mutually exclusive** milestones:
 
-* `x.y.z`: collects issues to resolve for the next release.
+* `x.y` or `x.y.z`: collects issues to resolve in the next release. It is closed immediately after the release is made.
 
-This milestone is created any time a new version release is planned, and incorporates all the desired **Issues** from the `short-term` milestone (see below). It is closed immediately after the release is made. In some situations, usually when you are handling point and major releases concurrently, more than one `x.y.z` milestones can *co-exist*.
+In some situations, more than one release milestone may co-exist at the same time.
 
-* `short-term`: collects issues that need to be resolved soon, but not before the next release. 
+* `(unmilestoned)`: Newly created **Issues** that do not yet have an associated milestone or are otherwise unplanned
 
-This milestone is always open and it gets populated from the either the `long-term` milestone or from new `(unmilestoned)` issues.
-
-* `long-term`: collects issues that need to be resolved on a medium-to-long time frame. 
-
-Such issues may require extensive work, or possibly architectural changes. This milestone is always open and is populated from new `(unmilestoned)` issues.
-
-* `(unmilestoned)`: Newly created **Issues** that do not yet have an associated milestone. 
-
-All new issues except `type: discussion` should be assigned to a milestone as soon as possible. The **Issues** in this group can feed any milestone classification depending according to team members' evaluation.
-
-If you start to work in an **Issue** from the `short-term` or `long-term` milestones, the milestone should be updated accordingly.
+If you start to work in an **Issue**, the milestone should be updated to reflect the expected release accordingly.
 
 # Pull Requests
 
 **PR**'s are usually associated/linked with **Issues**. The *natural* path is from **Issue** to **PR**. But sometimes a new **PR** is created without an associated **Issue**. In such cases a new **Issue** should be created for that **PR** to engage people in a general discussion, not the technical review which is performed in the **PR** itself. 
 
-When you open a **PR** and it has an associated **Issue**, you **have** to link to it at the top of the **PR** discussion (first message/post, otherwise it will not automatically close the **Issue** when the associated **PR** gets merged) with the next reference: `issues: fixes #xxxx`, where `xxxx` is the number of the associated **Issue** (you can associate more than one issue per **PR**). **PRs** do NOT have to be *milestoned* except in some corner cases (*standalone* **PRs**, see next paragraph) because the associated **Issue** is responsible to carry this information.   
+When you open a **PR** and it has an associated **Issue**, you **have** to link to it at the top of the **PR** discussion (first message/post, otherwise it will not automatically close the **Issue** when the associated **PR** gets merged) with the next reference: `issues: fixes #xxxx`, where `xxxx` is the number of the associated **Issue** (you can associate more than one issue per **PR**). 
 
-If the **PR** does not need a discussion (trivial fixes, tasks, etc), you can **avoid** the opening of an associated **Issue**, but you **have to** add a `type`, a `reso`, a *milestone* and, optionally, a `tag` label as with any other common **Issue**. Also, you **have** to add this reference `issues: none` at the top of the first message/post. These **Issues/PRs** are commonly know as *standalone* **PRs** and they have to be exceptions (low frequency situation).
+If the **PR** does not need a discussion (trivial fixes, tasks, etc), the opening of an associated **Issue** may be skipped, but the Pull Request **must** be labeled with all usual **Issue** labels: a `type`, a `reso`, a *milestone* and, optionally, a `tag` labels. These are called **Issue PRs**.
 
 We use *mutually exclusive* Github labels with the prefix `status:` to classify **PR**'s.
  
-* `status: WIP`: work in progress, exposed for early feedback or discussion. WIP **PR**'s cannot be paused, however, after 1 month (30 days) of inactivity, a WIP **PR** may be closed for housekeeping.
-* `status: ready`: ready for review
 * `status: accepted`: reviewed and accepted for merging
-* `status: paused`: two weeks (14 days) without any activity. A paused **PR** will be closed after 1 month (30 days) of further inactivity.
-* `status: rejected`: reviewed and rejected for merging
-* `status: superseded`: reviewed and rejected in favour of a different **PR** for the same **Issue**
+* `status: declined`: reviewed and rejected for merging
+* `status: paused`: two weeks or more without any activity. A paused **PR** may be closed after 1 month of further inactivity.
+* `status: ready`: ready for review
+* `status: superseded`: reviewed and rejected in favor of a different **PR** for the same **Issue**
+* `status: WIP`: work in progress, exposed for early feedback or discussion. WIP **PR**'s cannot be paused, however, after 30 days of inactivity, a WIP **PR** may be closed for housekeeping.
 
 **All PR's must be tagged with a status at all times** 
 
 Github notifies team member when labels are changed, so it is useful to keep the status of each **PR** as close as possible with the *reality*, e.g., if you realize that your **PR** needs more work after a first pass review, then change the label to `status: WIP`. When the **PR** is ready for review again, change the label to `status: ready` and the team will be notified to begin a new round of reviews.
 
+### Milestones
+
+We use Github milestones to retroactively describe when work actually was performed in **Pull Requests**.
+
+At time of release, all Pull Requests that were merged and will be included in the release should be associated with the milestone for that release. 
+
 # Assignments
 
 ## **Issues**
 
-Our form of assignment is *soft* in that we work collaboratively on the resolution of tasks, bugs, and features. Assignments can change over time, taking into account developer availability, technical skills, and other considerations. But an assignment is a *hard* commitment to keep an eye on an **Issue** and help guide it towards a resolution (which may include re-assigning it to others). **Issues** need a resolution and the assigned developers should be sure to solve the issue themselves or see that is is directed to another team member.
-
-There are some guidelines for assigning **Issues** with respect to milestones:
-
-* **Issues** in the `x.y.z` milestone must be assigned. 
-
-* **Issues** in the `short-term` milestone are not required to be assigned. However, it is good practice to look into this milestone regularly and assign to yourself any **Issue** that you intend to work on. 
-
-* **Issues** in the `long-term` milestone can not be assigned. 
+As a volunteer Open-Source project, we do make typically use assignments on issues, other than self-assignments. A self-assignment is a commitment to keep an eye on an **Issue** and help guide it towards a resolution (which may include re-assigning it to others). **Issues** need a resolution and the assigned developers should be sure to solve the issue themselves or see that is is directed to another team member.
 
 ## **Pull Requests**
 
@@ -144,13 +136,22 @@ We generally do not assign **PR**'s for review because everyone collaboratively 
 Additionally, when merging `status: accepted` PRs, the following plain-label annotations may be added to the PR as appropriate, to help classify and make PRs searchable according to specific criteria:
 
 * `MIGRATION`: Changes or updates in this PR should be considered for inclusion in the Migration Guide of the next Release Notes.
+* `PROTOCOL`: Changes or updates in this PR should involve the Bokeh wire protocol
 
 # Management
 
 ## Individual
 
-Team members can label, assign, or change **Issue** milestones at any time. We believe in your well-thought analysis of the situation and your choices. In cases of disagreement, this is simply an opportunity to achieve consensus (see below). Everyone is especially encouraged to regard issue labeling as an individual task. 
+Bokeh is a volunteer Open Source project. Individual [Dev Team](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles#development-team) members are largely self-directed according to their own discretion. Developers can label, self-assign, or change **Issue** milestones at any time. We believe in team member's well-thought analysis of the situation and choices. In cases of disagreement, this is simply an opportunity to achieve group consensus (see below). Everyone is especially encouraged to regard issue labeling as an individual task. 
 
 ## Group
 
-Real time interaction/discussion is the most efficient way to achieve consensus. Accordingly, we have weekly meetings, with recorded minutes, for discussing assignments and milestones or anything that benefits from group discussion. 
+Real time interaction/discussion is the most efficient way to achieve consensus. Accordingly, we have weekly meetings, with [recorded minutes](https://github.com/bokeh/pm/tree/master/minutes), for discussing current or upcoming work, milestones and releases, or anything that benefits from group discussion. Formal decision making is described in [BEP 7: Decision Making](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making).
+
+# Revisions
+
+Changes to this document shall be recorded below:
+
+|Date| Change|
+|------------|---------------------------|
+| 2020-07-11 | Update to reflect current practices |
