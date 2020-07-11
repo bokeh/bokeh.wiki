@@ -84,17 +84,14 @@ A few special labels exist to denote special specific situations:
 
 ### Milestones
 
-We use Github milestones to proactively describe expected time-scales for **Issues**.
-
-These are the current **mutually exclusive** milestones:
+We use Github milestones to proactively describe expected time-scales for **Issues**. 
 
 * `x.y` or `x.y.z`: collects issues to resolve in the next release. It is closed immediately after the release is made.
-
-In some situations, more than one release milestone may co-exist at the same time.
-
 * `(unmilestoned)`: Newly created **Issues** that do not yet have an associated milestone or are otherwise unplanned
 
 If you start to work in an **Issue**, the milestone should be updated to reflect the expected release accordingly.
+
+Full details about the process for milestones is described in [BEP 6: Branching and Milestones](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-and-Milestones).
 
 # Pull Requests
 
