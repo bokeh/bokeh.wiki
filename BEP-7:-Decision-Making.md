@@ -1,7 +1,7 @@
 |BEP 7| Branching and Milestones|
 |------|---------------------------|
 |Authors| Bryan Van de Ven |
-|Status| WIP |
+|Status| Implemented |
 |Discussion| https://github.com/bokeh/bokeh/issues/10214 |
 
 This proposal aims to make the high level decision making of the Bokeh [Core Team](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles#core-team) and [NumFOCUS Project Committee](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles#numfocus-project-committee) more transparent and accountable.
@@ -13,8 +13,10 @@ This proposal aims to make the high level decision making of the Bokeh [Core Tea
 > Technical or financial proposals are put before the relevant team. Proposals may be put forth as Issues, PRs, topics on the Project Discourse, or as an email to all team members, as appropriate.  If there is no comment or objection within a stated timebox, then the proposal is deemed to pass. If there is comment or objection, then discussion may proceed for the duration of a second timebox. If any objections are resolved in that time, the proposal is deemed to pass. Otherwise, a vote will be taken among all the team members.
 >
 > The timebox durations may be stipulated by the proposer, however may not be shorter than three days. In the event a vote is taken, individual responses must be recorded in a public forum such as a GitHub issue or Discourse topic. 
-> 
-> Team members may express votes immediately. If enough +1 votes are expressed before the timebox is expired, then the proposal passes. 
+>
+> ##### Short-circuit for Financial Decisions
+>
+>  In some cases financial decisions may be subject to external deadlines and require expediency. In such cases it is permitted that team members express votes immediately. If enough +1 votes are expressed before the timebox is expired, then the proposal passes without further delay. 
 
 #### When will this process apply
 
