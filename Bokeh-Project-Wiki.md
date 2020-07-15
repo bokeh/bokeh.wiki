@@ -1,4 +1,6 @@
-Welcome to the Bokeh wiki!
+Welcome to the Bokeh wiki! 
+
+This page collects governance and policy documents for the project ("BEPs") as well as any common or important working documents in other areas. 
 
 ### Accepted Procedures and methods
 * [BEP 0: Bokeh Enhancement Proposals](https://github.com/bokeh/bokeh/wiki/BEP-0:-Bokeh-Enhancement-Proposals)
