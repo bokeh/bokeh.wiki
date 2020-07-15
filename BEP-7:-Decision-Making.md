@@ -47,4 +47,5 @@ A public record of decisions is kept in a [Google Sheet in the Bokeh team drive]
 Changes to this document shall be recorded below:
 
 |Date| Change|
-|------|---------------------------|
+|------------|---------------------------|
+| 2020-07-15 | Implemented               |
