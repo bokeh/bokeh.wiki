@@ -6,11 +6,11 @@ Welcome to the Bokeh wiki!
 * [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
 * [BEP 4: Project Roles](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles)
 * [BEP 5: Python 2 Timeline](https://github.com/bokeh/bokeh/wiki/BEP-5:-Python-2-Support-Timeline)
+* [BEP 7: Decision Making](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making)
 
 ### Proposed Procedures and methods
 
 * [BEP 6: Branching and Milestones](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-and-Milestones)
-* [BEP 7: Decision Making](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making)
 
 ### Retired Procedures and methods
 
