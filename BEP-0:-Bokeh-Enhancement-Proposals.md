@@ -26,4 +26,5 @@ Changes to this document shall be recorded below:
 
 |Date| Change|
 |------------|---------------------------|
+| 2014-12-02 | Implemented |
 | 2020-08-19 | Update to reflect adopted decision making process |
