@@ -12,7 +12,7 @@ This page collects governance and policy documents for the project ("BEPs") as w
 
 ### Proposed Procedures and methods
 
-* [BEP 6: Branching and Milestones](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-and-Milestones)
+* [BEP 6: Branching Strategy](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-Strategy)
 * [BEP 8: Privacy Policy](https://github.com/bokeh/bokeh/wiki/BEP-8:-Privacy-Policy)
 
 ### Retired Procedures and methods
