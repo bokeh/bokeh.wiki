@@ -8,11 +8,11 @@ This page collects governance and policy documents for the project ("BEPs") as w
 * [BEP 3: Community Code](https://github.com/bokeh/bokeh/wiki/BEP-3:-Community-Code)
 * [BEP 4: Project Roles](https://github.com/bokeh/bokeh/wiki/BEP-4:-Project-Roles)
 * [BEP 5: Python 2 Timeline](https://github.com/bokeh/bokeh/wiki/BEP-5:-Python-2-Support-Timeline)
+* [BEP 6: Branching Strategy](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-Strategy)
 * [BEP 7: Decision Making](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making)
 
 ### Proposed Procedures and methods
 
-* [BEP 6: Branching Strategy](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-Strategy)
 * [BEP 8: Privacy Policy](https://github.com/bokeh/bokeh/wiki/BEP-8:-Privacy-Policy)
 
 ### Retired Procedures and methods
