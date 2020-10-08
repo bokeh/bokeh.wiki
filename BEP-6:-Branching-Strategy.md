@@ -1,7 +1,7 @@
 |BEP 6     | Branching and Releases                      |
 |----------|---------------------------------------------|
 |Authors   | Mateusz Paprocki, Bryan Van de Ven          |
-|Status    | WIP                                         |
+|Status    | Implemented                                 |
 |Discussion| https://github.com/bokeh/bokeh/issues/10177 |
 
 This document defines the process for how branches and releases are handled. 
@@ -51,3 +51,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 
 |Date| Change|
 |------|---------------------------|
+|2020-10-08| Implemented|
