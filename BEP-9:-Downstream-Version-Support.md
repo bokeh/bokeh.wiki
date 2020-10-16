@@ -21,7 +21,7 @@ To allow time for the latest Python version to gain adoption, the clock starts t
 
 # Revisions
 
-Changes to this document, shall be recorded below:
+Changes to this document shall be recorded below:
 
 |Date| Change|
 |------|---------------------------|
