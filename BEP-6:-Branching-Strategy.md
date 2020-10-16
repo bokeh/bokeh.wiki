@@ -47,8 +47,9 @@ The `main` branch records an archive of releases, with the HEAD of the `main` br
 
 # Revisions
 
-Changes to this document, including updates to the Core Team membership, shall be recorded below:
+Changes to this document shall be recorded below:
 
 |Date| Change|
 |------|---------------------------|
 |2020-10-08| Implemented|
+|2020-10-15| Remove copy-paste error under "Revisions"
