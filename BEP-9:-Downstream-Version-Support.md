@@ -2,7 +2,7 @@
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven          |
 |Status    | WIP                                         |
-|Discussion| https://github.com/bokeh/bokeh/issues/10588 |
+|Discussion| https://github.com/bokeh/bokeh/issues/10558 |
 
 This document describes what versions of Python and Numpy that the Bokeh project commits to support. 
 
