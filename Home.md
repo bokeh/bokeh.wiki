@@ -14,7 +14,7 @@ This page collects governance and policy documents for the project ("BEPs") as w
 ### Proposed Procedures and methods
 
 * [BEP 8: Privacy Policy](https://github.com/bokeh/bokeh/wiki/BEP-8:-Privacy-Policy)
-* [BEP 9: Python and Numpy Version Support](https://github.com/bokeh/bokeh/wiki/BEP-9:-Python-and-Numpy-Version-Support)
+* [BEP 9: Downstream Version Support](https://github.com/bokeh/bokeh/wiki/BEP-9:-Downstream-Version-Support)
 
 ### Retired Procedures and methods
 
