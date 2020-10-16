@@ -8,7 +8,7 @@ This document defines the privacy policy for the Bokeh Project.
 
 # Revisions
 
-Changes to this document, including updates to the Core Team membership, shall be recorded below:
+Changes to this document, shall be recorded below:
 
 |Date| Change|
 |------|---------------------------|
