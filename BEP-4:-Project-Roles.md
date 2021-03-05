@@ -46,6 +46,7 @@ The current Core Team comprises:
 * [Luke Canavan](https://github.com/canavandl) (luke@bokeh.org)
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
 * [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
+* [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
 * [Mateusz Paprocki](https://github.com/mattpap) (mateusz@bokeh.org)
 * [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
@@ -90,3 +91,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2020-05-03| Clarified NF Committee vs Core Team duties|
 |2020-05-03| Add section for conduct sub-committee|
 |2020-05-26| Pavithra Eswaramoorthy added to Core Team|
+|2021-03-05| Timo Cornelius Metzger added to Core Team|
