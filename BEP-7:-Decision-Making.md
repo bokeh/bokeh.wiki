@@ -1,4 +1,4 @@
-|BEP 7| Branching and Milestones|
+|BEP 7| Decision Making|
 |------|---------------------------|
 |Authors| Bryan Van de Ven |
 |Status| Implemented |
@@ -49,3 +49,4 @@ Changes to this document shall be recorded below:
 |Date| Change|
 |------------|---------------------------|
 | 2020-07-15 | Implemented               |
+| 2021-04-07 | Fixed ncorrect title      |
