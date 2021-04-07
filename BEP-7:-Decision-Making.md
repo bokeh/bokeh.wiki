@@ -49,4 +49,4 @@ Changes to this document shall be recorded below:
 |Date| Change|
 |------------|---------------------------|
 | 2020-07-15 | Implemented               |
-| 2021-04-07 | Fixed ncorrect title      |
+| 2021-04-07 | Fixed incorrect title     |
