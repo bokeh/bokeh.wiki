@@ -21,6 +21,7 @@ This page collects governance and policy documents for the project ("BEPs") as w
 * [BEP 2: Release Management](https://github.com/bokeh/bokeh/wiki/BEP-2:-Release-Management)
 
 ### Working documents
+* [Outreachy Project Ideas](https://github.com/bokeh/bokeh/wiki/Outreachy-Project-Ideas)
 * [Glyphs Hit-testing Census](https://github.com/bokeh/bokeh/wiki/Glyph-Hit-Testing-Census)
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
 * [Interactive Legend Improvements](https://github.com/bokeh/bokeh/wiki/Interactive-Legend-Improvements)
