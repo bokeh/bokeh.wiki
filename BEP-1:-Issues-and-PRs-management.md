@@ -91,7 +91,7 @@ We use Github milestones to proactively describe expected time-scales for **Issu
 
 If you start to work in an **Issue**, the milestone should be updated to reflect the expected release accordingly.
 
-Full details about the process for milestones is described in [BEP 6: Branching and Milestones](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-and-Milestones).
+Full details about the process for milestones is described in [BEP 6: Branching Strategy](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-Strategy).
 
 # Pull Requests
 
