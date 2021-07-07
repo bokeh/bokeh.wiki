@@ -72,7 +72,9 @@ Issues may be labeled with informative tags. These are optional, *NON-mutually e
 * `tag: regression`
 * `tag: server`
 
-New `tag` values can be added more liberally, at the discretion of team members.
+The full list of current tag can be viewed [here](https://github.com/bokeh/bokeh/labels?q=tag%3A).
+
+New `tag` values can be added more liberally, at the discretion of team members. When changes to tags are made, a note should be left in the [Perpetual BEP-1 Tag Discussion](https://github.com/bokeh/bokeh/discussions/11411) to document the change.
 
 ### Other Labels
 
@@ -152,3 +154,4 @@ Changes to this document shall be recorded below:
 |Date| Change|
 |------------|---------------------------|
 | 2020-07-11 | Update to reflect current practices |
+| 2021-07-07 | Update for tags discussion |
