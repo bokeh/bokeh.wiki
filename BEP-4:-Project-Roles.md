@@ -14,9 +14,9 @@ The NumFocus committee is primarily responsible for administering use of funds i
 
 The current NumFocus Committee comprises:
 
-* [Sarah Bird](https://github.com/birdsarah) (sarah@bokeh.org)
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
 * [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
+* [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
 * [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
 
@@ -93,3 +93,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2020-05-26| Pavithra Eswaramoorthy added to Core Team|
 |2021-03-05| Timo Cornelius Metzger added to Core Team|
 |2021-03-19| Pavithra replaces Luke on NF Committee|
+|2021-09-13| Timo replaces Sarah on NF Committee|
