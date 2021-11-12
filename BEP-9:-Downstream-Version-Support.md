@@ -1,4 +1,4 @@
-|BEP 6     | Branching and Releases                      |
+|BEP 9     | Branching and Releases                      |
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven          |
 |Status    | WIP                                         |
