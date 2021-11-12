@@ -1,6 +1,6 @@
-|BEP 9     | Branching and Releases                      |
+|BEP 9     | Downstream Version Support                  |
 |----------|---------------------------------------------|
-|Authors   | Bryan Van de Ven          |
+|Authors   | Bryan Van de Ven                            |
 |Status    | WIP                                         |
 |Discussion| https://github.com/bokeh/bokeh/issues/10558 |
 
