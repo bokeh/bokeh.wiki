@@ -32,7 +32,7 @@ In general, good First Issues are:
 
 {Include a list of what needs to be done to successfully close this issue (basically a definition of done). For example:}
 
-{A Pull Request resolving this issue should include:}
+A Pull Request resolving this issue should include:
 - {Updated attributes foo and bar of model Foo in Python}
 - {Updated model Foo in BokehJS and updated view to handle bar}
 - {Updated documentation (docstrings and user guide chapter Foo)}
