@@ -1,7 +1,7 @@
 |BEP 9     | Downstream Version Support                  |
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven                            |
-|Status    | WIP                                         |
+|Status    | Implemented                                 |
 |Discussion| https://github.com/bokeh/bokeh/issues/10558 |
 
 This document describes what versions of Python and NumPy that the Bokeh project commits to support. 
@@ -20,7 +20,7 @@ Bokeh commits to supporting all minor versions of NumPy released in the 24 month
 
 ## Summary
 
-This table summarizes the minimum supported versions for each release branch, and will be updated as new release branches are added. 
+This table summarizes the minimum supported versions for each release branch, and will be updated as new release branches are published. 
 
 |Bokeh | Python | Numpy  |
 |------|----------|--------| 
@@ -36,3 +36,4 @@ Changes to this document shall be recorded below:
 
 |Date| Change|
 |------|---------------------------|
+|2021-12-02 | Implemented |
