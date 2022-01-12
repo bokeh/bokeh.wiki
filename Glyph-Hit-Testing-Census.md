@@ -15,7 +15,6 @@
 | line           |   x   |   x   |       |       |         |
 | multi_line     |   x   |   x   |       |       |         |
 | multi_polygons |   x   |       |   x   |       |         |
-| oval           |   x   |       |       |       | xxx     |
 | patch          |   x   |       |       |       |         |
 | patches        |   x   |       |   x   |       |         |
 | quad           |   x   |   x   |   x   |       | box     |
