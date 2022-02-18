@@ -37,13 +37,10 @@ The Core Team is represented in the GitHub team **@bokeh/core**. The members of 
 * Making and implementing decisions about project infrastructure 
 * Protecting and managing confidential project information such as service passwords
 
-
 It is desirable that at least one half of the NumFOCUS Bokeh project committee should be members of **@bokeh/core** at all times. 
 
-The current Core Team comprises:
+The current active Core Team comprises:
 
-* [Sarah Bird](https://github.com/birdsarah) (sarah@bokeh.org)
-* [Luke Canavan](https://github.com/canavandl) (luke@bokeh.org)
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
 * [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
 * [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
@@ -53,9 +50,16 @@ The current Core Team comprises:
 
 Additionally, the service account `bokeh-integrations` which is used to allow external services to integrate with the Bokeh GitHub organization, is a permanent member of **@bokeh/core**. 
 
-Any member of **@bokeh/core** may request that they be removed, at any time, at which point they will be removed without discussion. All other changes to Core Team membership are decided by agreement of the current members. 
+Any member of **@bokeh/core** may request to leave or change to emeritus status at any time, without discussion. All other changes to Core Team membership are decided by agreement of the current members. 
 
 Changes to Core Team membership should be recorded under the *Revisions* section at the bottom of this document. 
+
+### Emeritus
+
+Moving in and out of involvement is natural end expected in Open Source. We wish to recognize these former Core Team members for their significant and lasting contribtions to the Bokeh project:
+
+* [Sarah Bird](https://github.com/birdsarah) (sarah@bokeh.org)
+* [Luke Canavan](https://github.com/canavandl) (luke@bokeh.org)
 
 ## Development Team
 
@@ -94,3 +98,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2021-03-05| Timo Cornelius Metzger added to Core Team|
 |2021-03-19| Pavithra replaces Luke on NF Committee|
 |2021-09-13| Timo replaces Sarah on NF Committee|
+|2022-02-18| Emeritus section added with Sarah and Luke [#12000](https://github.com/bokeh/bokeh/discussions/12000)|
