@@ -46,6 +46,7 @@ The current active Core Team comprises:
 * [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
 * [Mateusz Paprocki](https://github.com/mattpap) (mateusz@bokeh.org)
 * [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
+* [Ian Thomas](https://github.com/ianthomas23) (ian@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
 
 Additionally, the service account `bokeh-integrations` which is used to allow external services to integrate with the Bokeh GitHub organization, is a permanent member of **@bokeh/core**. 
@@ -99,3 +100,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2021-03-19| Pavithra replaces Luke on NF Committee|
 |2021-09-13| Timo replaces Sarah on NF Committee|
 |2022-02-18| Emeritus section added with Sarah and Luke [#12000](https://github.com/bokeh/bokeh/discussions/12000)|
+|2022-03-02| Add Ian Thomas to the Core Team [#12015](https://github.com/bokeh/bokeh/discussions/12015)|
