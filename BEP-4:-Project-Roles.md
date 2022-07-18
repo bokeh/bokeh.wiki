@@ -15,7 +15,6 @@ The NumFocus committee is primarily responsible for administering use of funds i
 The current NumFocus Committee comprises:
 
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
-* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
 * [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
 * [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
@@ -24,10 +23,10 @@ The current NumFocus Committee comprises:
 
 Additionally a subset of the NumFocus Committee is responsible for the addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to [conduct@bokeh.org](mailto:conduct@bokeh.org) are currently received by:
 
-* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
+* [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
 
-In the event it is necessary to make a report involving someone on the NumFocus committee itself, please use the general [NumFocus CoC reporting form](https://numfocus.org/code-of-conduct).
+In the event it is necessary to make a report involving someone on the NumFocus Committee itself, please use the general [NumFocus CoC reporting form](https://numfocus.org/code-of-conduct).
 
 ## Core Team
 
@@ -42,7 +41,6 @@ It is desirable that at least one half of the NumFOCUS Bokeh project committee s
 The current active Core Team comprises:
 
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
-* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
 * [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
 * [Mateusz Paprocki](https://github.com/mattpap) (mateusz@bokeh.org)
 * [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
@@ -57,10 +55,11 @@ Changes to Core Team membership should be recorded under the *Revisions* section
 
 ### Emeritus
 
-Moving in and out of involvement is natural end expected in Open Source. We wish to recognize these former Core Team members for their significant and lasting contribtions to the Bokeh project:
+Moving in and out of involvement is natural end expected in Open Source. We wish to recognize these former Core Team members for their significant and lasting contributions to the Bokeh project:
 
 * [Sarah Bird](https://github.com/birdsarah) (sarah@bokeh.org)
 * [Luke Canavan](https://github.com/canavandl) (luke@bokeh.org)
+* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
 
 ## Development Team
 
@@ -101,3 +100,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2021-09-13| Timo replaces Sarah on NF Committee|
 |2022-02-18| Emeritus section added with Sarah and Luke [#12000](https://github.com/bokeh/bokeh/discussions/12000)|
 |2022-03-02| Add Ian Thomas to the Core Team [#12015](https://github.com/bokeh/bokeh/discussions/12015)|
+|2022-07-17| Carolyn moved to Core Emeritus, Pavithra added to Conduct committee|
