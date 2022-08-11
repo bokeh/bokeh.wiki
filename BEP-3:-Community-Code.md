@@ -12,4 +12,4 @@ your back.
 |Status| Implemented |
 |Discussion| https://github.com/bokeh/bokeh/issues/4854 |
 
-For the final document, see [CODE_OF_CONDUCT.md](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md)
+For the final document, see [CODE_OF_CONDUCT.md](https://github.com/bokeh/bokeh/blob/main/CODE_OF_CONDUCT.md)
