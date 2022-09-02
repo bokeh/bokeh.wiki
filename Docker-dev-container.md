@@ -49,7 +49,7 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
 8. Control is then returned to the user in a `bash` shell which already has the conda `bkdev` environment enabled. This can be used in the normal way.
 
-   1. To build bokeh, use `bash scripts/install_node_modules.sh` then `pip install -ve .`.
+   1. To build bokeh, use `bash scripts/install_node_modules.sh` then `pip install -ve .`
 
    2. To run an example bokehjs integration test, use `cd bokehjs; node make test:integration -k "Blackbody"`.
 
