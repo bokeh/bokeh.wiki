@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A docker image is created periodically and can be downloaded from github actions (https://github.com/bokeh/bokeh/actions/workflows/bokeh-docker-build.yml) but eventually will be downloaded from docker hub (https://hub.docker.com/u/bokeh). The image allows users to build and run bokeh in a controlled Linux environment (Ubuntu 20.04) regardless of the Operating System they are running on.
+A docker image is created periodically and can be downloaded from github actions (https://github.com/bokeh/bokeh/actions/workflows/bokeh-docker-build.yml) but eventually will be downloaded from docker hub (https://hub.docker.com/u/bokeh). The image allows users to build and run bokeh in a controlled Linux environment (Ubuntu 22.04) regardless of the Operating System they are running on.
 
 The idea is that the developer has the bokeh github repository checked out locally on their computer. Call this the "host" system. The developer then downloads the latest docker image and runs this image in a new docker container. The directory containing the bokeh github repo on the host system is shared with the docker container (this is known as a docker volume) so that both can read and write to the shared directory.
 
@@ -37,19 +37,19 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
 6. Start a new docker container.
 
-   1. Use `ci/docker/docker_run.sh bokeh-dev:latest`
+   1. Use `scripts/docker/docker_run.sh bokeh-dev:latest`
 
-   2. You may have to use `bash ci/docker/docker_run.sh bokeh-dev:latest` if your filesystem does not support executable flags (e.g. Windows).
+   2. You may have to use `bash scripts/docker/docker_run.sh bokeh-dev:latest` if your filesystem does not support executable flags (e.g. Windows).
 
    3. You can use a different tag if you wish, e.g. `bokeh-dev:chrome_96`. If you do not specify a tag, `latest` is assumed.
 
-   4. By default the system will use conda Python 3.9. If you wish to use a different version of Python, e.g. 3.8, use something like `BOKEH_DOCKER_PY=3.8 ci/docker/docker_run.sh bokeh-dev:latest`
+   4. By default the system will use conda Python 3.9. If you wish to use a different version of Python, e.g. 3.8, use something like `BOKEH_DOCKER_PY=3.8 scripts/docker/docker_run.sh bokeh-dev:latest`
 
-   5. When the container starts it checks that it is in the base directory of a bokeh github repo and whether or not `conda` has been installed into the directory `/home/docker/conda_bokeh`. If `conda` has not been installed it downloads and installs miniconda and the required dependencies according to the version of Python required. For example, if Python 3.9 is requested it will use the list of dependencies from `ci/environment-test-3.9.yml`.
+   5. When the container starts it checks that it is in the base directory of a bokeh github repo and whether or not `conda` has been installed into the directory `/home/docker/conda_bokeh`. If `conda` has not been installed it downloads and installs miniconda and the required dependencies according to the version of Python required. For example, if Python 3.9 is requested it will use the list of dependencies from `scripts/environment-test-3.9.yml`.
 
 8. Control is then returned to the user in a `bash` shell which already has the conda `bkdev` environment enabled. This can be used in the normal way.
 
-   1. To build bokeh, use `bash ci/install_node_modules.sh` then `python setup.py install`.
+   1. To build bokeh, use `bash scripts/install_node_modules.sh` then `pip install -ve .`.
 
    2. To run an example bokehjs integration test, use `cd bokehjs; node make test:integration -k "Blackbody"`.
 
@@ -81,13 +81,13 @@ The image is fully tested on Windows 10, but care is needed to avoid some common
 
 ## Advanced
 
-There are a number of environment variables you can use when starting a docker container for the first time, e.g. `BOKEH_DOCKER_CHROME_VERSION=1 ci/docker/docker_run.sh bokeh-dev:latest`.  Here is the full list:
+There are a number of environment variables you can use when starting a docker container for the first time, e.g. `BOKEH_DOCKER_CHROME_VERSION=1 scripts/docker/docker_run.sh bokeh-dev:latest`.  Here is the full list:
 
 * `BOKEH_DOCKER_CHROME_VERSION=1`. Print the version of chrome used in the container and return immediately. This is used by the docker github action to correctly tag the image with the chrome version.
 
 * `BOKEH_DOCKER_CONDA=0`. Do not automatically install conda and the dependencies. This can be useful for checking something within the container without having to wait for the conda install.
 
-* `BOKEH_DOCKER_PY=3.8` or some other version. Use `ci/environment-test-3.8.yml` to install a conda environment with a particular version of Python. The default is 3.9.
+* `BOKEH_DOCKER_PY=3.8` or some other version. Use `scripts/environment-test-3.8.yml` to install a conda environment with a particular version of Python. The default is 3.9.
 
 * `BOKEH_DOCKER_BUILD=1`. Build bokeh before returning control to the user. This is used by the docker github action if the build and test option is selected.
 
