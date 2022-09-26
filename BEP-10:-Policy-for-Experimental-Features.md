@@ -10,7 +10,7 @@ This document describes required policies for adding experimental features.
 
 In some cases it may be desirable to add new features before they are fully developed. This could be because the feature is deemed to be extremely important, enough that putting it in the hands of users is an overriding priority. Or because fully developing the feature requires obtaining feedback from actual usage to drive future refinements. 
 
-At the same time, it is important to communicate this experimental status to users as effectively and unequivocally as possible. This is primarily in order that users can make informed decisions whether to use an experimental feature or not. However, the requirements in laid out in this BEP can also serve to head off support questions surrounding changes to experimental features.  
+At the same time, it is important to communicate this experimental status to users as effectively and unequivocally as possible. This is primarily in order that users may make informed decisions whether to use an experimental feature or not. However, the requirements in laid out in this BEP can also serve to head off support questions surrounding changes to experimental features.  
 
 ## Definition
 
@@ -18,7 +18,7 @@ The definition of "experimental feature" is intended to cover any new features f
 
 ## Requirements
 
-This section stipulates requirements for documentation, warning, and testing that must be met for the inclusion of an experimental feature. 
+This section stipulates requirements for documentation, warning, and testing requirements that must be met for the inclusion of an experimental feature. 
 
 ### Documentation requirement
 
@@ -26,7 +26,7 @@ Docstrings or property helpstrings related to experimental features shall includ
 
 ```rst
 .. warning::
-  {feature name} is currently experimental. It it subject to change or removal in future releases.
+  {feature name} is currently experimental. It is subject to change or removal in future releases.
 ```
 ### Warning Requirement
 
