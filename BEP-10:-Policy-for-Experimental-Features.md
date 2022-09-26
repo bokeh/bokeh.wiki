@@ -28,7 +28,7 @@ Docstrings or property helpstrings related to experimental features shall includ
 .. warning::
   {feature name} is currently experimental. It is subject to change or removal in future releases.
 ```
-### Warning Requirement
+### Warning requirement
 
 A `BokehUserWarning` subclass will be added for raising experimental feature warnings:
 
@@ -42,7 +42,7 @@ warnings.warn(message, BokehExperimentalWarning, stacklevel=stacklevel)
 ```
 where the text of `message` is the same as the documentation admonition.
 
-### Testing Requirement
+### Testing requirement
 
 A unit test `test_experimental_{feature name}` shall be added to an appropriate test module. This test will check for the presence of the warning admonition in relevant documentation, and also check that a `BokehExperimentalWarning` is issued when the feature is activated. 
 
