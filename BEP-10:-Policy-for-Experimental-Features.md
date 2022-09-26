@@ -40,7 +40,7 @@ This warning shall be issues whenever an experimental feature is explicitly invo
 ```python
 warnings.warn(message, BokehExperimentalWarning, stacklevel=stacklevel)
 ```
-where the text of `message` is the same as the documentation adominition.
+where the text of `message` is the same as the documentation admonition.
 
 ### Testing Requirement
 
