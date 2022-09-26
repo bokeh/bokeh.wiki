@@ -2,7 +2,7 @@
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven                            |
 |Status    | WIP                                 |
-|Discussion| |
+|Discussion| https://github.com/bokeh/bokeh/discussions/12421 |
 
 This document describes required policies for adding experimental features. 
 
