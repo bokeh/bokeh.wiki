@@ -18,7 +18,7 @@ The definition of "experimental feature" is intended to cover any new features f
 
 ## Requirements
 
-This section stipulates requirements for documentation, warning, and testing requirements that must be met for the inclusion of an experimental feature. 
+This section stipulates requirements for documentation, warning, and testing that must be met for the inclusion of an experimental feature. 
 
 ### Documentation requirement
 
