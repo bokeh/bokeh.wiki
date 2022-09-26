@@ -10,7 +10,7 @@ This document describes required policies for adding experimental features.
 
 In some cases it may be desirable to add new features before they are fully developed. This could be because the feature is deemed to be extremely important, enough that putting it in the hands of users is an overriding priority. Or because fully developing the feature requires obtaining feedback from actual usage to drive future refinements. 
 
-At the same time, it is important to communicate this experimental status to users as effectively and unequivocally as possible. This is primarily in order that users may make informed decisions whether to use an experimental feature or not. However, the requirements in laid out in this BEP can also serve to head off support questions surrounding changes to experimental features.  
+At the same time, it is important to communicate this experimental status to users as effectively and unequivocally as possible. This is primarily in order that users may make informed decisions whether to use an experimental feature or not. However, the requirements in laid out in this BEP can also serve to head off unnecessary support questions surrounding changes to experimental features.  
 
 ## Definition
 
