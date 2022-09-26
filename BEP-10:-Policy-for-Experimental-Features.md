@@ -48,7 +48,7 @@ A unit test `test_experimental_{feature name}` shall be added to an appropriate 
 
 ---
 
-All three of these must remain in place until it is decided that a feature is no longer experimental, and unlikely to change. At that time, the documentation, warning, and test shall all be removed. 
+All three of these must remain in place until it is decided that a feature is no longer experimental, and unlikely to change. At that time, the documentation, warning, and test shall all be removed in the next subsequent release. 
 
 
 |Date| Change|
