@@ -36,7 +36,7 @@ A `BokehUserWarning` subclass will be added for raising experimental feature war
 class BokehExperimentalWarning(BokehUserWarning):
     ''' Warn that a specific feature is currently experimental. '''
 ```
-This warning shall be issues whenever an experimental feature is explicitly invoked (e.g. by setting a particular property, or by calling a specific API function):
+This warning shall be issued whenever an experimental feature is explicitly invoked by a user (e.g. by setting a particular property, or by calling a specific API function):
 ```python
 warnings.warn(message, BokehExperimentalWarning, stacklevel=stacklevel)
 ```
