@@ -12,9 +12,9 @@ In some cases it may be desirable to add new features before they are fully deve
 
 At the same time, it is important to communicate this experimental status to users as effectively and unequivocally as possible. This is primarily in order that users may make informed decisions whether to use an experimental feature or not. However, the requirements in laid out in this BEP can also serve to head off unnecessary support questions surrounding changes to experimental features.  
 
-## Definition
+## Definition and Scope
 
-The definition of "experimental feature" is intended to cover any new features for which future changes are considered *likely*. If there is  any motivation to include any notice in a docstring, etc. about the likelihood that a given feature may change, then the requirements of this BEP shall apply. 
+The definition of "experimental feature" is intended to cover any new features for which future changes are considered *likely*. If there is  any motivation to include any notice in a docstring, etc. about the likelihood that a given feature may change in the future, then the requirements of this BEP shall apply. 
 
 ## Requirements
 
@@ -45,6 +45,36 @@ where the text of `message` is the same as the documentation admonition.
 ### Testing requirement
 
 A unit test `test_experimental_{feature name}` shall be added to an appropriate test module. This test will check for the presence of the warning admonition in relevant documentation, and also check that a `BokehExperimentalWarning` is issued when the feature is activated. 
+
+## Examples
+
+### Properties and models
+
+Bokeh model properties may be marked experimental. At the time of writing, the `Plot.extra_x_scales` property is a current example: 
+```python
+extra_x_scales = Dict(String, Instance(Scale), help="""
+    Additional named scales to make available for mapping x-coordinates.
+    This is useful for adding additional axes.
+
+    .. note:: This feature is experimental and may change in the short term.
+""")
+```
+This property could change in several ways:
+
+* The type (range of acceptable values) may change
+* The default value may change
+* The behavior caused or controlled by the property value may change
+* The property may be renamed or removed altogether
+
+Bokeh models themselves may be marked experimental for similar reasons.
+
+### API classes and functions
+
+Bokeh classes and functions may be marked experimental:
+
+* The call signature or default values may change in incompatible ways
+* The behavior caused or controlled by the function or class may change
+* The function or class may be renamed or removed altogether
 
 ---
 
