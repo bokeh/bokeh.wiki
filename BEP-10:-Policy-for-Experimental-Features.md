@@ -76,9 +76,9 @@ Bokeh classes and functions may be marked experimental:
 * The behavior caused or controlled by the function or class may change
 * The function or class may be renamed or removed altogether
 
----
+## Duration
 
-All three of these must remain in place until it is decided that a feature is no longer experimental, and unlikely to change. At that time, the documentation, warning, and test shall all be removed in the next subsequent release. 
+All three of the requirements must remain in place until it is decided that a feature is no longer experimental, and unlikely to change. At that time, the documentation, warning, and test shall all be removed in the next subsequent release. 
 
 
 |Date| Change|
