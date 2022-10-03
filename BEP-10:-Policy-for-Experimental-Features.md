@@ -6,6 +6,12 @@
 
 This document describes required policies for adding experimental features. 
 
+1. [Rationale](Rationale)
+1. [Definition and Scope](Definition-and-Scope)
+1. [Examples](Examples)
+1. [Requirements](Requirements)
+1. [Duration](Duration)
+
 ## Rationale
 
 In some cases it may be desirable to add new features before they are fully developed. This could be because the feature is deemed to be extremely important, enough that putting it in the hands of users is an overriding priority. Or because fully developing the feature requires obtaining feedback from actual usage to drive future refinements. 
@@ -16,35 +22,6 @@ At the same time, it is important to communicate this experimental status to use
 
 The definition of "experimental feature" is intended to cover any new features for which future changes are considered *likely*. If there is  any motivation to include any notice in a docstring, etc. about the likelihood that a given feature may change in the future, then the requirements of this BEP shall apply. 
 
-## Requirements
-
-This section stipulates requirements for documentation, warning, and testing that must be met for the inclusion of an experimental feature. 
-
-### Documentation requirement
-
-Docstrings or property helpstrings related to experimental features shall include the following boilerplate admonition:
-
-```rst
-.. warning::
-  {feature name} is currently experimental. It is subject to change or removal in future releases.
-```
-### Warning requirement
-
-A `BokehUserWarning` subclass will be added for raising experimental feature warnings:
-
-```python
-class BokehExperimentalWarning(BokehUserWarning):
-    ''' Warn that a specific feature is currently experimental. '''
-```
-This warning shall be issued whenever an experimental feature is explicitly invoked by a user (e.g. by setting a particular property, or by calling a specific API function):
-```python
-warnings.warn(message, BokehExperimentalWarning, stacklevel=stacklevel)
-```
-where the text of `message` is the same as the documentation admonition.
-
-### Testing requirement
-
-A unit test `test_experimental_{feature name}` shall be added to an appropriate test module. This test will check for the presence of the warning admonition in relevant documentation, and also check that a `BokehExperimentalWarning` is issued when the feature is activated. 
 
 ## Examples
 
@@ -75,6 +52,36 @@ Bokeh classes and functions may be marked experimental:
 * The call signature or default values may change in incompatible ways
 * The behavior caused or controlled by the function or class may change
 * The function or class may be renamed or removed altogether
+
+## Requirements
+
+This section stipulates requirements for documentation, warning, and testing that must be met for the inclusion of an experimental feature. 
+
+### Documentation requirement
+
+Docstrings or property helpstrings related to experimental features shall include the following boilerplate admonition:
+
+```rst
+.. warning::
+  {feature name} is currently experimental. It is subject to change or removal in future releases.
+```
+### Warning requirement
+
+A `BokehUserWarning` subclass will be added for raising experimental feature warnings:
+
+```python
+class BokehExperimentalWarning(BokehUserWarning):
+    ''' Warn that a specific feature is currently experimental. '''
+```
+This warning shall be issued whenever an experimental feature is explicitly invoked by a user (e.g. by setting a particular property, or by calling a specific API function):
+```python
+warnings.warn(message, BokehExperimentalWarning, stacklevel=stacklevel)
+```
+where the text of `message` is the same as the documentation admonition.
+
+### Testing requirement
+
+A unit test `test_experimental_{feature name}` shall be added to an appropriate test module. This test will check for the presence of the warning admonition in relevant documentation, and also check that a `BokehExperimentalWarning` is issued when the feature is activated. 
 
 ## Duration
 
