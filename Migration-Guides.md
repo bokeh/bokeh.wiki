@@ -45,23 +45,15 @@ Pass tile specifications (e.g. as string name) directly to ``add_tile`` instead.
     These properties have been removed. Use standard ``width`` and ``height`` for
 all layout-able models.
 
-* ``AuthMixin``
-
-    Class ``AuthMixin`` is replaced by ``AuthRequestHandler``, a sub-class of
+* ``AuthMixin`` is replaced by ``AuthRequestHandler``, a sub-class of
 ``RequestHandler``.
 
-* ``legend`` parameter
-
-    The ``legend`` keyword argument to glyph methods has been removed. Use more
+* ``legend`` keyword argument to glyph methods has been removed. Use more
 specific ``legend_label``, ``legend_group``, and ``legend_field`` instead.
 
-* ``Oval``
+* ``Oval`` glyph has removed. Use ``Ellipse`` instead.
 
-    The ``Oval``glyph is removed. Use ``Ellipse`` instead.
-
-* ``GridSpec``
-
-    This model has been removed with no replacement.
+* ``GridSpec`` has been removed with no replacement.
 
 * ``names`` properties
 
@@ -80,17 +72,11 @@ been removed. Use row, column, and grid layouts instead.
 along with their related glyph methods. Use ``Scatter`` and ``figure.scatter``
 instead.
 
-* ``bokeh.util.session_id``
+* ``bokeh.util.session_id`` has been removed. Use ``bokeh.util.token`` instead.
 
-    This module has been removed. Use ``bokeh.util.token`` instead.
+* ``WebSource`` model has been removed, use ``WebDataSource`` instead.
 
-* ``WebSource``
-
-    This model has been removed, use ``WebDataSource`` instead.
-
-* ``from_networkx``
-
-    The ``from_networkx`` function is now only available to import from
+* ``from_networkx`` function is now only available to import from
 ``bokeh.plotting``.
 
 * Distance Specs
@@ -98,21 +84,15 @@ instead.
     ``ScreenDistanceSpec`` and ``DataDistanceSpec`` are removed. Use ``SizeSpec``
 instead.
 
-* ``EditTool.custom_icon`` 
+* ``EditTool.custom_icon`` has been removed. Use ``Tool.icon`` property instead.
 
-    Use ``Tool.icon`` property instead.
-
-* ``render_mode``
-
-   ``render_mode`` was removed from all annotations. Annotations were cleanly
+* ``render_mode`` was removed from all annotations. Annotations were cleanly
 separated between those which render to canvas and those that use HTML and CSS.
 The default is canvas rendering. Use the new ``HTMLTitle``, ``HTMLLabel`` and
 ``HTMLLabelSet`` models whenever previously ``css`` render mode was used. Note
 that ``Span`` and ``BoxAnnotation`` do not have an HTML equivalent anymore.
 
-* ``FuncTickFormatter``
-
-    ``FuncTickFormatter`` has been renamed to ``CustomJSTickFormatter``.
+* ``FuncTickFormatter`` has been renamed to ``CustomJSTickFormatter``.
 
 * ``HasProps.__subtype__``
 
@@ -138,18 +118,12 @@ like ``cds_view.filter &= other_filter``.
     ``RadioGroup`` and ``CheckboxGroup`` no longer supports ``on_click`` event handlers.
 Use ``on_change('active', cb)`` instead.
 
-* ``ToolbarProxy``
-
-    ``ToolbarProxy`` was removed. To replicate the original behavior, use ``ToolProxy``
+* ``ToolbarProxy`` was removed. To replicate the original behavior, use ``ToolProxy``
 in ``Toolbar`` model.
 
-* ``ToolbarBase``
+* ``ToolbarBase`` abstract base class was merged into ``Toolbar`` model.
 
-    ``ToolbarBase`` abstract base class was merged into ``Toolbar`` model.
-
-* ``ToolButton``
-
-    ``ToolButton`` abstract base class was merged into ``Tool`` model.
+* ``ToolButton`` abstract base class was merged into ``Tool`` model.
 
 * ``MyProperty(..., serialized=False)``
 
