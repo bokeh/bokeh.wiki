@@ -6,7 +6,7 @@
 
 ## 3.0.0
 
-* [Runtime dependencies](#runtime-300)
+* [Dependencies](#runtime-300)
 * [Deprecations](#dep-300)
 * [Additions](#add-300)
 * [Removals](#remove-300)
@@ -16,7 +16,7 @@
 * [Other changes](#other-300)
 
 
-### Runtime dependencies <a name="runtime-300"></a>
+### Dependencies <a name="runtime-300"></a>
 
 Bokeh now requires ``pandas``.
 
@@ -275,7 +275,12 @@ to provide additional overlays.
 
 ## 2.4.0
 
-### Runtime dependencies
+* [Dependencies](#runtime-243)
+* [Deprecations](#dep-243)
+* [Removals](#remove-243)
+* [Python changes](#py-243)
+
+### Dependencies <a name="runtime-243"></a>
 
 Bokeh now requires Python 3.7 or higher.
 
@@ -284,15 +289,7 @@ Bokeh no longer requires the package ``python-dateutil``.
 Bokeh can optionally use the package ``xyzservices`` for managing tile
 source metadata.
 
-### Removals
-
-* Wikimedia Tile Provider
-
-    Wikimedia has restricted their tile service to only function with Wikimedia
-domains, and no longer be publicly usable. Accordingly, the WIKIMEDIA tile
-provider has been removed. Use any of the other tile providers instead.
-
-### New deprecations
+### Deprecations <a name="dep-243"></a>
 
 * ``ScreenDistanceSpec`` and ``DataDistanceSpec`` are deprecated, and now return
 a ``SizeSpec``. Custom extensions using these should use ``SizeSpec`` instead.
@@ -317,7 +314,15 @@ Use ``Document.models.destroy`` instead.
 ``init_`` methods will be removed in bokeh 3.0. This change only affects model
 providing extensions.
 
-### Python changes
+### Removals <a name="remove-243"></a>
+
+* Wikimedia Tile Provider
+
+    Wikimedia has restricted their tile service to only function with Wikimedia
+domains, and no longer be publicly usable. Accordingly, the WIKIMEDIA tile
+provider has been removed. Use any of the other tile providers instead.
+
+### Python changes <a name="other-243"></a>
 
 * ``curstate().file`` is now a dataclass
 
