@@ -232,14 +232,10 @@ and ``{"type": "number", "value": "-inf"}`` respectively.
 
 ### Other changes <a name="other-300"></a>
 
-* ``Minimum.initial`` and ``Maximum.initial``
-
- ``initial`` properties can now have intrinsic default values (infinity and minus infinity respectively) instead
+* ``Minimum.initial`` and ``Maximum.initial`` properties can now have intrinsic default values (infinity and minus infinity respectively) instead
 of ``None`` / ``null``.
 
-* ``Tool.computed_overlays``
-
-    ``Tool.computed_overlays`` was moved to ``ToolView.overlays``, to allow tool views
+* ``Tool.computed_overlays`` was moved to ``ToolView.overlays``, to allow tool views
 to provide additional overlays.
 
 * ``copy_to_clipboard`` icon was renamed to ``copy``
