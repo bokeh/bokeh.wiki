@@ -6,20 +6,29 @@
 
 ## 3.0.0
 
+* [Runtime dependencies](#runtime-300)
+* [Deprecations](#dep-300)
+* [Additions](#add-300)
+* [Removals](#remove-300)
+* [Python changes](#py-300)
+* [JavaScript changes](#js-300)
+* [Protocol changes](#proto-300)
+* [Other changes](#other-300)
 
-### Runtime dependencies
+
+### Runtime dependencies <a name="runtime-300"></a>
 
 Bokeh now requires ``pandas``.
 
 Bokeh now requires the package ``xyzservices`` for managing tile
 source metadata.
 
-### New Deprecations
+### Deprecations <a name="dep-300"></a>
 
 * ``tile_providers.get_providers`` and ``tile_providers.Vendors`` are deprecated.
 Pass tile specifications (e.g. as string name) directly to ``add_tile`` instead.
 
-### Additions
+### Additions <a name="add-300"></a>
 
 * ``Switch`` widget
 
@@ -29,7 +38,7 @@ Pass tile specifications (e.g. as string name) directly to ``add_tile`` instead.
 
     Generates a palette that is a single color with linearly varying alpha.
 
-### Removals
+### Removals <a name="remove-300"></a>
 
 * ``plot_width`` and ``plot_height``
 
@@ -152,14 +161,7 @@ width ``NotSerialized(MyProperty(...))``.
     ``readonly`` argument was removed and ``readonly=True`` case was replaced
 width ``Readonly(MyProperty(...))``.
 
-Renames
-
-* ``copy_to_clipboard`` icon was renamed to ``copy``
-
-* ``Theme`` support for color bars has had the key changed from ``ColorBar`` to
-  ``BaseColorBar`` so that it also supports ``ContourColorBar``.
-
-### Python changes
+### Python changes <a name="py-300"></a>
 
 * ``gridplot()`` return value
 
@@ -186,7 +188,7 @@ underlying color mapping.
     Previously ``RGB.to_hex()`` ignored the alpha value in the string it returned.
 Now it is included in the string if it is less than the default value of 1.0.
 
-### JavaScript changes
+### JavaScript changes <a name="js-300"></a>
 
 * ``figure.xaxis``, etc.
 
@@ -228,7 +230,7 @@ static initialization blocks (``static {}``).
 list of constructed views. For backwards compatibility, ``ViewManager``
 supports iterator protocol.
 
-### Protocol changes
+### Protocol changes <a name="proto-300"></a>
 
 TODO: a lot of changes
 
@@ -254,7 +256,7 @@ Outside of ndarrays, nan, +inf and -inf are now systematically serialized as
 ``{"type": "number", "value": "nan"}``, ``{"type": "number", "value": "+inf"}``
 and ``{"type": "number", "value": "-inf"}`` respectively.
 
-### Other changes
+### Other changes <a name="other-300"></a>
 
 * ``Minimum.initial`` and ``Maximum.initial``
 
@@ -265,6 +267,11 @@ of ``None`` / ``null``.
 
     ``Tool.computed_overlays`` was moved to ``ToolView.overlays``, to allow tool views
 to provide additional overlays.
+
+* ``copy_to_clipboard`` icon was renamed to ``copy``
+
+* ``Theme`` support for color bars has had the key changed from ``ColorBar`` to
+  ``BaseColorBar`` so that it also supports ``ContourColorBar``.
 
 ## 2.4.0
 
