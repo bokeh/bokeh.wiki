@@ -2,6 +2,7 @@
 
 * [3.0.0](#300)
 * [2.4.0](#240)
+* [2.3.0](#230)
 
 ## 3.0.0
 
@@ -355,7 +356,7 @@ providing extensions.
 domains, and no longer be publicly usable. Accordingly, the WIKIMEDIA tile
 provider has been removed. Use any of the other tile providers instead.
 
-### Python changes <a name="other-243"></a>
+### Python changes <a name="py-243"></a>
 
 * ``curstate().file`` is now a dataclass
 
@@ -377,3 +378,13 @@ with attribute access.
 * ``bokeh.core.query`` functions no longer accept callables and/or context in
 queries. This feature added unnecessary complication and was not used inside
 the Bokeh codebase (or ever demonstrated in docs or examples).
+
+## 2.3.0
+
+* [Python changes](#py-230)
+
+### Python changes <a name="py-230"></a>
+
+* HSL class deprecated
+
+  The class bokeh.colors.HSL is deprecated and will be removed in a future release. Use the RGB class, RGB(a) strings, or named colors instead.
