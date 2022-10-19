@@ -5,6 +5,7 @@
 * [2.3.1](#231)
 * [2.3.0](#230)
 * [2.2.0](#220)
+* [2.1.0](#210)
 
 ## 3.0.0
 
@@ -467,3 +468,13 @@ the Bokeh codebase (or ever demonstrated in docs or examples).
 * Implement Renderer._render instead of Renderer.render
 
   Renderers must implement abstract method _render instead render, which is now “final”. This breaking change affects only extension developers.
+
+## 2.1.0
+
+* Minimum Tornado Version
+
+  The minimum tornado version is now 5.1.
+
+* render_mode deprecated
+
+  Tool overlays are now implemented efficiently on the HTML5 canvas without any separate CSS rendering codepath. This makes the render_mode property obsolete. Accordingly, render_mode is deprecated (and ignored) everywhere it currently appears, and will be removed entirely for Bokeh 3.0 in the future.
