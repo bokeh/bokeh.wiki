@@ -4,6 +4,7 @@
 * [2.4.0](#240)
 * [2.3.1](#231)
 * [2.3.0](#230)
+* [2.2.0](#220)
 
 ## 3.0.0
 
@@ -449,3 +450,20 @@ the Bokeh codebase (or ever demonstrated in docs or examples).
 
   Previously, setting plot.frame_width while using sizing_mode:'fixed' did not resize the canvas as expected; the figure would only resize after changing plot.width or plot.plot_width. This behavior has been fixed and now setting plot.width to trigger the resize is no longer needed.
 
+## 2.2.0 
+
+* Oval glyph deprecated
+
+  The Oval glyph is largely duplicative of the ellipse glyph, and will be removed in version 3.0. Use Ellipse instead.
+
+* Tooltip.inner_only deprecated
+
+  This property was non-functional an unnecessary and has been removed. No replacement is provided.
+
+* scenterx and scentery deprecated
+
+  Previosuly, glyphs could implement separate scenterx and scentery to report a “center” location that could anchor hovers. These have been combined in to a single Glyph.scenterxy() method that should be implemented instead. (This change is only relevant if you are implementing a new glyph in Bokeh or in a custom extension.)
+
+* Implement Renderer._render instead of Renderer.render
+
+  Renderers must implement abstract method _render instead render, which is now “final”. This breaking change affects only extension developers.
