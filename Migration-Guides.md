@@ -3,7 +3,6 @@
 * [3.0.0](#300)
 * [2.4.0](#240)
 
-
 ## 3.0.0
 
 * [Dependencies](#runtime-300)
@@ -12,9 +11,29 @@
 * [Removals](#remove-300)
 * [Python changes](#py-300)
 * [JavaScript changes](#js-300)
+* [Layout changes](#layout-300)
+* [CSS changes](#css-300)
 * [Protocol changes](#proto-300)
 * [Other changes](#other-300)
 
+Bokeh 3.0.0 is a major release with the following most notable changes:
+
+* Support for legacy web browser (e.g. IE, non-ES6 compliant) was removed (see <a name="legacy-300"></a>).
+* Support for Python 3.7 was removed and for 3.10 added.
+* Layout and CSS interoperability was redesigned and greatly improved (see <a name="layout-300"></a>).
+* Serialization protocol was redesigned and vastly improved (see <a name="proto-300"></a>).
+* CSS was modularized and all UI components are now Web components (see <a name="css-300"></a>).
+* Django integration was moved to `bokeh_django` (see <a name="remove-300"></a>).
+
+This release is primarily targetted at users of bokeh who are not authors of extensions
+or customized stylesheet. All Python public APIs, except those explicitly marked as
+experimental, are stable and will not undergo intentional breaking changes in bokeh 3.x.
+
+However, we were unable to finalize CSS APIs and some of bokehjs' APIs in the 3.0 release,
+and we will continue working on those and stabilize them in bokeh 3.1. Thus we want to
+make advanced users aware of that fact, which potentially means holdng off migration until
+then. However, we will still uncourage trying out bokeh 3.0, reporting issues and helping
+us out with refinement of those APIs for bokeh 3.1.
 
 ### Dependencies <a name="runtime-300"></a>
 
@@ -39,6 +58,10 @@ Pass tile specifications (e.g. as string name) directly to ``add_tile`` instead.
     Generates a palette that is a single color with linearly varying alpha.
 
 ### Removals <a name="remove-300"></a>
+
+* `bokeh.server.django` was moved to a separate project `bokeh_django`, which
+should be a drop-in replacement in most cases. `bokeh_django` was also updated
+to work with Django 3.x and 4.x.
 
 * ``plot_width`` and ``plot_height``
 
@@ -204,9 +227,49 @@ static initialization blocks (``static {}``).
 list of constructed views. For backwards compatibility, ``ViewManager``
 supports iterator protocol.
 
-### Protocol changes <a name="proto-300"></a>
+### Layout changes <a name="layout-300"></a>
 
-TODO: a lot of changes
+### CSS changes <a name="css-300"></a>
+
+#### Shadow DOM and CSS modularization
+
+Bokeh's UI components were migrated to use Shadow DOM and their CSS was
+modularized. This significantly affects how UI components are implemented.
+
+* Each UI component needs to provide its own styling.
+
+    Previously it was possible to style UI components with global stylesheets.
+    This is not possible anymore, because each component is isolated and has
+    to provide its own complete set of stylesheets. Override `DOMView.styles()`
+    method to provide styling for a component.
+
+* Can't use "global" selectors to access internals of a component.
+
+    For example, one can not expect to set a CSS class on an DOM element and
+    query it from a global stylesheet (this applies to JS  `querySelector()`
+    as well). The exception are CSS variables, which can "pierce" Shadow DOM
+    boundaries. A set of well defined CSS variable will be defined in bokeh 3.1.
+
+* Use `this.shadow_el.append(child_el)` instead of `this.el.append(child_el)`.
+
+    Appending to `this.el` will not fail in any siginificant way, except child
+    elements will not be visible on screen, which could be easily attributed
+    to other issues, like missing or broken CSS stylesheets.
+
+* Use `:host` pseudo selector to style a component.
+
+    `:host` or `:host(.a-css-cls)` (or another variation) is the only way to
+    actually style the root element of a UI component. To style sub elements
+    of a component, one uses normal CSS selectors.
+
+* Use `Event.composedPath()` instead of `Event.target`.
+
+    `Event.target` can not "pierce" Shado DOM boundaries, so it will stop on
+    the first boundary, giving unexpected results. Use `Event.composedPath()`
+    which works with Shadow DOM. One can emulate `Event.target` by using
+    `Event.composedPath()[0]`.
+
+### Protocol changes <a name="proto-300"></a>
 
 * ``references`` attribute was removed and object definitions are now stored in-line
 * ``nan`` and ``+/-inf`` can be serialized
