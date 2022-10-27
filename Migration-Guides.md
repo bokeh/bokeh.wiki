@@ -34,13 +34,13 @@ Bokeh 3.0.0 is a major release with the following most notable changes:
 * CSS was modularized and all UI components are now Web components (see <a name="css-300"></a>).
 * Django integration was moved to `bokeh_django` (see <a name="remove-300"></a>).
 
-This release is primarily targetted at users of bokeh who are not authors of extensions
+This release is primarily targeted at users of bokeh who are not authors of extensions
 or customized stylesheet. All Python public APIs, except those explicitly marked as
 experimental, are stable and will not undergo intentional breaking changes in bokeh 3.x.
 
 However, we were unable to finalize CSS APIs and some of bokehjs' APIs in the 3.0 release,
 and we will continue working on those and stabilize them in bokeh 3.1. Thus we want to
-make advanced users aware of that fact, which potentially means holdng off migration until
+make advanced users aware of that fact, which potentially means holding off migration until
 then. However, we will still uncourage trying out bokeh 3.0, reporting issues and helping
 us out with refinement of those APIs for bokeh 3.1.
 
@@ -76,6 +76,8 @@ to work with Django 3.x and 4.x.
 
     These properties have been removed. Use standard ``width`` and ``height`` for
 all layout-able models.
+
+* `Panel` was renamed to `TabPanel`.
 
 * ``AuthMixin`` is replaced by ``AuthRequestHandler``, a sub-class of
 ``RequestHandler``.
