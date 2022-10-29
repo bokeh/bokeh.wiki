@@ -34,15 +34,10 @@ Bokeh 3.0.0 is a major release with the following most notable changes:
 * CSS was modularized and all UI components are now Web components (see <a name="css-300"></a>).
 * Django integration was moved to `bokeh_django` (see <a name="remove-300"></a>).
 
-This release is primarily targeted at users of bokeh who are not authors of extensions
-or customized stylesheet. All Python public APIs, except those explicitly marked as
-experimental, are stable and will not undergo intentional breaking changes in bokeh 3.x.
-
-However, we were unable to finalize CSS APIs and some of bokehjs' APIs in the 3.0 release,
-and we will continue working on those and stabilize them in bokeh 3.1. Thus we want to
-make advanced users aware of that fact, which potentially means holding off migration until
-then. However, we will still uncourage trying out bokeh 3.0, reporting issues and helping
-us out with refinement of those APIs for bokeh 3.1.
+Some CSS and BokehJS APIs are still evolving as of the 3.0 release. Advanced users of custom 
+extensions or programmatically customized stylesheets may want to wait until version 3.1, 
+when these APIs will be stabilized. All other public APIs, except those explicitly marked 
+as experimental, are regarded as stable and will not undergo intentional changes in Bokeh 3.x.
 
 ### Dependencies <a name="runtime-300"></a>
 
@@ -132,7 +127,7 @@ that ``Span`` and ``BoxAnnotation`` do not have an HTML equivalent anymore.
 
     Explicit sub-typing support was removed both from models and the protocol.
 If you want to extend existing models without the need for providing an
-implementation, then use data models (e.g. extend from ``DataModel``).
+implementation, then use data models (e.g. extend from ``DataModel``.
 
 * ``CDSView.source``
 
