@@ -312,6 +312,8 @@ to provide additional overlays.
 * ``Theme`` support for color bars has had the key changed from ``ColorBar`` to
   ``BaseColorBar`` so that it also supports ``ContourColorBar``.
 
+* Image glyphs `Image` and `ImageRGBA` require 2d ndarray data for images, ragged "lists of lists" are no longer supported.
+
 ## 2.4.0
 
 * [Dependencies](#runtime-243)
