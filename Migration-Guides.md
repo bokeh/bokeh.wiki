@@ -67,6 +67,11 @@ Pass tile specifications (e.g. as string name) directly to ``add_tile`` instead.
 should be a drop-in replacement in most cases. `bokeh_django` was also updated
 to work with Django 3.x and 4.x.
 
+* ``Figure``
+
+    The duplicative attribute `Figure` (capital-F) was removed from `bokeh.plotting`.
+    Use `bokeh.plotting.figure` (lowercase-f) instead. 
+
 * ``plot_width`` and ``plot_height``
 
     These properties have been removed. Use standard ``width`` and ``height`` for
