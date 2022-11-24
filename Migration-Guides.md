@@ -46,6 +46,8 @@ Bokeh now requires ``pandas``.
 Bokeh now requires the package ``xyzservices`` for managing tile
 source metadata.
 
+Bokeh now requires ``contourpy``.
+
 ### Deprecations <a name="dep-300"></a>
 
 * ``tile_providers.get_providers`` and ``tile_providers.Vendors`` are deprecated.
