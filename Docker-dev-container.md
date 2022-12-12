@@ -39,7 +39,7 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
    2. To run an example bokehjs integration test, use `cd bokehjs; node make test:integration -k "Blackbody"`.
 
-   3. To run a `bokeh serve` example use `bokeh serve --show examples/app/sliders.py`. This uses port 5006 on the docker container which is mapped directly across to `localhost:5006` of the host system and can hence be viewed in the host system as usual by opening a browser at `localhost:5006/sliders`
+   3. To run a `bokeh serve` example use `bokeh serve --show examples/server/app/sliders.py`. This uses port 5006 on the docker container which is mapped directly across to `localhost:5006` of the host system and can hence be viewed in the host system as usual by opening a browser at `localhost:5006/sliders`
 
    4. To leave the docker container, type `exit`
 
