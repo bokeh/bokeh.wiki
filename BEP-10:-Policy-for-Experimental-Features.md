@@ -1,7 +1,7 @@
-|BEP 10    | Downstream Version Support                  |
+|BEP 10    | Policy for Experimental Features            |
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven                            |
-|Status    | WIP                                 |
+|Status    | WIP                                         |
 |Discussion| https://github.com/bokeh/bokeh/discussions/12421 |
 
 This document describes required policies for adding experimental features. 
