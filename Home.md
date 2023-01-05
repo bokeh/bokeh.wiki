@@ -11,11 +11,11 @@ This page collects governance and policy documents for the project ("BEPs") as w
 * [BEP 6: Branching Strategy](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-Strategy)
 * [BEP 7: Decision Making](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making)
 * [BEP 9: Downstream Version Support](https://github.com/bokeh/bokeh/wiki/BEP-9:-Downstream-Version-Support)
+* [BEP 10: Policy for Experimental Features](https://github.com/bokeh/bokeh/wiki/BEP-10:-Policy-for-Experimental-Features)
 
 ### Proposed Procedures and methods
 
 * [BEP 8: Privacy Policy](https://github.com/bokeh/bokeh/wiki/BEP-8:-Privacy-Policy)
-* [BEP 10: Policy for Experimental Features](https://github.com/bokeh/bokeh/wiki/BEP-10:-Policy-for-Experimental-Features)
 
 ### Retired Procedures and methods
 
