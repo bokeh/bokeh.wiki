@@ -1,7 +1,7 @@
 |BEP 10    | Policy for Experimental Features            |
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven                            |
-|Status    | WIP                                         |
+|Status    | Implemented                                 |
 |Discussion| https://github.com/bokeh/bokeh/discussions/12421 |
 
 This document describes required policies for adding experimental features. 
@@ -90,3 +90,4 @@ All three of the requirements must remain in place until it is decided that a fe
 
 |Date| Change|
 |------|---------------------------|
+|2023-01-05 | Implemented |
