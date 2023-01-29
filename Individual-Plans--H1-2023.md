@@ -12,6 +12,8 @@
 
 * speed up docs build
 
+  Our docs currently take very long to build. The examples work described above may help improve things, but is probably not the entire story. 
+
 * auto API linking
 
   Example code in our docs should auto-link
