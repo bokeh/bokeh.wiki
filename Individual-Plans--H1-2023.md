@@ -1,4 +1,4 @@
-
+This page is a place for **@bokeh/core** to collect high-level thoughts and informal plans for things they expect or hope to be able to work on in the next ~6 months. 
 
 ## Bryan 
 
