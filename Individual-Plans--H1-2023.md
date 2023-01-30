@@ -2,6 +2,16 @@ This page is a place for **@bokeh/core** to collect high-level thoughts and info
 
 ## Bryan 
 
+### Vectorized annotations
+
+There is historical design cruft around the division between some glyphs and some annotations. I would like to achieve *as a group*, a consistent plan forward that will clear up the current situation (with any necessary deprecations), as well as guide future work when new drawing features are to be added. A specific outcome is to clearly enunciate questions like:
+
+* what are firm technical differences between glyphs and annotations 
+* what features should all annotations support (are there sub-categories?)
+* what are consistent naming conventions we can adopt now and carry into future work
+
+This work is primarily planning and discussion, but eventually someone(s) will do work around the glyhp and annotations modules of both Bokeh and BokehJS.
+
 ### Documentation improvements
 
 * revamp example handling
