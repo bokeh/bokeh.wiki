@@ -7,8 +7,10 @@ This page is a place for **@bokeh/core** to collect high-level thoughts and info
 There is historical design cruft around the division between some glyphs and some annotations. I would like to achieve *as a group*, a consistent plan forward that will clear up the current situation (with any necessary deprecations), as well as guide future work when new drawing features are to be added. A specific outcome is to clearly enunciate questions like:
 
 * what are firm technical differences between glyphs and annotations 
-* what features should all annotations support (are there sub-categories?)
+* what features and APIs should all annotations support (are there sub-categories?)
 * what are consistent naming conventions we can adopt now and carry into future work
+
+Keeping in mind that sometimes things may fall into *both* categories, e.g. we may want a `Text` glyph, and also a vectorized `Labels` (since the term "label" has widespread significance and meaning within the dataviz world). They should share as much implementation as possible, but also clearly demonstrate the conceptual intentions behind "glyph" and "annotation" individually. 
 
 This work is primarily planning and discussion, but eventually someone(s) will do work around the glyhp and annotations modules of both Bokeh and BokehJS.
 
