@@ -12,7 +12,7 @@ There is historical design cruft around the division between some glyphs and som
 
 Keeping in mind that sometimes things may fall into *both* categories, e.g. we may want a `Text` glyph, and also a vectorized `Labels` (since the term "label" has widespread significance and meaning within the dataviz world). They should share as much implementation as possible, but also clearly demonstrate the conceptual intentions behind "glyph" and "annotation" individually. 
 
-This work is primarily planning and discussion, but eventually someone(s) will do work around the glyhp and annotations modules of both Bokeh and BokehJS.
+This work is primarily planning and discussion, but eventually someone(s) will do work around the glyph and annotations modules of both Bokeh and BokehJS.
 
 ### Documentation improvements
 
@@ -51,3 +51,35 @@ Any work should be confined to https://github.com/bokeh/demo.bokeh.org and AWS a
    We are ten years overdue for having any automated testing that actually exercises real notebooks. It's not clear what the best approach is, so some exploration and discussion will be necessary. 
 
 I would expect work to be mostly contained under `bokeh/tests` and `.github/workflows` 
+
+## Ian
+
+### Contouring improvements
+
+We have a working implementation of contour plots, but improvements are needed to make it really useful. These ideas were originally in the [Contouring Roadmap discussion](https://github.com/bokeh/bokeh/discussions/12234).
+
+* Automatic calculation of contour levels. User specifies the number of levels required and they are calculated based on the supplied data limits. There are possibilities for linearly and logarithmically spaced levels, and linearly symmetric about zero, maybe more later. User may not receive exactly the requested number of levels as the requirement that the levels are sensibly spaced is more important.
+
+* Ways of specifying vector visual properties without knowing the number of levels in advance. This applies to all `fill` and `line` visual properties, and there will be extra palette-specific possibilities for `fill_color` and `line_color`. I am expecting the validation and calculation of these properties to occur on the Python side as all other contour validation and calculation occurs there.
+
+* Extending colorbar above and below the `level` range for filled contours. Before this, there are always contour lines calculated and drawn at the lower and upper `level` limits. If you "extend above" there will be an additional set of filled polygons from the maximum `level` upwards. If you "extend below" there will be an additional set of filled polygons from the minimum `level` downwards. This needs a sensible API and a way of indicating it visually on a colorbar, e.g through the use of filled triangles at the upper and/or lower limits.
+
+### WebGL improvements
+
+These ideas are mostly from the [WebGL Roadmap discussion](https://github.com/bokeh/bokeh/discussions/11369).
+
+* Improved single line rendering. I have an idea for a different approach in the line shaders that could be both simpler code and faster to run. It should also address some of the current dashed line limitations.
+
+* Dashed line support for markers, meaning fixed-shape glyphs. Initially I am only considering some of the more commonly used and easy to implement shapes such as squares and circles.
+
+* `Multiline` glyph. The WebGL part of this is fairly easy, but it also requires a restructuring of the BokehJS rendering loop so that a single `render` call can blit and clear the WebGL canvas multiple times.
+
+* Arbitrary area glyphs, including with holes in them. This is going to need JavaScript or WASM tesselation/triangulation functionality.
+
+* Mechanisms to minify the shader code, and allow insertion of code into shaders. For example, we only want a single copy of the code that draws the various hatch patterns, and this needs to be used in both marker and arbitrary area shaders.
+
+Note that I am not aiming here for full WebGL support.
+
+### BokehJS documentation
+
+I'd like documentation on BokehJS to be auto-generated, whether that is standalone or part of the sphinx doc build system. Primarily my interest is to provide contributors with better information on the API including the availability or not of handy utilities such as `ndarray` classes and functions. But it should also be useful for users who are interesting in accessing BokehJS functionality through extensions and/or callbacks.
