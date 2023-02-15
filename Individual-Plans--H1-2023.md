@@ -83,3 +83,16 @@ Note that I am not aiming here for full WebGL support.
 ### BokehJS documentation
 
 I'd like documentation on BokehJS to be auto-generated, whether that is standalone or part of the sphinx doc build system. Primarily my interest is to provide contributors with better information on the API including the availability or not of handy utilities such as `ndarray` classes and functions. But it should also be useful for users who are interesting in accessing BokehJS functionality through extensions and/or callbacks.
+
+## Timo 
+
+### Documentation
+
+* Continuously improve readability and structure
+* Update to most recent version of Sphinx (currently pinned to 5.1) and theme (currently pinned to 0.9)
+* Help with automating documentation
+
+### Tutorial
+
+* Keep improving the new tutorial https://github.com/bokeh/tutorial
+* Potentially record tutorial videos of some or all chapters
