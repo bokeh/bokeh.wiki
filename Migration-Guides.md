@@ -1,5 +1,6 @@
 # Migration guides
 
+* [3.2.0](#320)
 * [3.1.0](#310)
 * [3.0.0](#300)
 * [2.4.0](#240)
@@ -12,6 +13,15 @@
 * [1.2.0](#120)
 * [1.1.0](#110)
 * [1.0.0](#100)
+
+## 3.2.0 (dev)
+
+* [Deprecations](#deprecations-320)
+* [Changes](#changes-320)
+
+### Deprecations <a name="deprecations-320"></a>
+
+### Changes <a name="changes-320"></a>
 
 ## 3.1.0
 
