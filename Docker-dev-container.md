@@ -29,7 +29,7 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
    2. On Windows using PowerShell use `bash ./scripts/docker/docker_run.sh bokeh/bokeh-dev:branch-3.1`
 
-   3. By default the system will use conda Python 3.9. If you wish to use a different version of Python, e.g. 3.10, use something like `BOKEH_DOCKER_PY=3.10 scripts/docker/docker_run.sh bokeh-dev:latest`
+   3. By default the system will use conda Python 3.9. If you wish to use a different version of Python, e.g. 3.10, use something like `BOKEH_DOCKER_PY=3.10 scripts/docker/docker_run.sh bokeh/bokeh-dev:latest`
 
    4. When the container starts it checks that it is in the base directory of a bokeh github repo and whether or not `conda` has been installed into the directory `/home/docker/conda_bokeh`. If `conda` has not been installed it downloads and installs miniconda and the required dependencies according to the version of Python required. For example, if Python 3.9 is requested it will use the list of dependencies from `scripts/environment-test-3.9.yml`.
 
