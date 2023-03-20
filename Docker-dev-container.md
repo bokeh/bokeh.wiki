@@ -54,7 +54,7 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
 ## Notes for Windows users
 
-The image is fully tested on Windows 11, but care is needed to avoid some common problems.
+The image has been tested on Windows 11, but care is needed to avoid some common problems.
 
 1. If the bokeh github repo is stored on the Windows filesystem, it will not have executable flags for the bash scripts. Hence it may be necessary to prefix the running of shell scripts with `bash`.
 
