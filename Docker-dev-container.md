@@ -21,13 +21,13 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
 4. `cd` to the base directory of your bokeh github repository.
 
-5. If you are on macOS or Windows, ensure that Docker Desktop is running.
+5. If you are on macOS or Windows, start Docker Desktop.
 
-6. Start a new docker container. This will automatically download the docker image and install the required `conda` packages which can take a few minutes.
+6. Start a new docker container using the script that is in the Bokeh code base in the `scripts/docker` directory.
 
    1. On Linux or macOS use `scripts/docker/docker_run.sh bokeh/bokeh-dev:branch-3.1`
 
-   2. On Windows, assuming you are using Git Bash, use `winpty bash ./scripts/docker/docker_run.sh bokeh/bokeh-dev:branch-3.1`
+   2. On Windows using PowerShell use `bash ./scripts/docker/docker_run.sh bokeh/bokeh-dev:branch-3.1`
 
    3. By default the system will use conda Python 3.9. If you wish to use a different version of Python, e.g. 3.10, use something like `BOKEH_DOCKER_PY=3.10 scripts/docker/docker_run.sh bokeh-dev:latest`
 
@@ -35,7 +35,7 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
 7. Control is then returned to the user in a `bash` shell which already has the conda `bkdev` environment enabled. This can be used in the normal way.
 
-   1. To build bokeh, use `scripts/ci/install_node_modules.sh` then `pip install -ve .`
+   1. To build bokeh, use `pip install -ve .`
 
    2. To run an example bokehjs integration test, use `cd bokehjs; node make test:integration -k "Blackbody"`.
 
@@ -54,7 +54,7 @@ The docker container installs miniconda and all of the bokeh conda dependencies 
 
 ## Notes for Windows users
 
-The image is fully tested on Windows 10, but care is needed to avoid some common problems.
+The image is fully tested on Windows 11, but care is needed to avoid some common problems.
 
 1. If the bokeh github repo is stored on the Windows filesystem, it will not have executable flags for the bash scripts. Hence it may be necessary to prefix the running of shell scripts with `bash`.
 
@@ -62,7 +62,7 @@ The image is fully tested on Windows 10, but care is needed to avoid some common
 
 3. Use PowerShell to run docker commands.
 
-4. Use Linux forward slashes not Windows back slashes for paths.
+4. Use Linux forward slashes not Windows back slashes for paths when using `bash`.
 
 
 ## Advanced
