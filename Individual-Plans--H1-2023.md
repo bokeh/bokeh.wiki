@@ -90,7 +90,7 @@ I'd like documentation on BokehJS to be auto-generated, whether that is standalo
 
 Add support for:
 
-* multiple plots per canvas and arbitary plot positioning
+* multiple plots per canvas and arbitrary plot positioning
 * layouts of legends, color bars and possibly other annotations
 * legends, color bars and plot independent layouts on separate canvases
 
@@ -99,14 +99,14 @@ Add support for:
 Allow all data intensive computations (`set_data`, `map_data`, hit testing, etc.) and painting
 (using offscreen canvas where applicable) to be performed off the main thread in dedicated web
 workers. In the longer term, consider performing all data processing in web workers, including
-receiveing data through web sockets. Focus on making bokehjs' UI more responsive when handling
+receiving data through web sockets. Focus on making bokehjs' UI more responsive when handling
 large amounts of data. This work needs to be coordinated with adding support for web assembly
 and bokehjs packaging reorganization.
 
 ### Robustify data handling in bokehjs
 
 Introduce web assembly to bokehjs, to allow using tooling and a programming language better
-suited for handling data. A language and a respective tool chain need to be chosen. Curently
+suited for handling data. A language and a respective tool chain need to be chosen. Currently
 Rust is under evaluation in PR [#12961](https://github.com/bokeh/bokeh/pull/12961). Similarly
 to multi-threading support, consider re-implementation of data processing logic. Consider
 utilization of SIMD where applicable. Add support for 64-bit integer arrays, handle complex
@@ -115,15 +115,15 @@ for handling ndarrays. Consider supporting other data/array formats (e.g. arrow)
 
 ### Improve bokehjs packaging and development
 
-Rething how we build, package and bundle bokehjs. Specifically reduce or completely elliminate
+Rethink how we build, package and bundle bokehjs. Specifically reduce or completely eliminate
 usage of tsc's compiler APIs in favour of a faster tool chain (e.g. [swc](https://swc.rs/)).
 Split bokehjs into smaller self-contained packages. Split-off plotting/vis code into its
 own bundle. Finalize support for ESM bundles. Investigate alternative bundling schemes
-(e.g. use scope hoisting and elliminate `Bokeh.require()`).
+(e.g. use scope hoisting and eliminate `Bokeh.require()`).
 
 ### Improve validation and error handling
 
-Add support for validating of the shape and types of data whether it maches with capabilities
+Add support for validating of the shape and types of data whether it matches with capabilities
 of associated glyphs'. Currently it's impossible to verify whether the supplied data makes
 sense, at least not until bokehjs tries to process it. Allow to report many or all issues
 during validation, instead of quitting on the first one. This principle should be applied
@@ -131,7 +131,7 @@ more generally across bokeh and bokehjs.
 
 Separately, make bokehjs more error resilient by not allowing unhandled exceptions. Any
 such exceptions should only indicate bugs and not usage error. All usage errors should
-be either recoverable or presented in the UI with an explantation how to recover from
+be either recoverable or presented in the UI with an explanation how to recover from
 them manually.
 
 ### Create JSON schema for the protocol
