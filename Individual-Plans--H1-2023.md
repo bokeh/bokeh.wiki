@@ -153,3 +153,23 @@ should make it easier to create new tools targeting bokeh's protocol and bokehjs
 
 * Keep improving the new tutorial https://github.com/bokeh/tutorial
 * Potentially record tutorial videos of some or all chapters
+
+## Pavithra
+
+### Outreach
+
+* Coordinate participation in Outreachy's May 2023 round
+* Coordinate presentations and sprints at conferences this year, esp. SciPy US
+* Coordinate the call for JS-focused Bokeh core-dev
+* Work with Victoria on regular social and blog posts
+
+### Grants
+
+* Work on proposals for improving Bokeh's accessibility, we can apply to NASA's HPOSS grant and the next CZI EOSS round.
+
+### Administration
+
+* Update `bokeh/pm` repository
+* Create and publish a Privacy Policy
+* Look into setting up a different analytics tool (move away from GA)
+
