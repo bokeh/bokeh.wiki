@@ -23,6 +23,8 @@
 
 ### Changes <a name="changes-320"></a>
 
+* Removed support for ``BaseResources``, ``JSResources`` and ``CSSResources`` from resources, embedding and bundling APIs. Bokeh did not include separate CSS resources since version 2.0. If you still rely on embedding with separate JS and CSS resources, consider including CSS via custom extensions' `__css__` property or custom templates.
+
 ## 3.1.0
 
 * [Deprecations](#deprecations-310)
