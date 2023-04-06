@@ -27,6 +27,13 @@
 
 * `TickLabelOrientation` enum was renamed to `LabelOrientation`. See PR [#13044](https://github.com/bokeh/bokeh/pull/13044) for details.
 
+<!--
+TODO: https://github.com/bokeh/bokeh/pull/12812
+* `CustomJS` now caches the compiled function
+* `CustomJS.code` is now a required property
+* Callbacks in bokehjs are now asynchronous by default
+-->
+
 ## 3.1.0
 
 * [Deprecations](#deprecations-310)
