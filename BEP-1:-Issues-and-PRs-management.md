@@ -30,7 +30,7 @@ The next classification is `reso`, which is one of several *mutually exclusive* 
 * `reso: completed`: successful and complete bugfix, feature, or task.
 * `reso: duplicate`: the issue has already been reported. (Link to original issue should be included)
 * `reso: invalid`: the reported problem cannot be reproduced, or the requested feature or task is not appropriate 
-* `reso: noaction`: a suggested feature or task that has been decided not to prusue
+* `reso: noaction`: a suggested feature or task that has been decided not to pursue
 * `reso: norepro`: a reported problem that cannot be reproduced (can be re-ropened with new information)
 * `reso: referred`: a general support question was referred to another forum for support
 * `reso: upstream`: resolution depends on actions of other 3rd party projects
