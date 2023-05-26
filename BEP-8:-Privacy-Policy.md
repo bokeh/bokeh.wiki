@@ -17,4 +17,4 @@ Changes to this document shall be recorded below:
 
 |Date| Change|
 |------------|---------------------------|
-| 2023-05-26 | Update to note that Bokeh adheres to the NumFOCUS privacy policy and uses of Amazon Services. |
+| 2023-05-26 | Update to note that Bokeh adheres to NumFOCUS' privacy policy and uses of Amazon Services. |
