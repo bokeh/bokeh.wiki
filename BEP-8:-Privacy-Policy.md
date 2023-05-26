@@ -16,5 +16,5 @@ In addition to some of the third parties listed in the NumFOCUS privacy policy, 
 Changes to this document shall be recorded below:
 
 |Date| Change|
-|------|---------------------------|
+|------------|---------------------------|
 | 2023-05-26 | Update to reflect Bokeh adheres to the NumFOCUS privacy policy and reference the use of Amazon Services. |
