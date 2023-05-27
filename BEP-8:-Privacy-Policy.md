@@ -6,7 +6,7 @@
 
 This document defines the privacy policy for the Bokeh Project. 
 
-Bokeh adheres to the NumFOCUS privacy policy: [NumFOCUS privacy policy](https://numfocus.org/privacy-policy)
+Bokeh adheres to the [NumFOCUS privacy policy](https://numfocus.org/privacy-policy).
 
 In addition to some of the third parties listed in the NumFOCUS privacy policy, Bokeh makes use of Amazon Services. All personal data collected and used in connected with Amazon Services is deleted within 3-6 months. 
 
