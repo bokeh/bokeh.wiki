@@ -19,7 +19,7 @@ This describes the Bokeh release process. If it is not correct, please update it
 2. Run the "Release - Build" action at https://github.com/bokeh/bokeh/actions. Select the action, click the "Run Workflow" button, select the branch to build and input the version tag as a string. Then click the colored "Run workflow" button.
 
     - This takes quite a while.
-    - It update the changelog, builds Bokeh, generates SRI hashes, commits those and tags the release. The tarball is uploaded to s3 and uploads BokehJS to CDN so that the build can be tested.
+    - It updates the changelog, builds Bokeh, generates SRI hashes, commits those and tags the release. The tarball is uploaded to s3 and uploads BokehJS to CDN so that the build can be tested.
     - It is possible to download the tarball and install it locally to test.
     - If there is a problem during this process it can just be rerun. If the CDN upload has completed and is no longer required then it can be manually deleted.
     - New issue: change to use `mamba`?
@@ -30,7 +30,10 @@ This describes the Bokeh release process. If it is not correct, please update it
 
     - On Discourse in the Announcements category.
     - Blog post.
-    - Social media?
+    - Social media
+        - Twitter
+        - Discord
+        - Bluesky/Mastodon?
 
 5. conda-forge: A conda-forge bot will automatically identify from PyPI that a new release has been made and create a PR at https://github.com/conda-forge/bokeh-feedstock. This needs to be reviewed and merged, and then packages will be built and made available automatically.
 
@@ -48,7 +51,7 @@ This describes the Bokeh release process. If it is not correct, please update it
 
 5. Start an initial dev build on the new release branch. This is needed for our version tool.
 
-6. Update the date of the milestone just released and close it (there should be no open issues or PRs assigned to it at now).
+6. Update the date of the milestone just released and close it (there should be no open issues or PRs assigned to it).
 
 7. Check and clean out any remaining dev/RC tags.
 
