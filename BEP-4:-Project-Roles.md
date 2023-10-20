@@ -73,15 +73,13 @@ The minimum criteria for joining **@bokeh/dev** is acceptance of two substantive
 
 Any member of **@bokeh/dev** may request that they be removed, at any time, at which point they will be removed by a core team member at the first opportunity. Additionally, if a user is inactive (defined as no submitted PRs or discussion participation) for more than one year, they may be removed by any member of the core team, without discussion. 
 
-## Maintainers
+## Release Managers
 
-Maintainers are members of the Development Team who are authorized to use the release deployment scripts to make "dev", "rc", or full releases of Bokeh. The membership of this team is defined by the [`MAINTAINERS`](https://github.com/bokeh/bokeh/blob/master/MAINTAINERS) file, which is checked whenever the release deployment scripts are run. 
+Release managers are members of the Development Team who are authorized to use the release deployment scripts to make "dev", "rc", or full releases of Bokeh. The membership of this team is defined by the [`release-managers`](https://github.com/orgs/bokeh/teams/release-manager) team, which is checked whenever the release deployment scripts are run. 
 
 Membership is decided by agreement of the core team. 
 
-If a Maintainer leaves the Development Team, they will also be removed from the `MAINTAINERS` file. A Maintainer may also request to step down at any time, with or without leaving the development team. 
-
-Any changes to the `MAINTAINERS` file should occur in a dedicated Pull Request that includes any relevant discussion or information. 
+If a release manager leaves the Development Team, they will also be removed from the [`release-managers`](https://github.com/orgs/bokeh/teams/release-manager) team. A release manager may also request to step down at any time, with or without leaving the development team. 
 
 # Revisions
 
@@ -101,3 +99,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2022-02-18| Emeritus section added with Sarah and Luke [#12000](https://github.com/bokeh/bokeh/discussions/12000)|
 |2022-03-02| Add Ian Thomas to the Core Team [#12015](https://github.com/bokeh/bokeh/discussions/12015)|
 |2022-07-17| Carolyn moved to Core Emeritus, Pavithra added to Conduct committee|
+|2023-10-19| Update to reflect shift from "Maintainers" to "release-managers" team
