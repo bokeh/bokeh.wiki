@@ -21,7 +21,7 @@ The current NumFocus Committee comprises:
 
 ### Conduct Sub-committee
 
-Additionally a subset of the NumFocus Committee is responsible for the addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to [conduct@bokeh.org](mailto:conduct@bokeh.org) are currently received by:
+Additionally a subset of the NumFocus Committee is responsible for addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to [conduct@bokeh.org](mailto:conduct@bokeh.org) are currently received by:
 
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
