@@ -49,7 +49,8 @@ The `main` branch records an archive of releases, with the HEAD of the `main` br
 
 In order to keep the number of active branches open at any one time to a reasonable level, and to clearly signal that old branches are permanently closed to future changes, old development branches will be periodically deleted, and replaced with a placeholder commit. Specifically, the following branches shall be kept at any point in time:
 
-* at most two base branches from the two most recent previous release levels
+* the base branch from the most recent previous release level
+* optionally, the base branch from the next most recent previous release level
 * any number of current/future base branches (usually this is just one, but may occasionally be more)
 
 Upon retiring, the last commit of a branch shall be tagged with `branch-x.y-final-commit`.
