@@ -52,7 +52,7 @@ In order to keep the number of active branches open at any one time to a reasona
 * at most two base branches from the two most recent previous release levels
 * any number of current/future base branches (usually this is just one, but may occasionally be more)
 
-Upon retiring, the last commit of a branch shall be tagged with `branch-x.y -- final commit`.
+Upon retiring, the last commit of a branch shall be tagged with `branch-x.y-final-commit`.
 
 # Revisions
 
