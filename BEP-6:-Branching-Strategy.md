@@ -45,6 +45,15 @@ It is preferable that changes first land on the current base branch, and then sp
 
 The `main` branch records an archive of releases, with the HEAD of the `main` branch typically corresponding to the latest version released. No active development should occur on the main branch, and normally no commits should land directly on the `main` branch (exceptions may happen for things like CI or other infrastructure configuration).
 
+# Retiring branches
+
+In order to keep the number of active branches open at any one time to a reasonable level, and to clearly signal that old branches are permanently closed to future changes, old development branches will be periodically deleted, and replaced with a placeholder commit. Specifically, the following branches shall be kept at any point in time:
+
+* at most two base branches from the two most recent previous release levels
+* any number of current/future base branches (usually this is just one, but may occasionally be more)
+
+Upon retiring, the last commit of a branch shall be tagged with `branch-x.y -- final commit`.
+
 # Revisions
 
 Changes to this document shall be recorded below:
@@ -53,3 +62,4 @@ Changes to this document shall be recorded below:
 |------|---------------------------|
 |2020-10-08| Implemented|
 |2020-10-15| Remove copy-paste error under "Revisions"
+|2023-11-04| Add policy for retiring old branches
