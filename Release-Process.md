@@ -10,7 +10,7 @@ This describes the Bokeh release process. If it is not correct, please update it
 
 4. Issue hygiene status should be checked, i.e. what issues are targeted for the planned release. Possible new issue to weekly automate issue hygiene?
 
-5. Update version at [`switcher.json`](docs/bokeh/switcher.json). Is this part of the docs build? Could add extra check somewhere in the process to check it has been updated with the current/impending version?
+5. Update version `switcher.json` at docs/bokeh/switcher.json. Is this part of the docs build? Could add extra check somewhere in the process to check it has been updated with the current/impending version?
 
 # Actual release
 
