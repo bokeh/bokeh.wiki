@@ -21,7 +21,7 @@ The current NumFocus Committee comprises:
 
 ### Conduct Sub-committee
 
-Additionally a subset of the NumFocus Committee is responsible for addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/master/CODE_OF_CONDUCT.md). Reports to [conduct@bokeh.org](mailto:conduct@bokeh.org) are currently received by:
+Additionally a subset of the NumFocus Committee is responsible for addressing reports related to the [Community Code](https://github.com/bokeh/bokeh/blob/branch-3.4/docs/CODE_OF_CONDUCT.md). Reports to [conduct.bokeh.org](https://conduct.bokeh.org) are currently received by:
 
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
@@ -100,3 +100,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2022-03-02| Add Ian Thomas to the Core Team [#12015](https://github.com/bokeh/bokeh/discussions/12015)|
 |2022-07-17| Carolyn moved to Core Emeritus, Pavithra added to Conduct committee|
 |2023-10-19| Update to reflect shift from "Maintainers" to "release-managers" team
+|2024-01-16| Update CoC link and move to form-based CoC reporting process
