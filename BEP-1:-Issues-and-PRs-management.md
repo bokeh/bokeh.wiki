@@ -2,7 +2,7 @@
 |------|---------------------------|
 |Authors| Damián Avila, Bryan Van de Ven |
 |Status| Implemented |
-|Discussion| https://github.com/bokeh/bokeh/issues/973 |
+|Discussion| https://github.com/bokeh/bokeh/issues/973, https://github.com/bokeh/bokeh/discussions/14231 |
 
 These are some guidelines to deal with our **Issues** and **Pull Requests** (**PR**'s).
 
@@ -12,20 +12,20 @@ These are some guidelines to deal with our **Issues** and **Pull Requests** (**P
 
 ### Issue types
 
-The first classification is `type`, which is one of five *mutually exclusive* type values:
+The first classification is `Type`, set using GitHub's _issue types_. Issues can have one of five *mutually exclusive* type values:
 
-* `type: bug`: a fix for a confirmed bug or unintended behavior 
-* `type: feature`: a self-contained enhancement or new feature
-* `type: task`: something that needs to be done that is not a bug or feature
-* `type: discussion`: discussion of general questions, ideas, design, etc.
+* `Bug`: a fix for a confirmed bug or unintended behavior 
+* `Feature`: a self-contained enhancement or new feature
+* `Task`: something that needs to be done that is not a bug or feature
+* `Discussion`: discussion of general questions, ideas, design, etc.
 
-New `type` values will only be considered after discussion in an issues, and must have accompanying documentation updates. 
+New `Type` values will only be considered after discussion in an issues, and must have accompanying documentation updates. 
 
-**All issues must be tagged with a type as soon as possible, and before they are closed** 
+**All issues must be assigned a type as soon as possible, and before they are closed**
 
 ### Issue resolutions
 
-The next classification is `reso`, which is one of several *mutually exclusive* resolution status values:
+The next classification is `reso`, set using a GitHub's _issue labels_. Issues can can have one of several *mutually exclusive* resolution status values:
 
 * `reso: completed`: successful and complete bugfix, feature, or task.
 * `reso: duplicate`: the issue has already been reported. (Link to original issue should be included)
@@ -38,17 +38,17 @@ The next classification is `reso`, which is one of several *mutually exclusive* 
 
 New `reso` values will only be considered after discussion in an issue, and must have accompanying documentation updates. 
 
-**All issues must be tagged with a resolution when they are closed. If issues are reopened the `reso` tag should be removed until they are closed again.** 
+**All issues must be labeled with a resolution when they are closed. If issues are reopened the `reso` tag should be removed until they are closed again.** 
 
 ### Issue priority
 
-All issues are assumed normal priority and don't have to be labeled explicitly. If there is a necessity to bring more attention to an issue, use:
+All issues are assumed normal priority and don't have to be labeled explicitly. If there is a necessity to bring more attention to an issue, use the following label:
 
 * `CRITICAL`: action on an issue must be taken before the next release (or may require a patch release).
 
 ### Issue platform
 
-Another classification is `plat`. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to note a platform or browser specific dependency. These are the current `plat` values:
+Another classification is `plat`, set using an issue label. These are optional, *NON-mutually exclusive* classifiers that can be applied to an issue to note a platform or browser specific dependency. These are the current `plat` values:
 
 * `plat: chrome`
 * `plat: firefox`
@@ -101,7 +101,7 @@ Full details about the process for milestones is described in [BEP 6: Branching 
 
 When you open a **PR** and it has an associated **Issue**, you **have** to link to it at the top of the **PR** discussion (first message/post, otherwise it will not automatically close the **Issue** when the associated **PR** gets merged) with the next reference: `issues: fixes #xxxx`, where `xxxx` is the number of the associated **Issue** (you can associate more than one issue per **PR**). 
 
-If the **PR** does not need a discussion (trivial fixes, tasks, etc), the opening of an associated **Issue** may be skipped, but the Pull Request **must** be labeled with all usual **Issue** labels: a `type`, a `reso`, a *milestone* and, optionally, a `tag` labels. These are called **Issue PRs**.
+An associated **Issue** is required even if a **PR** does not need a discussion (trivial fixes, tasks, etc.) because only issues are tracked in milestones for release management. While starting with an **Issue** is not required before opening the **PR**, the **PR** author or reviewer must ensure that a corresponding **Issue** is created before the **PR** is merged. 
 
 We use *mutually exclusive* Github labels with the prefix `status:` to classify **PR**'s.
  
@@ -120,7 +120,7 @@ Github notifies team member when labels are changed, so it is useful to keep the
 
 We use Github milestones to retroactively describe when work actually was performed in **Pull Requests**.
 
-At time of release, all Pull Requests that were merged and will be included in the release should be associated with the milestone for that release. 
+At time of release, all **Issues** corresponding to Pull Requests that were merged and will be included in the release should be associated with the milestone for that release. Only include **Issues** in the milestone, this makes the milestone and project management experience smoother.
 
 # Assignments
 
@@ -155,3 +155,4 @@ Changes to this document shall be recorded below:
 |------------|---------------------------|
 | 2020-07-11 | Update to reflect current practices |
 | 2021-07-07 | Update for tags discussion |
+| 2025-03-05 | Update to use Issue Types instead of `type: xxx` label, and require issues for all pull requests |
