@@ -1,5 +1,6 @@
 # Migration guides
 
+* [3.7.0](#370)
 * [3.2.0](#320)
 * [3.1.0](#310)
 * [3.0.0](#300)
@@ -13,6 +14,20 @@
 * [1.2.0](#120)
 * [1.1.0](#110)
 * [1.0.0](#100)
+
+## 3.7.0
+
+* [Deprecations](#deprecations-370)
+* [Changes](#changes-370)
+
+### Deprecations <a name="deprecations-370"></a>
+
+* ``ActionItem`` and ``CheckableItem`` are now combined into ``MenuItem``.
+* Use ``FloatSpec()`` instead of ``NumberSpec(accept_datetime=False, accept_timedelta=False)``.
+
+### Changes <a name="changes-370"></a>
+
+* Changed the type of ``TemplateView.action_views`` from ``ViewStorage<Action>``to ``ViewOf<Action>[]``.
 
 ## 3.2.0
 
