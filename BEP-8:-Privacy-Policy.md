@@ -4,6 +4,12 @@
 |Status    | WIP                                         |
 |Discussion| https://github.com/bokeh/bokeh/issues/10417 |
 
+This document was never completed. 
+
+Unimplemented BEP-8 is withdrawn by its author and is RETIRED.
+
+---
+
 This document defines the privacy policy for the Bokeh Project. 
 
 Bokeh adheres to the [NumFOCUS privacy policy](https://numfocus.org/privacy-policy).
