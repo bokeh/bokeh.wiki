@@ -25,5 +25,4 @@ This page collects governance and policy documents for the project ("BEPs") as w
 * [Good first issue template](https://github.com/bokeh/bokeh/wiki/Good-first-issue-template)
 * [Glyphs Hit-testing Census](https://github.com/bokeh/bokeh/wiki/Glyph-Hit-Testing-Census)
 * [Document API and Bokeh Server](https://github.com/bokeh/bokeh/wiki/Working-Document:-Document-API-and-Bokeh-Server)
-* [Interactive Legend Improvements](https://github.com/bokeh/bokeh/wiki/Interactive-Legend-Improvements)
 
