@@ -6,7 +6,7 @@
 
 *This document was never completed.*
 
-*Unimplemented BEP-8 is withdrawn by its author and is RETIRED.*
+*Unimplemented BEP-8 is withdrawn by its author and is **RETIRED.***
 
 ---
 
