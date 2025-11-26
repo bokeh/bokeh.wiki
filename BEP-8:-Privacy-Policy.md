@@ -4,9 +4,9 @@
 |Status    | WIP                                         |
 |Discussion| https://github.com/bokeh/bokeh/issues/10417 |
 
-This document was never completed. 
+_This document was never completed. _
 
-Unimplemented BEP-8 is withdrawn by its author and is RETIRED.
+_Unimplemented BEP-8 is withdrawn by its author and is RETIRED._
 
 ---
 
