@@ -15,11 +15,10 @@ This page collects governance and policy documents for the project ("BEPs") as w
 
 ### Proposed Procedures and methods
 
-* [BEP 8: Privacy Policy](https://github.com/bokeh/bokeh/wiki/BEP-8:-Privacy-Policy)
-
 ### Retired Procedures and methods
 
 * [BEP 2: Release Management](https://github.com/bokeh/bokeh/wiki/BEP-2:-Release-Management)
+* [BEP 8: Privacy Policy](https://github.com/bokeh/bokeh/wiki/BEP-8:-Privacy-Policy)
 
 ### Working documents
 * [Migration Guides](https://github.com/bokeh/bokeh/wiki/Migration-Guides)
