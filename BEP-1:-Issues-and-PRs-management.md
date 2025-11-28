@@ -1,6 +1,6 @@
 |BEP 1| Issues and PRs management.|
 |------|---------------------------|
-|Authors| Damián Avila, Bryan Van de Ven |
+|Authors| Damián Avila, Bryan Van de Ven, Isaiah Akorita |
 |Status| Implemented |
 |Discussion| https://github.com/bokeh/bokeh/issues/973, https://github.com/bokeh/bokeh/discussions/14231 |
 
