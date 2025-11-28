@@ -122,6 +122,65 @@ We use Github milestones to retroactively describe when work actually was perfor
 
 At time of release, all **Issues** corresponding to Pull Requests that were merged and will be included in the release should be associated with the milestone for that release. Only include **Issues** in the milestone, this makes the milestone and project management experience smoother.
 
+# AI Contribution Guidelines
+
+Bokeh welcomes contributions from all community members. However, we've established guidelines regarding the use of AI tools in contributions to ensure quality and maintain the sustainability of the project for our maintainers.
+
+## Acceptable AI Usage
+
+We recognize that AI tools can be helpful in the development process. The following uses are acceptable:
+
+- **Code suggestions and autocomplete**: Using AI-powered IDE features (like GitHub Copilot) for code completion and suggestions
+- **Grammar and spelling checks**: Using AI to improve documentation clarity and fix typos
+- **Learning and exploration**: Using AI to understand concepts, learn about APIs, or explore solutions to problems
+- **Drafting initial approaches**: Using AI to brainstorm or draft initial implementations that you then review, understand, and refine
+
+## Required Understanding and Disclosure
+
+**You must understand any code or content you submit.** If you use AI tools to assist with your contribution:
+
+- You should be able to explain how the code works and why you made specific choices
+- You should review, test, and validate all AI-generated content before submitting
+- You should be prepared to iterate on and fix issues with your contribution based on feedback
+- Consider mentioning AI usage in your PR description if it was substantive, especially if asked
+
+## Unacceptable Practices
+
+The following practices create undue burden on maintainers and are not acceptable:
+
+- **Opening pull requests without understanding the code**: Submitting AI-generated code that you cannot explain or debug
+- **Mass submissions without quality**: Opening multiple pull requests simultaneously without proper review or understanding of each
+- **Ignoring project processes**: 
+  - Opening pull requests without a corresponding issue
+  - Opening pull requests for un-triaged issues
+  - Opening duplicate pull requests where one already exists
+- **AI-generated comments and reviews**: Leaving generic or AI-generated comments on issues and pull requests without adding genuine insight
+- **Copy-pasting AI responses**: Submitting AI-generated text without review or verification
+
+## Why These Guidelines Matter
+
+Maintainers invest significant volunteer time reviewing contributions. Low-quality or poorly understood submissions:
+
+- Require extensive back-and-forth to understand the contributor's intent
+- May introduce bugs or maintenance burden if merged without full understanding
+- Take time away from reviewing high-quality contributions
+- Can discourage maintainers and harm project sustainability
+
+For more context, see [The Cost of AI in Open Source Maintenance](https://adrin.info/the-cost-of-ai-in-open-source-maintenance.html).
+
+## Enforcement
+
+Repeated violations of these guidelines may result in Code of Conduct enforcement actions, including temporary or permanent bans from the organization. 
+
+If you believe you've been affected by an enforcement action in error, please reach out at [conduct.bokeh.org](https://conduct.bokeh.org).
+
+## Questions?
+
+If you're unsure whether your use of AI tools is appropriate, feel free to ask in:
+- The issue or pull request itself
+- [Bokeh Discourse](https://discourse.bokeh.org/)
+- [Bokeh's contributor Slack](https://slack-invite.bokeh.org/)
+
 # Assignments
 
 ## **Issues**
@@ -156,3 +215,4 @@ Changes to this document shall be recorded below:
 | 2020-07-11 | Update to reflect current practices |
 | 2021-07-07 | Update for tags discussion |
 | 2025-03-05 | Update to use Issue Types instead of `type: xxx` label, and require issues for all pull requests |
+| 2025-11-28 | Update to add AI contribution guidelines |
