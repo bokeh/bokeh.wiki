@@ -40,6 +40,7 @@ It is desirable that at least one half of the NumFOCUS Bokeh project committee s
 
 The current active Core Team comprises:
 
+* [Isaiah Akorita](https://github.com/azaya89)(isaiah@bokeh.org)
 * [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
 * [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
 * [Mateusz Paprocki](https://github.com/mattpap) (mateusz@bokeh.org)
@@ -101,3 +102,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2022-07-17| Carolyn moved to Core Emeritus, Pavithra added to Conduct committee|
 |2023-10-19| Update to reflect shift from "Maintainers" to "release-managers" team
 |2024-01-16| Update CoC link and move to form-based CoC reporting process
+|2026-01-27| Isaiah Akorita added to the Core Team|
