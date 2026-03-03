@@ -46,7 +46,6 @@ The current active Core Team comprises:
 * [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
 * [Mateusz Paprocki](https://github.com/mattpap) (mateusz@bokeh.org)
 * [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
-* [Ian Thomas](https://github.com/ianthomas23) (ian@bokeh.org)
 * [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
 
 Additionally, the service account `bokeh-integrations` which is used to allow external services to integrate with the Bokeh GitHub organization, is a permanent member of **@bokeh/core**. 
@@ -59,9 +58,10 @@ Changes to Core Team membership should be recorded under the *Revisions* section
 
 Moving in and out of involvement is natural end expected in Open Source. We wish to recognize these former Core Team members for their significant and lasting contributions to the Bokeh project:
 
-* [Sarah Bird](https://github.com/birdsarah) (sarah@bokeh.org)
-* [Luke Canavan](https://github.com/canavandl) (luke@bokeh.org)
-* [Carolyn Hulsey](https://github.com/hyles-lineata) (carolyn@bokeh.org)
+* [Sarah Bird](https://github.com/birdsarah)
+* [Luke Canavan](https://github.com/canavandl)
+* [Carolyn Hulsey](https://github.com/hyles-lineata)
+* [Ian Thomas](https://github.com/ianthomas23)
 
 ## Development Team
 
@@ -105,3 +105,4 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2024-01-16| Update CoC link and move to form-based CoC reporting process
 |2026-01-27| Isaiah Akorita added to the Core Team|
 |2026-01-29| Simon Hansen added to the Core Team|
+|2026-03-03| Ian moved to Core Emeritus, and emeritus emails removed|
