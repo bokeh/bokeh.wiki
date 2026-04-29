@@ -1,5 +1,6 @@
 # Migration guides
 
+* [3.10.0](#370)
 * [3.7.0](#370)
 * [3.2.0](#320)
 * [3.1.0](#310)
@@ -14,6 +15,18 @@
 * [1.2.0](#120)
 * [1.1.0](#110)
 * [1.0.0](#100)
+
+## 3.10.0
+
+* [Deprecations](#deprecations-3100)
+* [Changes](#changes-3100)
+
+### Deprecations <a name="deprecations-3100"></a>
+
+### Changes <a name="changes-3100"></a>
+
+* [PR [#15049](https://github.com/bokeh/bokeh/pull/15049)] `View.remove()` now automatically removes all views listed in `View.children_views()`.
+* [PR [#15049](https://github.com/bokeh/bokeh/pull/15049)] `View.children_views()` now can return `null | undefined` for easier dealing with optional child views.
 
 ## 3.7.0
 
