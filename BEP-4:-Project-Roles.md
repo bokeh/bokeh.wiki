@@ -40,13 +40,16 @@ It is desirable that at least one half of the NumFOCUS Bokeh project committee s
 
 The current active Core Team comprises:
 
-* [Isaiah Akorita](https://github.com/azaya89)(isaiah@bokeh.org)
-* [Pavithra Eswaramoorthy](https://github.com/pavithraes) (pavithraes@bokeh.org)
-* [Simon Hansen](https://github.com/hoxbro) (simon@bokeh.org)
-* [Timo Cornelius Metzger](https://github.com/tcmetzger) (timo@bokeh.org)
-* [Mateusz Paprocki](https://github.com/mattpap) (mateusz@bokeh.org)
-* [Philipp Rudiger](https://github.com/philippjfr) (philipp@bokeh.org)
-* [Bryan Van de Ven](https://github.com/bryevdv) (bryan@bokeh.org)
+* [Isaiah Akorita](https://github.com/azaya89)
+* [Luke Canavan](https://github.com/canavandl)
+* [Pavithra Eswaramoorthy](https://github.com/pavithraes) 
+* [Simon Hansen](https://github.com/hoxbro) 
+* [Timo Cornelius Metzger](https://github.com/tcmetzger) 
+* [Max Mündlein](https://github.com/muendlein)
+* [Mateusz Paprocki](https://github.com/mattpap) 
+* [Philipp Rudiger](https://github.com/philippjfr) 
+* [Moritz Schrieber](https://github.com/orgs/bokeh/people/mosc9575)
+* [Bryan Van de Ven](https://github.com/bryevdv)
 
 Additionally, the service account `bokeh-integrations` which is used to allow external services to integrate with the Bokeh GitHub organization, is a permanent member of **@bokeh/core**. 
 
@@ -59,7 +62,6 @@ Changes to Core Team membership should be recorded under the *Revisions* section
 Moving in and out of involvement is natural end expected in Open Source. We wish to recognize these former Core Team members for their significant and lasting contributions to the Bokeh project:
 
 * [Sarah Bird](https://github.com/birdsarah)
-* [Luke Canavan](https://github.com/canavandl)
 * [Carolyn Hulsey](https://github.com/hyles-lineata)
 * [Ian Thomas](https://github.com/ianthomas23)
 
@@ -98,11 +100,12 @@ Changes to this document, including updates to the Core Team membership, shall b
 |2021-03-05| Timo Cornelius Metzger added to Core Team|
 |2021-03-19| Pavithra replaces Luke on NF Committee|
 |2021-09-13| Timo replaces Sarah on NF Committee|
-|2022-02-18| Emeritus section added with Sarah and Luke [#12000](https://github.com/bokeh/bokeh/discussions/12000)|
-|2022-03-02| Add Ian Thomas to the Core Team [#12015](https://github.com/bokeh/bokeh/discussions/12015)|
+|2022-02-18| Emeritus section added with Sarah and Luke|
+|2022-03-02| Add Ian Thomas to the Core Team|
 |2022-07-17| Carolyn moved to Core Emeritus, Pavithra added to Conduct committee|
 |2023-10-19| Update to reflect shift from "Maintainers" to "release-managers" team
 |2024-01-16| Update CoC link and move to form-based CoC reporting process
 |2026-01-27| Isaiah Akorita added to the Core Team|
 |2026-01-29| Simon Hansen added to the Core Team|
 |2026-03-03| Ian moved to Core Emeritus, and emeritus emails removed|
+|2026-07-28| Luke restored to Core Team, Max Mündlein and Moritz Schrieber added to Core Team, all emeritus emails removed|
