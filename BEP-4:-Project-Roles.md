@@ -91,21 +91,23 @@ Changes to this document, including updates to the Core Team membership, shall b
 
 |Date| Change|
 |------|---------------------------|
-|2019-02-12| Philipp Rudiger added to the Core Team|
-|2019-07-26| Carolyn Hulsey added to the Core Team|
-|2019-07-26| Changed *Revisions* formatting to use a table|
-|2020-05-03| Clarified NF Committee vs Core Team duties|
+|2019-02-12| Add Philipp Rudiger to the Core Team|
+|2019-07-26| Add Carolyn Hulsey to the Core Team|
+|2019-07-26| Change *Revisions* formatting to use a table|
+|2020-05-03| Clarify NF Committee vs Core Team duties|
 |2020-05-03| Add section for conduct sub-committee|
-|2020-05-26| Pavithra Eswaramoorthy added to Core Team|
-|2021-03-05| Timo Cornelius Metzger added to Core Team|
+|2020-05-26| Add Pavithra Eswaramoorthy to Core Team|
+|2021-03-05| Add Timo Cornelius Metzger to Core Team|
 |2021-03-19| Pavithra replaces Luke on NF Committee|
 |2021-09-13| Timo replaces Sarah on NF Committee|
-|2022-02-18| Emeritus section added with Sarah and Luke|
+|2022-02-18| Add Emeritus section with Sarah and Luke|
 |2022-03-02| Add Ian Thomas to the Core Team|
-|2022-07-17| Carolyn moved to Core Emeritus, Pavithra added to Conduct committee|
+|2022-07-17| Move Carolyn to Core Emeritus, add Pavithra to Conduct committee|
 |2023-10-19| Update to reflect shift from "Maintainers" to "release-managers" team
 |2024-01-16| Update CoC link and move to form-based CoC reporting process
-|2026-01-27| Isaiah Akorita added to the Core Team|
-|2026-01-29| Simon Hansen added to the Core Team|
-|2026-03-03| Ian moved to Core Emeritus, and emeritus emails removed|
-|2026-07-28| Luke restored to Core Team, Max Mündlein and Moritz Schrieber added to Core Team, all emeritus emails removed|
+|2026-01-27| Add Isaiah Akorita to the Core Team|
+|2026-01-29| Add Simon Hansen to the Core Team|
+|2026-03-03| Move Ian Thomas to Core Emeritus, remove emeritus emails|
+|2026-07-28| Restore Luke Canavan to active Core Team|
+|2026-07-28| Add Max Mündlein and Moritz Schrieber to Core Team|
+|2026-07-28| Remove all emails not related to NumFOCUS team|
