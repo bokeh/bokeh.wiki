@@ -1,5 +1,3 @@
-# Citing Bokeh
-
 If Bokeh has been useful in your work, please cite it as:
 
 > Bokeh Development Team (2026). *Bokeh: Python library for interactive visualization*. https://bokeh.org/
