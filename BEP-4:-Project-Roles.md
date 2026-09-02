@@ -48,7 +48,7 @@ The current active Core Team comprises:
 * [Max Mündlein](https://github.com/muendlein)
 * [Mateusz Paprocki](https://github.com/mattpap) 
 * [Philipp Rudiger](https://github.com/philippjfr) 
-* [Moritz Schrieber](https://github.com/orgs/bokeh/people/mosc9575)
+* [Moritz Schreiber](https://github.com/mosc9575)
 * [Bryan Van de Ven](https://github.com/bryevdv)
 
 Additionally, the service account `bokeh-integrations` which is used to allow external services to integrate with the Bokeh GitHub organization, is a permanent member of **@bokeh/core**. 
