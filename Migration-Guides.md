@@ -22,10 +22,11 @@
 * [Deprecations](#deprecations-400)
 * [Changes](#changes-400)
 
+### Deprecations <a name="deprecations-400"></a>
 
-### Deprecations <a name="deprecations-3100"></a>
+### Changes <a name="changes-400"></a>
 
-### Changes <a name="changes-3100"></a>
+* [PR [#15355](https://github.com/bokeh/bokeh/pull/15355)] `HasProps. properties()` now an immutable mapping of property names to `Property` instances. 
 
 ## 3.10.0
 
@@ -36,7 +37,8 @@
 
 ### Changes <a name="changes-3100"></a>
 
-* [PR [#15355](https://github.com/bokeh/bokeh/pull/15355)] `HasProps. properties()` now an immutable mapping of property names to `Property` instances. 
+* [PR [#15049](https://github.com/bokeh/bokeh/pull/15049)] `View.remove()` now automatically removes all views listed in `View.children_views()`.
+* [PR [#15049](https://github.com/bokeh/bokeh/pull/15049)] `View.children_views()` now can return `null | undefined` for easier dealing with optional child views.
 
 ## 3.7.0
 
