@@ -29,7 +29,7 @@ Pull requests from contributors outside the core team require approval from a co
 
 ### General requirements
 
-This policy does not waive required checks or other project policies. Pull requests must not be merged while substantive objections or explicit requests to postpone merging remain unresolved. This applies whether or not an approval has been given or a notice period has expired. Concerns should be resolved through discussion and agreement, or through the project’s decision-making process when necessary.
+This policy does not waive required checks or other project policies. Pull requests must not be merged while substantive objections or explicit requests to postpone merging remain unresolved. This applies whether or not an approval has been given or a notice period has expired. Concerns should be resolved through discussion and agreement, or through the project’s [decision-making process](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making) when necessary.
 
 ### With approvals
 
