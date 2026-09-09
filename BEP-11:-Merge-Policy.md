@@ -9,8 +9,7 @@ This document describes required policies for merging Pull Requests in the Bokeh
 1. [Rationale](#Rationale)
 1. [Background](#Background)
 1. [Self-merges](#Self-merges)
-1. [Approvals](#Approvals)
-1. [Notice](#Notice)
+1. [Merging](#Merging)
 1. [Exceptions](#Exceptions)
 
 ## Rationale
