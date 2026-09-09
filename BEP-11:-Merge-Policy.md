@@ -30,15 +30,17 @@ BEP 11 proposes that [**@bokeh/core**](https://github.com/orgs/bokeh/teams/core)
 * At least one review and approval is given, with no outstanding changes requested
 * A notice of intention to merge has been stated with a reasonable timebox
 
-## Self-merges
+## Process
+
+### Self-merges
 
 Self-merges (and *only* self-merges) are the default expectation for [**@bokeh/core**](https://github.com/orgs/bokeh/teams/core) team members. 
 
-## Approvals
+### With approvals
 
 The ideal for most Pull Requests is to receive at least one review and approval from another [**@bokeh/core**](https://github.com/orgs/bokeh/teams/core) team members prior to merging. 
 
-## Notice
+### With Notice of Intent
 
 Bokeh is primarily a volunteer Open Source effort, so it is not always guaranteed that a reviewer is readily available. In such a case, Bokeh Core Team members *may* move to merge their Pull Request without an approval. However, others must first be given an *opportunity* to raise questions or concerns. The Pull Request author should leave a new comment with a timeboxed statement of intent to merge. For example, 
 
@@ -46,7 +48,7 @@ Bokeh is primarily a volunteer Open Source effort, so it is not always guarantee
 
 The timebox should be at least 36 hours to account for geographic disparity. 
 
-## Exceptions
+### Exceptions
 
 Pull requests that are related to build, CI, or infrastructure often have iteration cycle times in the hours or days. At the same time, issues for build, CI, and infrastructure matters are often urgent. Pull Requests that relate only to these areas *may* forego the requirements above. 
 
