@@ -4,7 +4,7 @@
 |Status    | WIP                                         |
 |Discussion| https://github.com/bokeh/bokeh/discussions/12423 |
 
-This document describes required policies for merging Pull Requests in the Bokeh repository.
+This document describes required policies for merging pull requests in the Bokeh repository.
 
 1. [Rationale](#rationale)
 1. [Scope and responsibility](#scope-and-responsibility)
