@@ -17,18 +17,6 @@ Bokeh's core team is small, geographically distributed, and primarily composed o
 
 This policy establishes clear expectations about who performs merges and when. Responsibilities are described in [Scope and responsibility](#scope-and-responsibility), and approval and notice requirements are defined in [Merging](#merging).
 
-## Background
-
-There is a wide range of possibilities adopted by Open Source projects, ranging from "no-self merges allowed" to "two approvals required" to "anything goes". All of these are too extreme for our needs. Another common convention is: 
-
-> PR authors are responsible for their own merges, once an approval is given by another team member.
-
-Given the small size and volunteer nature of the Bokeh core team, this is still slightly too restrictive. 
-
-BEP 11 proposes that [**@bokeh/core**](https://github.com/orgs/bokeh/teams/core) team members are responsible for merging their own Pull Requests, once one of these conditions is met:
-
-* At least one review and approval is given, with no outstanding changes requested
-* A notice of intention to merge has been stated with a reasonable timebox
 
 ## Scope and responsibility
 
@@ -36,11 +24,12 @@ For pull requests authored by a core team member, the author is normally respons
 
 Pull requests from contributors outside the core team require approval from a core team member and are merged by a core team member.
 
-## General requirements
+## Merging
+
+
+### General requirements
 
 This policy does not waive required checks or other project policies. Pull requests must not be merged while substantive objections or explicit requests to postpone merging remain unresolved. This applies whether or not an approval has been given or a notice period has expired. Concerns should be resolved through discussion and agreement, or through the project’s decision-making process when necessary.
-
-## Merging
 
 ### With approvals
 
@@ -54,9 +43,9 @@ If no substantive objection or request to postpone merging is raised, the author
 
 Substantial changes after notice require renewed notice or approval of the updated pull request. Routine rebases and other changes that do not alter the substance of the proposal need not restart the notice period.
 
-> [@bokeh/core](https://github.com/orgs/bokeh/teams/core) I intend to merge this PR after [date and time, UTC]. Please comment before then if you have concerns or need more time to review.
+An example comment is below:
 
-The timebox should be at least 36 hours to account for geographic disparity. 
+> [@bokeh/core](https://github.com/orgs/bokeh/teams/core) I intend to merge this PR after [date and time, UTC]. Please comment before then if you have concerns or need more time to review.
 
 ## Exceptions
 
