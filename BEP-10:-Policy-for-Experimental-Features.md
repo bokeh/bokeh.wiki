@@ -1,8 +1,14 @@
 |BEP 10    | Policy for Experimental Features            |
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven                            |
-|Status    | Implemented                                 |
+|Status    | Retired                                 |
 |Discussion| https://github.com/bokeh/bokeh/discussions/12421 |
+
+This technical plan was never implemented in practice and does not have anyone championing it forward.
+
+By agreement of the Core Team, BEP-10 is **RETIRED**.
+
+---
 
 This document describes required policies for adding experimental features. 
 
