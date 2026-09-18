@@ -1,7 +1,7 @@
-|BEP 11    | Merge Policy                                |
-|----------|---------------------------------------------|
-|Authors   | Bryan Van de Ven                            |
-|Status    | WIP                                         |
+|BEP 11    | Merge Policy                                     |
+|----------|--------------------------------------------------|
+|Authors   | Bryan Van de Ven                                 |
+|Status    | Implemented                                      |
 |Discussion| https://github.com/bokeh/bokeh/discussions/12423 |
 
 This document describes required policies for merging pull requests in the Bokeh repository.
