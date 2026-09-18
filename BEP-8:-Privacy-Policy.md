@@ -1,7 +1,7 @@
 |BEP 6     | Branching and Releases                      |
 |----------|---------------------------------------------|
 |Authors   | Bryan Van de Ven, Victoria Adesoba          |
-|Status    | WIP                                         |
+|Status    | Retired                                     |
 |Discussion| https://github.com/bokeh/bokeh/issues/10417 |
 
 *This document was never completed.*
