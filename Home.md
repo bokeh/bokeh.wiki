@@ -10,6 +10,7 @@ This page collects governance and policy documents for the project ("BEPs") as w
 * [BEP 6: Branching Strategy](https://github.com/bokeh/bokeh/wiki/BEP-6:-Branching-Strategy)
 * [BEP 7: Decision Making](https://github.com/bokeh/bokeh/wiki/BEP-7:-Decision-Making)
 * [BEP 9: Downstream Version Support](https://github.com/bokeh/bokeh/wiki/BEP-9:-Downstream-Version-Support)
+* [BEP 11: Merge Policy](https://github.com/bokeh/bokeh/wiki/BEP-11:-Merge-Policy)
 
 ### Proposed Procedures and methods
 
