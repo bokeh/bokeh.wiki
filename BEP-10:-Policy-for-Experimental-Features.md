@@ -4,9 +4,9 @@
 |Status    | Retired                                 |
 |Discussion| https://github.com/bokeh/bokeh/discussions/12421 |
 
-*This technical plan was never implemented in practice and does not have anyone championing it forward.
+*This technical plan was never implemented in practice and does not have anyone championing it forward.*
 
-By agreement of the Core Team, BEP-10 is **RETIRED***.
+*By agreement of the Core Team, BEP-10 is **RETIRED***.
 
 ---
 
