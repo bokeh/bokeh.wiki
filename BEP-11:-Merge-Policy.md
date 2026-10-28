@@ -38,7 +38,7 @@ A core team member may merge their own pull request after receiving approval fro
 ### With notice of intent
 
 
-When a reviewer is unavailable, a core team member may merge their own pull request after giving notice of intent to merge. The pull request must be ready for review, and the author must post a new comment tagging [@bokeh/core](https://github.com/orgs/bokeh/teams/core) that states a merge deadline at least 36 hours after the comment is posted.
+When a reviewer is unavailable, a core team member may merge their own pull request after giving notice of intent to merge. The pull request must be ready for review, and the author must post a new comment tagging [@bokeh/core](https://github.com/orgs/bokeh/teams/core) that states a merge deadline at least 3 full days after the comment is posted.
 If no substantive objection or request to postpone merging is raised, the author may merge after the deadline. A request for additional review time should be followed by agreement on a reasonable follow-up time.
 
 Substantial changes after notice require renewed notice or approval of the updated pull request. Routine rebases and other changes that do not alter the substance of the proposal need not restart the notice period.
@@ -56,3 +56,4 @@ Authors should use the normal review or notice process when practical, especiall
 |Date| Change|
 |----------|---------------------------|
 |2026-09-18| Implemented               |
+|2026-10-28| Correct timebox interval  |
